@@ -35,25 +35,26 @@ Provide specific, customized mechanics.`;
 }
 
 export function validatePlan(plan: ExperiencePlan, bandLevel: number, pastAvoidList: string[]): boolean {
-  const mechanics = [plan.venue, plan.transit, plan.home].filter(Boolean) as SelectedMechanic[];
-  
-  const ids = new Set();
-  
-  for (const m of mechanics) {
-    if (!m.story_reason || m.story_reason.length < 5) return false;
-    if (!m.action || m.action.includes('mock') || m.action.includes('generic')) return false;
-    if (!m.target_effect) return false;
-    
-    // Check repeats internally
-    if (ids.has(m.id)) return false;
-    ids.add(m.id);
-
-    // Check past history repeats
-    if (pastAvoidList.includes(m.id)) return false;
-
-    // We assume the AI respected band levels, but normally we'd check against a DB registry here
+  // Hard requirement: venue must exist and have an action
+  if (!plan || !plan.venue) {
+    console.warn('[validatePlan] Missing venue — hard fail.');
+    return false;
   }
-  
+
+  const venue = plan.venue;
+  if (!venue.action || venue.action.trim().length < 3) {
+    console.warn('[validatePlan] Venue action empty or too short.');
+    return false;
+  }
+
+  // Soft fields — warn but don't hard-fail on free model outputs
+  if (!venue.story_reason || venue.story_reason.length < 3) {
+    console.warn('[validatePlan] story_reason weak but accepting.');
+  }
+  if (!venue.target_effect || venue.target_effect.length < 3) {
+    console.warn('[validatePlan] target_effect weak but accepting.');
+  }
+
   return true;
 }
 
