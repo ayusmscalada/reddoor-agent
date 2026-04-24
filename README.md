@@ -1,87 +1,226 @@
-# REDDoor AI Engine — Local Testing & Calibration Guide
+# REDDoor AI Engine — Vera v2
 
-Welcome to the REDDoor Engine Calibration Suite. The framework has been successfully upgraded from basic mechanical generation into a full emotional intelligence pipeline (featuring the Gap Intelligence pass and the WHY Engine).
+> **Vera** is a multi-pass emotional intelligence system that engineers real-world couple experiences. It does not generate "date ideas." It orchestrates outcomes — engineering anticipation, asymmetry, and a single unforgettable peak moment, delivered across a controlled timeline.
 
-To prove the intelligence layers consistently output "Reston-level" narratives rather than templated scripts, you must run the **Test Harness**. This suite repeatedly spins up distinct archetypal couple profiles, evaluates them against a rigid quality rubric, and logs exact failure states.
+---
 
-## ⚠️ Prerequisites: OpenRouter Configuration
+## 🧠 Engine Architecture
 
-The intelligent evaluation matrix and logic gates require powerful reasoning models. The engine is wired to use **OpenRouter** natively (specifically mapping to `gpt-4o-mini` and `gpt-4o-2024-08-06`).
+Vera runs a sequential intelligence pipeline. Each pass feeds into the next. Nothing is generated randomly.
 
-**Important Note on API Errors:**
-If you execute the script and receive a `status: 402 Insufficient balance or total limit` error, your OpenRouter key has run out of funds. This engine relies heavily on recursive simulation logic; it requires a funded key.
-
-### Step 1: Set Up Your Key
-1. Retrieve an active/funded API key from your [OpenRouter Dashboard](https://openrouter.ai/keys).
-2. Create a file named `.env` in the root directory of this project (if it doesn't already exist).
-3. Paste the following line, replacing the placeholder with your actual key:
-```env
-OPENROUTER_API_KEY=sk-or-v1-your-real-funded-api-key-here
+```
+Pass 1   → Couple Brief (raw data synthesis)
+Pass 1.5 → Intimacy Profiling (Explorer / Nurturer / Performer / Architect)
+Pass 2   → Narrative Role Assignment (ARCHITECT / RECEIVER)
+Pass 3   → Gap Intelligence (emotional + physical + desire mismatch)
+Pass 4   → WHY Engine (emotional motivation before mechanic selection)
+Pass 5   → Retellable Moment Selector (deterministic — not LLM guessing)
+Pass 6   → Mechanic Selection (builds toward the selected peak)
+Pass 6.5 → Simulation + Rewrite Loop (3-pass feasibility check)
+Pass 6.6 → Timing Engine (temporal arc: Pre → Prep → Live → Post)
+Pass 6.7 → Resilience Engine (fallbacks, triggers, degradation tiers)
+Pass 7   → Full Writing Pipeline (7-stage quality gate)
+Pass 8   → Scoring (9 dimensions, telemetry output)
 ```
 
 ---
 
-## 🚀 Running The Calibration Harness
+## 🔑 Key Intelligence Layers
 
-There are two primary ways to run tests natively from your terminal without spinning up the backend server structure.
+### 1. Gap Intelligence
+Analyzes the specific mismatch between the host and partner across 7 dimensions:
+`emotional_gap`, `physical_gap`, `desire_mismatch`, `initiation_pattern`, `risk_zone`, `opportunity_zone`, `hidden_tension`
 
-### 1. The Full Batch Harness (Recommended)
-This runs the full suite iteratively. It will execute 3 loops (Baseline, Consistency Check, and Generalization test) against all 5 core couples:
-- `case1_balanced`
-- `case2_desire_gap`
-- `case3_low_band_partner`
-- `case4_high_novelty`
-- `case5_long_term`
+### 2. WHY Engine
+Defines *why* each mechanic must happen before *what* it is. Host and partner motivations are defined independently, then used to anchor all downstream generation.
 
-**To Run:**
+### 3. Retellable Moment Selector (`retellableSelector.ts`)
+Deterministic decision tree — not random. Selects the exact psychological mechanism for the experience's peak based on:
+- **Emotional gap severity** → artifact, delay
+- **Physical gap severity** → interrupt, location_shift, choice
+- **Long-term relationship** → timing_twist, already_there, third_party
+- **Band level** → high-risk mechanics suppressed below band 5
+- **Intimacy profile** → Explorer/Nurturer/Performer/Architect each map to distinct moment types
+- **Anti-repetition** → same template is never used in consecutive experiences
+
+Available moment types: `artifact | interrupt | location_shift | third_party | reveal | delay | choice | timing_twist | already_there`
+
+### 4. Writing Pipeline — 7 Stages (`engine.ts → runFullWritingPipeline`)
+```
+Stage 1 → Generate structured draft (4-phase: Opening / Prep / Live / Morning After)
+Stage 2 → Structure validation (4 phases, timing anchors, story reasons present)
+Stage 3 → Emotional Sharpening (kills abstraction, adds behavioral specificity, micro-behaviors)
+Stage 4 → Voice Enforcement (Host = Architect tone / Partner = Receiver tone)
+Stage 5 → Tension Density Check (each phase must have unresolved element + curiosity trigger)
+Stage 6 → Hard Rejection Gate (no AI narration, no generic phrases, no over-informed partner)
+Stage 7 → Output approved
+```
+
+### 5. Timing Engine (`timingEngine.ts`)
+Converts the mechanic plan into a **timed, unfolding experience arc**:
+- **Pre-phase**: 1–3 low-information anticipation signals sent to partner before anything begins
+- **Prep-phase**: host logistics tiered across `t-24h → t-6h → t-1h`
+- **Live-phase**: strict beat ordering — `setup → silence → trigger → silence → PEAK → post_peak_silence`
+- **Post-phase**: 1–2 morning-after directives, deliberate and minimal
+
+**Silence Engine**: auto-enforces ≥ 40% silence in the live phase. Silence windows are injected if below threshold.
+
+**Anticipation Curve Validator**: verifies tension builds correctly, peak falls at 50–90% of total arc, and no back-to-back instructions exist.
+
+### 6. Resilience Engine (`resilienceEngine.ts`)
+Makes experiences survive real-world imperfect execution:
+- **Per-event fallbacks**: `primary → fallback_1 → fallback_2 → minimum_viable_version`
+- **Retellable Moment Protection**: 3 layers — primary execution → alternate mechanic → zero-prop last-resort action
+- **Adaptation Triggers**: explicit `if/then` for delay, skipped steps, failed reservation, early arrival, uncooperative third party
+- **Graceful Degradation**: full / reduced / minimum tiers — minimum is always achievable with zero prep
+
+### 7. Scoring System (`scoring.ts`)
+9-dimension telemetry output:
+
+| Dimension | Weight | What it measures |
+|---|---|---|
+| `retellable_alignment` | 25% | Peak moment lands and pays off the gap |
+| `emotional_precision` | 10% | Zero abstraction — only observable behaviors |
+| `voice_authority` | 10% | Host controls, partner is pulled |
+| `tension_density` | 10% | Unresolved elements in every phase |
+| `desire_building` | 10% | Forward pull, anticipation |
+| `personalization` | 10% | Couple-specific, not templated |
+| `emotional_depth` | 10% | Psychologically resonant |
+| `novelty` | 10% | Fresh, not cliché |
+| `coherence` | 5% | Narrative flow |
+
+---
+
+## ⚙️ Setup
+
+### 1. Clone and install
+```bash
+git clone <repo-url>
+cd automation_layer_task
+npm install
+```
+
+### 2. Configure environment
+Copy the example file and add your API key(s):
+```bash
+cp .env.example .env
+```
+
+Open `.env` and fill in:
+```env
+# Required: at least one of these
+OPENROUTER_API_KEY=sk-or-v1-your-key-here
+OPENAI_API_KEY=sk-your-key-here
+
+# Optional: override default models
+OPENROUTER_MODEL=openai/gpt-4o
+OPENAI_MODEL=gpt-4o
+
+# Optional: database
+DATABASE_URL=postgresql://user:password@localhost:5432/reddoor
+```
+
+**Provider priority**: OpenRouter is used if `OPENROUTER_API_KEY` is present. Falls back to OpenAI otherwise.
+
+> ⚠️ **Free-tier models (e.g. Gemini via OpenRouter) will hit rate limits** due to the volume of sequential API calls in the 8-pass pipeline. Use a funded OpenRouter key or a paid OpenAI key.
+
+---
+
+## 🚀 Running the Engine
+
+### Full batch test harness (recommended)
+Runs 5 couple profiles × 3 loops = 15 full generations with scoring and debug output:
 ```bash
 npx ts-node scripts/testEngine.ts
 ```
+Output written to `simulation_runs.json`.
 
-*Note: This runs synchronously and may take a few minutes as it recursively generates, simulates, rewrites, and scores dual stories over the 15 combinations.*
-
-**Outputs:**
-When completed, look for `simulation_runs.json` in the root context.
-
-### 2. The Quick Dump Module (Testing/Debugging)
-If you want to quickly generate and score just the first two test cases without waiting for an exhaustive batch matrix, run the dump tool. It evaluates `case1_balanced` and `case2_desire_gap` and generates an immediate JSON dump.
-
-**To Run:**
+### Quick 2-case dump (fast debug)
+Generates and scores `case1_balanced` and `case2_desire_gap`:
 ```bash
 npx ts-node scripts/dumpTwo.ts
 ```
-
-**Outputs:**
-When completed, look for `output_dump.json`.
+Output written to `output_dump.json`.
 
 ---
 
-## 📊 How To Read The Output (Calibrating "Vera")
+## 📊 Reading the Output
 
-Inside your output files (`simulation_runs.json`), you will see the generated output along with a strict telemetry scoring object:
+Each result in `simulation_runs.json` includes:
 
 ```json
 {
+  "hostLetter": "...",
+  "partnerLetter": "...",
   "scores": {
     "personalization": 8,
     "emotional_depth": 7,
-    "novelty": 6,
-    "coherence": 9,
-    "desire_building": 8,
-    "total": 7.7,
-    "fail_reasons": ["mechanics feel disconnected from emotional arc"],
-    "strong_points": ["clear WHY grounding"],
-    "would_this_feel_designed_for_them": true
+    "retellable_alignment": 9,
+    "emotional_precision": 8,
+    "voice_authority": 7,
+    "tension_density": 8,
+    "total": 8.1,
+    "fail_reasons": [],
+    "strong_points": ["retellable moment pays off gap precisely"],
+    "would_this_feel_designed_for_them": true,
+    "human_rating": null
   },
-  "human_rating": null
+  "debug": {
+    "retellable_selection": {
+      "chosen_type": "timing_twist",
+      "reason": "...",
+      "matched_gap": "...",
+      "matched_profile": "architect"
+    },
+    "timeline_debug": {
+      "timeline_type": "multi_day",
+      "anticipation_score": 9,
+      "silence_ratio": 0.52,
+      "peak_position": 0.73,
+      "pacing_quality": "strong"
+    },
+    "resilience_debug": {
+      "resilience_score": 8,
+      "failure_points": [],
+      "fallback_coverage": 0.86,
+      "retellable_protected": true
+    }
+  }
 }
 ```
 
-### Your Job as the Human Reviewer:
-The AI evaluates its own responses, but **the core product standard is humans**.
+### Your Role as Human Reviewer
+The AI scores itself — but the product standard is human. After running:
 
-Read the outputs, then manually fill in the `"human_rating"` property with your own 0-10 grade. 
-- If the AI scored it an 8 but it felt utterly sterile to you, the system requires a prompt calibration.
-- Do not let the `total` score mislead you. Pay intense attention to `"would_this_feel_designed_for_them"`.
+1. Read the `hostLetter` and `partnerLetter` end to end.
+2. Fill in `"human_rating"` with your own 0–10 score.
+3. Pay special attention to `"would_this_feel_designed_for_them"` — if the AI says `true` but it felt generic to you, the scoring prompt needs recalibration.
+4. Track `fail_reasons` across runs to identify systematic weaknesses.
 
-Once you identify the recurring `fail_reasons` and successfully calibrate the output against your own intuition, the engine will be ready for Phase 3 (Anticipation & Prep Layer).
+---
+
+## 📁 File Map
+
+```
+src/vera/
+  engine.ts              — Main orchestrator (all passes)
+  prompts.ts             — All LLM system prompts (structured + validators)
+  mechanics.ts           — Mechanic selection + ExperiencePlan types
+  gapIntelligence.ts     — Host/partner gap analysis
+  whyEngine.ts           — Emotional motivation layer
+  intimacyProfile.ts     — Profile inference (Explorer/Nurturer/Performer/Architect)
+  retellableSelector.ts  — Deterministic peak moment selector
+  timingEngine.ts        — Temporal orchestration (timeline + silence + curve)
+  resilienceEngine.ts    — Fallbacks, triggers, degradation tiers
+  emotionalSharpening.ts — Abstraction removal + tension density check
+  voiceEngine.ts         — Host/partner voice enforcement
+  memory.ts              — Couple history + mechanic avoid list
+
+src/utils/
+  ai.ts                  — OpenRouter / OpenAI unified provider
+  scoring.ts             — 9-dimension telemetry scoring
+
+scripts/
+  testEngine.ts          — Full 15-case batch harness
+  dumpTwo.ts             — Quick 2-case debug dump
+```

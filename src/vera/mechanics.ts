@@ -6,30 +6,56 @@ export interface SelectedMechanic {
   type: 'venue' | 'transit' | 'home' | 'overlay';
   action: string;
   story_reason: string; // mandatory WHY
+  tension_driver: 'anticipation' | 'asymmetry' | 'delay' | 'attention' | 'choice';
   target_effect: string; // emotional or behavioral outcome
+}
+
+export interface RetellableMoment {
+  type: 'artifact' | 'interrupt' | 'location_shift' | 'third_party' | 'reveal';
+  setup: string;
+  execution: string;
+  reveal: string;
+  expected_effect: string;
 }
 
 export interface ExperiencePlan {
   venue: SelectedMechanic;
   transit?: SelectedMechanic;
   home?: SelectedMechanic;
+  retellableMoment: RetellableMoment;
 }
 
-const SYSTEM_PROMPT = `You are Vera's Mechanic Engine.
+const SYSTEM_PROMPT = `You are Vera's Mechanic Engine, an elite experience designer.
 Select actionable mechanics that FULFILL the underlying WHY Layer goals for this specific couple.
-Each mechanic MUST include the 'action', a 'story_reason' (the WHY), and a 'target_effect' (emotional outcome).
-Ensure no repetition of past mechanics. Do not exceed the couple's intimacy band limits.
-Return output strictly as a JSON object with 'venue', optional 'transit', and optional 'home'.`;
 
-export async function selectMechanics(bandLevel: number, pastAvoidList: string[], whyLayer: WhyLayer): Promise<ExperiencePlan> {
+HARD REQUIREMENTS:
+1. Each mechanic MUST include the 'action', a 'story_reason' (the WHY), and a specific 'target_effect'.
+2. Mechanics must tie to a 'tension_driver' (anticipation, asymmetry, delay, attention, or choice). 
+3. You MUST engineer ONE 'retellableMoment' (the spike). This is the unforgettable, cinematic climax.
+
+Ensure no repetition of past mechanics. Do not exceed the couple's intimacy band limits.
+Return output strictly as a JSON object with 'venue', optional 'transit', optional 'home', and the mandatory 'retellableMoment' block.`;
+
+export async function selectMechanics(
+  bandLevel: number,
+  pastAvoidList: string[],
+  whyLayer: WhyLayer,
+  retellableParams: any // Using any to avoid circular import if needed, or define locally.
+): Promise<ExperiencePlan> {
   const prompt = `--- WHY LAYER ---
 ${JSON.stringify(whyLayer)}
+
+--- RETELLABLE MOMENT DIRECTIVE (MANDATORY) ---
+You MUST engineer a climax of type: "${retellableParams.chosen_type}".
+Definition: ${retellableParams.template.description}
+Tension Driver: ${retellableParams.template.driver}
+Reason for selection: ${retellableParams.reason}
 
 --- CONSTRAINTS ---
 Max Band: ${bandLevel}
 Avoid these mechanics: ${pastAvoidList.join(', ')}
 
-Provide specific, customized mechanics.`;
+Provide specific, customized mechanics that perfectly build up to that exact retellable moment.`;
 
   return generateJSON<ExperiencePlan>(prompt, SYSTEM_PROMPT);
 }
@@ -44,6 +70,11 @@ export function validatePlan(plan: ExperiencePlan, bandLevel: number, pastAvoidL
   const venue = plan.venue;
   if (!venue.action || venue.action.trim().length < 3) {
     console.warn('[validatePlan] Venue action empty or too short.');
+    return false;
+  }
+  
+  if (!plan.retellableMoment || !plan.retellableMoment.type) {
+    console.warn('[validatePlan] Missing retellableMoment or type — hard fail.');
     return false;
   }
 
