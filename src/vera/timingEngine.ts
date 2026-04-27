@@ -1,5 +1,6 @@
 import { generateJSON } from '../utils/ai';
 import { RetellableSelection } from './retellableSelector';
+import { StoryFrameSelection } from './storyFrameEngine';
 
 // ─────────────────────────────────────────────────────────
 // REDDoor Timing Engine
@@ -58,6 +59,7 @@ export interface AnticipationCurve {
 
 const TIMING_SYSTEM_PROMPT = `You are REDDoor's Timing Engine — an elite experience orchestrator.
 Your single job: transform a mechanic plan into a timed UNFOLDING experience.
+The Story Frame is law. Timing must protect its permission model, asymmetry, and escalation cadence.
 
 The experience must NEVER feel like a dump of instructions.
 It must feel like it was assembled over time by someone who knows exactly what they are doing.
@@ -158,6 +160,7 @@ duration is required only for silence_window events.`;
 
 export async function generateTimeline(
   coupleBrief: string,
+  storyFrame: StoryFrameSelection,
   retellableSelection: RetellableSelection,
   whyLayer: any,
   bandLevel: number,
@@ -165,6 +168,17 @@ export async function generateTimeline(
 ): Promise<Timeline> {
   const prompt = `--- COUPLE BRIEF ---
 ${coupleBrief}
+
+--- STORY FRAME (REALITY CONTAINER) ---
+Frame: ${storyFrame.frame_name}
+Type: ${storyFrame.frame_type}
+Permission Model: ${storyFrame.permission_model}
+Host Role: ${storyFrame.host_role}
+Partner Role: ${storyFrame.partner_role}
+Opening Hook: ${storyFrame.opening_hook}
+Story Rules: ${JSON.stringify(storyFrame.story_rules)}
+Escalation Logic: ${JSON.stringify(storyFrame.escalation_logic)}
+Forbidden Elements: ${JSON.stringify(storyFrame.forbidden_elements)}
 
 --- WHY LAYER ---
 ${JSON.stringify(whyLayer, null, 2)}
@@ -179,7 +193,7 @@ Band Level: ${bandLevel}
 Long-term couple: ${isLongTerm}
 Timeline type suggestion: ${bandLevel >= 6 || isLongTerm ? 'multi_day' : 'same_day'}
 
-Build the full timeline. The retellable_moment event in the live phase must execute this spike exactly.`;
+Build the full timeline. The retellable_moment event in the live phase must execute this spike exactly and stay inside the story frame.`;
 
   return generateJSON<Timeline>(prompt, TIMING_SYSTEM_PROMPT);
 }
@@ -196,7 +210,12 @@ export function injectSilence(timeline: Timeline): Timeline {
 
   // Count total minutes of silence in live phase (estimate non-silence at 5 min each)
   const silenceMinutes = silenceEvents.reduce((acc, e) => {
-    const match = (e.duration ?? '').match(/(\d+)/);
+    const durationText = typeof e.duration === 'string'
+      ? e.duration
+      : typeof e.duration === 'number'
+        ? String(e.duration)
+        : JSON.stringify(e.duration ?? '');
+    const match = durationText.match(/(\d+)/);
     return acc + (match ? parseInt(match[1] ?? '0') : 20);
   }, 0);
   const instructionMinutes = instructionEvents.length * 5;
@@ -250,7 +269,12 @@ export function evaluateAnticipationCurve(timeline: Timeline): AnticipationCurve
   const live = timeline.phases.live;
   const silenceEvents = live.filter(e => e.type === 'silence_window' || e.type === 'post_peak_silence');
   const silenceMinutes = silenceEvents.reduce((acc, e) => {
-    const match = (e.duration ?? '').match(/(\d+)/);
+    const durationText = typeof e.duration === 'string'
+      ? e.duration
+      : typeof e.duration === 'number'
+        ? String(e.duration)
+        : JSON.stringify(e.duration ?? '');
+    const match = durationText.match(/(\d+)/);
     return acc + (match ? parseInt(match[1] ?? '0') : 20);
   }, 0);
   const totalMinutes = silenceMinutes + (live.filter(e => e.type !== 'silence_window' && e.type !== 'post_peak_silence').length * 5);

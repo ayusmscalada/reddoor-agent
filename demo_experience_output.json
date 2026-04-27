@@ -1,0 +1,693 @@
+{
+  "generated_at": "2026-04-27T19:34:13.957Z",
+  "selected_model": "gpt-4o",
+  "selected_attempt": 2,
+  "provider_hint": "OpenRouter (openai/gpt-4o)",
+  "quality_gate": {
+    "passed": true,
+    "reasons": [],
+    "metrics": {
+      "total_score": 7.7,
+      "personalization": 7,
+      "novelty": 7,
+      "retellable_alignment": 8,
+      "emotional_precision": 7,
+      "voice_authority": 8,
+      "tension_density": 8,
+      "feels_designed": true,
+      "has_story_frame": true,
+      "has_retellable": true,
+      "has_timeline": true,
+      "host_structure": true,
+      "partner_structure": true,
+      "generic_language_detected": false,
+      "poetic_overwrite_detected": false,
+      "has_full_scorecard": true,
+      "host_length": 1047,
+      "partner_length": 1279,
+      "strong_point_count": 3
+    }
+  },
+  "scores": {
+    "personalization": 7,
+    "emotional_depth": 8,
+    "novelty": 7,
+    "coherence": 8,
+    "desire_building": 8,
+    "retellable_alignment": 8,
+    "emotional_precision": 7,
+    "voice_authority": 8,
+    "tension_density": 8,
+    "total": 7.7,
+    "fail_reasons": [],
+    "strong_points": [
+      "Strong emotional progression and depth in both letters.",
+      "Clear tension and anticipation built through the pacing and preparation.",
+      "Unique and tailored experiences that reflect the couple's dynamics."
+    ],
+    "would_this_feel_designed_for_them": true
+  },
+  "demo_couple": {
+    "coupleId": "demo_physical_emotional_gap",
+    "relationshipLengthYears": 3,
+    "overallBandLevel": 5,
+    "host": {
+      "name": "Adrian",
+      "gender": "Male",
+      "bandLevel": 7,
+      "traits": [
+        "Confident but emotionally inconsistent",
+        "Likes control",
+        "Likes novelty",
+        "Likes anticipation"
+      ],
+      "wants": [
+        "Stronger physical intensity",
+        "A mission he can execute with precision",
+        "Permission to lead without sounding needy"
+      ]
+    },
+    "partner": {
+      "name": "Elena",
+      "gender": "Female",
+      "bandLevel": 5,
+      "traits": [
+        "Emotionally deep but slower to trust",
+        "Responsive to mystery",
+        "Responsive to attention",
+        "Responsive to subtle gestures"
+      ],
+      "wants": [
+        "Emotional certainty before escalation",
+        "To feel intentionally observed",
+        "To feel that something controlled is unfolding around her"
+      ]
+    },
+    "gap": "Physical intensity versus emotional certainty"
+  },
+  "story_frame": {
+    "frame_name": "Controlled Delay",
+    "frame_type": "countdown_directive",
+    "psychological_function": "Turns waiting into pressure so compliance feels like discipline rather than hesitation.",
+    "permission_model": "You are not hesitating. You are obeying a delay that increases the charge by refusing immediate payoff.",
+    "host_role": "Controller",
+    "partner_role": "Receiver",
+    "opening_hook": "Not yet. Hold the line exactly as instructed.",
+    "story_rules": [
+      "stay in character once the first signal lands",
+      "do not explain the frame while it is active",
+      "silence is default between meaningful beats",
+      "host and partner never receive mirrored information",
+      "every action must map to a real-world trigger or object",
+      "delay is the mechanic, not dead air",
+      "every wait must sharpen pressure, not flatten it",
+      "reveals come only after disciplined restraint"
+    ],
+    "escalation_logic": [
+      "Opening -> the frame establishes that timing is non-negotiable.",
+      "Delay -> one or more waits force both people to act with more control than usual.",
+      "Trigger -> a countdown edge or timed instruction releases the next stage.",
+      "Reveal -> the delay makes the reveal hit harder than an immediate move would.",
+      "Retellable Peak -> the most charged moment lands because something was intentionally withheld.",
+      "Morning After -> do not immediately unpack why the wait mattered."
+    ],
+    "forbidden_elements": [
+      "no casual joking once the frame is live",
+      "no breaking character to reassure too early",
+      "no over-explaining the psychology",
+      "no mirrored instructions across both channels",
+      "no apologizing for the delay",
+      "no busywork that dilutes the countdown"
+    ],
+    "retellable_alignment": "Best with delay, timing-twist, and reveal peaks where restraint itself becomes the engine. Preferred peak types: delay, timing_twist, reveal.",
+    "frame_confidence_score": 7,
+    "story_frame_debug": {
+      "selected_frame": "Controlled Delay",
+      "selection_reason": "Controlled Delay won because long-term routine disruption.",
+      "matched_gap": "high physical permission need",
+      "matched_profile": "mixed",
+      "permission_model_strength": "9/10 - You are not hesitating. You are obeying a delay that increases the charge by refusing immediate payoff.",
+      "novelty_score": "10/10"
+    }
+  },
+  "retellable_moment": {
+    "selector": {
+      "chosen_type": "delay",
+      "reason": "Scored 7 based on gap intelligence, profile mapping, and story frame alignment with Controlled Delay.",
+      "matched_gap": "\"\"...",
+      "matched_profile": "",
+      "matched_story_frame": "Controlled Delay",
+      "template": {
+        "type": "delay",
+        "description": "The expected climax is artificially paused. A strict silence or waiting period is enforced.",
+        "driver": "delay"
+      }
+    },
+    "mechanics": {
+      "type": "delay",
+      "setup": "The second room stays closed until the final beat. Candles mark a straight path to one chair. On the chair: an envelope with Elena's name, the bottle from their first weekend away, and a second glass already poured.",
+      "execution": "After the last silence, Adrian opens the door and says one word: \"Now.\" Elena walks in, sees the bottle she recognizes, and opens the envelope. Inside, in Adrian's handwriting: \"You never needed less from me. You needed to know I could slow myself down for you. That's why I made you wait.\" He lets her finish reading before he takes a single step toward her.",
+      "reveal": "Elena understands the delay was not performance. Adrian took the thing he usually uses for charge, control, and turned it into the thing she needs most before she gives more back: reassurance.",
+      "expected_effect": "The moment lands as emotional certainty first and physical permission second. It changes the meaning of every silence that came before."
+    }
+  },
+  "timeline": {
+    "timeline_type": "multi_day",
+    "phases": {
+      "pre": [
+        {
+          "id": "pre_1",
+          "type": "anticipation_signal",
+          "timing": "t-48h",
+          "channel": "app",
+          "trigger": "time",
+          "content": "You're going to need to be ready by 7 PM tomorrow.",
+          "tension_level": 2,
+          "visible_to": "host"
+        },
+        {
+          "id": "pre_2",
+          "type": "anticipation_signal",
+          "timing": "t-24h",
+          "channel": "app",
+          "trigger": "time",
+          "content": "Clear your evening plans. Something special is coming.",
+          "tension_level": 3,
+          "visible_to": "host"
+        },
+        {
+          "id": "pre_3",
+          "type": "anticipation_signal",
+          "timing": "t-6h",
+          "channel": "app",
+          "trigger": "time",
+          "content": "Tonight, patience will be your greatest ally.",
+          "tension_level": 3,
+          "visible_to": "host"
+        }
+      ],
+      "prep": [
+        {
+          "id": "prep_1",
+          "type": "prep_instruction",
+          "timing": "t-24h",
+          "channel": "app",
+          "trigger": "time",
+          "content": "Source a special bottle of wine. This will set the tone for the evening.",
+          "tension_level": 4,
+          "visible_to": "host"
+        },
+        {
+          "id": "prep_2",
+          "type": "prep_instruction",
+          "timing": "t-6h",
+          "channel": "app",
+          "trigger": "time",
+          "content": "Prepare the living room with soft lighting and music. Create an inviting atmosphere.",
+          "tension_level": 4,
+          "visible_to": "host"
+        },
+        {
+          "id": "prep_3",
+          "type": "prep_instruction",
+          "timing": "t-1h",
+          "channel": "app",
+          "trigger": "time",
+          "content": "Dress in something that makes you feel confident. The evening is about control and allure.",
+          "tension_level": 5,
+          "visible_to": "host"
+        }
+      ],
+      "live": [
+        {
+          "id": "live_1",
+          "type": "setup",
+          "timing": "t+0h",
+          "channel": "real_world",
+          "trigger": "time",
+          "content": "Invite Elena to join you in the living room. Offer her a glass of wine.",
+          "tension_level": 5,
+          "visible_to": "host"
+        },
+        {
+          "id": "live_2",
+          "type": "silence_window",
+          "timing": "t+0.5h",
+          "channel": "real_world",
+          "trigger": "time",
+          "content": "Enjoy the wine together in silence, letting the atmosphere build.",
+          "tension_level": 6,
+          "visible_to": "both",
+          "duration": 30
+        },
+        {
+          "id": "live_3",
+          "type": "trigger_event",
+          "timing": "t+1h",
+          "channel": "real_world",
+          "trigger": "action",
+          "content": "Gently take her hand and lead her to the next room, but stop at the threshold.",
+          "tension_level": 7,
+          "visible_to": "host"
+        },
+        {
+          "id": "live_4",
+          "type": "silence_window",
+          "timing": "t+1.15h",
+          "channel": "real_world",
+          "trigger": "time",
+          "content": "Stand together at the threshold, feeling the anticipation.",
+          "tension_level": 8,
+          "visible_to": "both",
+          "duration": 15
+        },
+        {
+          "id": "live_5",
+          "type": "trigger_event",
+          "timing": "t+1.3h",
+          "channel": "real_world",
+          "trigger": "action",
+          "content": "Whisper 'Not yet' and gently pull back, maintaining the tension.",
+          "tension_level": 9,
+          "visible_to": "host"
+        },
+        {
+          "id": "live_6",
+          "type": "silence_window",
+          "timing": "t+2h",
+          "channel": "real_world",
+          "trigger": "time",
+          "content": "Let the silence stretch, heightening the anticipation.",
+          "tension_level": 9,
+          "visible_to": "both",
+          "duration": 40
+        },
+        {
+          "id": "live_7",
+          "type": "retellable_moment",
+          "timing": "t+2.5h",
+          "channel": "real_world",
+          "trigger": "action",
+          "content": "Finally, lead her into the room, revealing a surprise setup that was hidden until now.",
+          "tension_level": 10,
+          "visible_to": "host"
+        },
+        {
+          "id": "live_8",
+          "type": "post_peak_silence",
+          "timing": "t+3h",
+          "channel": "real_world",
+          "trigger": "time",
+          "content": "Sit together in silence, absorbing the moment.",
+          "tension_level": 6,
+          "visible_to": "both",
+          "duration": 20
+        }
+      ],
+      "post": [
+        {
+          "id": "post_1",
+          "type": "morning_after",
+          "timing": "t+12h",
+          "channel": "app",
+          "trigger": "time",
+          "content": "Do not explain anything you planned last night. Let the mystery linger.",
+          "tension_level": 3,
+          "visible_to": "host"
+        },
+        {
+          "id": "post_2",
+          "type": "morning_after",
+          "timing": "t+14h",
+          "channel": "app",
+          "trigger": "time",
+          "content": "If she brings it up, say only: 'I knew what I was doing.'",
+          "tension_level": 4,
+          "visible_to": "host"
+        }
+      ]
+    }
+  },
+  "timeline_debug": {
+    "timeline_type": "multi_day",
+    "anticipation_score": 10,
+    "silence_ratio": 0.84,
+    "peak_position": 0.75,
+    "pacing_quality": "strong",
+    "issues": [],
+    "event_count": {
+      "pre": 3,
+      "prep": 3,
+      "live": 8,
+      "post": 2
+    }
+  },
+  "resilience_debug": {
+    "resilience_score": 10,
+    "failure_points": [],
+    "fallback_coverage": 1,
+    "retellable_protected": true
+  },
+  "host_output": "---OPENING---\nDo not rush this.\nDelay is the point.\nShe does not need you softer tonight. She needs you slower.\nIf you can hold the pace without grabbing for payoff, she will feel understood.\n\n---PREP---\n- 24 hours out → Buy the bottle from your first weekend away. Chill it. Do not mention it.\n- T-minus 6 hours → Set the living room first. Low light. Low music. Nothing that looks staged.\n- One hour before arrival → In the other room, light the candles and leave one envelope on the chair. Write this by hand: \"You never needed less from me. You needed to know I could slow myself down for you. That's why I made you wait.\"\n- At her arrival → Pour the wine after she sits. Keep your voice low. Answer nothing twice.\n- 15 minutes before the door opens → Put her phone face down. Leave it there.\n\n---LIVE---\n1. Bring Elena into the living room. Wine first. No explanation.\n2. Hold thirty minutes of silence. Let her feel that you are not taking pace away from her.\n3. Take her to the closed door. Stop at the threshold. Do not open it.\n4. Say \"Not yet.\" Step back. Keep your hands off the handle until the silence starts to hurt.\n5. When the last stretch ends, open the door and say, \"Now.\" Let her find the envelope, the second glass, and the bottle from the trip she still remembers. Do not touch her until she looks up first.\n\n---MORNING AFTER---\nIf she asks when you started planning it, say: \"Before you got here.\"\nThen stop.",
+  "partner_output": "---OPENING---\nAt 6 PM, there is an envelope on the table.\nNo name. Just yours.\nThat is the first sign he is not going to rush you tonight.\nInside: \"Tonight is yours. Begin when you're ready.\"\nNothing else.\n\n---PREP---\n- 6:15 PM → Wear the outfit that makes you feel hard to interrupt. Do not ask what it is for.\n- 6:30 PM → Leave your phone face down. Do not check it again tonight.\n- 6:45 PM → If he asks you to close your eyes, do it. No joke. No rescue question.\n\n---LIVE---\n- 7 PM → He gives you wine and almost no explanation. The strange part is not the mystery. It is how unhurried he is.\n- 7:30 PM → He leads you to a closed door and stops. Stay there with him. Let him prove he can hold the pace without taking it from you.\n- When he says \"Not yet.\" → Believe him. He is not withholding. He is showing you he can slow himself down.\n- When the door opens → Read what he wrote before you look back at him. That is the real reveal.\n\n---MORNING AFTER---\nDo not ask for the full explanation right away.\nKeep the note. It will say more the second time than it did the first.",
+  "debug_output": {
+    "gap_intelligence": {
+      "gaps": {
+        "physical_intensity_vs_emotional_certainty": {
+          "host": "Host wants stronger physical intensity and more control.",
+          "partner": "Partner wants emotional certainty before escalation."
+        },
+        "novelty_vs_mystery": {
+          "host": "Host wants novelty.",
+          "partner": "Partner wants mystery."
+        },
+        "anticipation_vs_attention_and_subtle_gestures": {
+          "host": "Host wants anticipation.",
+          "partner": "Partner wants attention and subtle gestures."
+        }
+      }
+    },
+    "why_layer": {
+      "emotional_drivers": {
+        "host": {
+          "desire_for_physical_intensity": "The host seeks a deeper connection through physical intensity, believing it will strengthen the bond and create memorable experiences. This desire is driven by a need for excitement and a sense of control, which provides a feeling of empowerment and fulfillment.",
+          "craving_for_novelty": "The host is motivated by a desire for new experiences and unpredictability, which fuels their sense of adventure and keeps the relationship dynamic and engaging.",
+          "anticipation_as_a_thrill": "The host finds excitement in the build-up and anticipation of events, which adds a layer of thrill and keeps their interest piqued."
+        },
+        "partner": {
+          "need_for_emotional_certainty": "The partner prioritizes emotional security as a foundation for trust and intimacy, ensuring that they feel safe and valued in the relationship. This need is driven by a desire for stability and reassurance.",
+          "preference_for_mystery": "The partner values subtlety and mystery, which allows them to explore the relationship at a comfortable pace and maintain a sense of intrigue and depth.",
+          "attention_and_subtle_gestures": "The partner seeks attention through small, meaningful gestures, which affirm their importance and reinforce emotional bonds, providing a sense of being cherished and understood."
+        }
+      },
+      "invisible_objectives": {
+        "host": {
+          "creating_memorable_experiences": "The host aims to create unforgettable moments that solidify the relationship's significance.",
+          "maintaining_engagement": "By introducing novelty, the host seeks to keep the relationship lively and prevent stagnation.",
+          "building_excitement": "The host wants to maintain a sense of excitement and anticipation to enhance their emotional connection."
+        },
+        "partner": {
+          "establishing_trust": "The partner's objective is to build a foundation of trust that allows for deeper emotional and physical connection.",
+          "fostering_intimacy": "Through mystery and subtlety, the partner aims to deepen the emotional intimacy and connection.",
+          "feeling_valued": "The partner seeks to feel valued through attention and small gestures, reinforcing their emotional security."
+        }
+      }
+    },
+    "story_frame": {
+      "frame_name": "Controlled Delay",
+      "frame_type": "countdown_directive",
+      "psychological_function": "Turns waiting into pressure so compliance feels like discipline rather than hesitation.",
+      "permission_model": "You are not hesitating. You are obeying a delay that increases the charge by refusing immediate payoff.",
+      "host_role": "Controller",
+      "partner_role": "Receiver",
+      "opening_hook": "Not yet. Hold the line exactly as instructed.",
+      "story_rules": [
+        "stay in character once the first signal lands",
+        "do not explain the frame while it is active",
+        "silence is default between meaningful beats",
+        "host and partner never receive mirrored information",
+        "every action must map to a real-world trigger or object",
+        "delay is the mechanic, not dead air",
+        "every wait must sharpen pressure, not flatten it",
+        "reveals come only after disciplined restraint"
+      ],
+      "escalation_logic": [
+        "Opening -> the frame establishes that timing is non-negotiable.",
+        "Delay -> one or more waits force both people to act with more control than usual.",
+        "Trigger -> a countdown edge or timed instruction releases the next stage.",
+        "Reveal -> the delay makes the reveal hit harder than an immediate move would.",
+        "Retellable Peak -> the most charged moment lands because something was intentionally withheld.",
+        "Morning After -> do not immediately unpack why the wait mattered."
+      ],
+      "forbidden_elements": [
+        "no casual joking once the frame is live",
+        "no breaking character to reassure too early",
+        "no over-explaining the psychology",
+        "no mirrored instructions across both channels",
+        "no apologizing for the delay",
+        "no busywork that dilutes the countdown"
+      ],
+      "retellable_alignment": "Best with delay, timing-twist, and reveal peaks where restraint itself becomes the engine. Preferred peak types: delay, timing_twist, reveal.",
+      "frame_confidence_score": 7,
+      "story_frame_debug": {
+        "selected_frame": "Controlled Delay",
+        "selection_reason": "Controlled Delay won because long-term routine disruption.",
+        "matched_gap": "high physical permission need",
+        "matched_profile": "mixed",
+        "permission_model_strength": "9/10 - You are not hesitating. You are obeying a delay that increases the charge by refusing immediate payoff.",
+        "novelty_score": "10/10"
+      }
+    },
+    "story_frame_debug": {
+      "selected_frame": "Controlled Delay",
+      "selection_reason": "Controlled Delay won because long-term routine disruption.",
+      "matched_gap": "high physical permission need",
+      "matched_profile": "mixed",
+      "permission_model_strength": "9/10 - You are not hesitating. You are obeying a delay that increases the charge by refusing immediate payoff.",
+      "novelty_score": "10/10"
+    },
+    "selected_mechanics": {
+      "venue": {
+        "id": "venue_mechanic",
+        "type": "venue",
+        "action": "The host sets up a series of candles leading to a cozy seating area, ensuring the area is comfortable and inviting. The closed door nearby is subtly highlighted to pique curiosity.",
+        "story_reason": "To create an atmosphere of anticipation and mystery, aligning with the partner's preference for subtle gestures and the host's desire for physical intensity.",
+        "tension_driver": "anticipation",
+        "target_effect": "The partner feels intrigued and valued, setting the stage for heightened emotional engagement."
+      },
+      "transit": {
+        "id": "transit_mechanic",
+        "type": "transit",
+        "action": "The host hands the partner a sealed envelope with a timed instruction to open it only after a specific chime, which is set to occur during their time together. The chime is a gentle sound that won't disrupt the mood.",
+        "story_reason": "To build anticipation and create a controlled delay, enhancing the thrill for the host and emotional certainty for the partner.",
+        "tension_driver": "delay",
+        "target_effect": "The partner experiences a mix of curiosity and excitement, reinforcing the emotional bond."
+      },
+      "home": {
+        "id": "home_mechanic",
+        "type": "home",
+        "action": "The host prepares a playlist that plays softly in the background, with a specific song as the signal for the next action, ensuring the partner is aware of this cue. The playlist includes songs that are meaningful to both, enhancing emotional connection.",
+        "story_reason": "To maintain a sense of control and discipline, while subtly guiding the partner through the experience.",
+        "tension_driver": "attention",
+        "target_effect": "The partner feels a deepening connection through the shared experience, appreciating the attention to detail."
+      },
+      "retellableMoment": {
+        "type": "delay",
+        "setup": "The second room stays closed until the final beat. Candles mark a straight path to one chair. On the chair: an envelope with Elena's name, the bottle from their first weekend away, and a second glass already poured.",
+        "execution": "After the last silence, Adrian opens the door and says one word: \"Now.\" Elena walks in, sees the bottle she recognizes, and opens the envelope. Inside, in Adrian's handwriting: \"You never needed less from me. You needed to know I could slow myself down for you. That's why I made you wait.\" He lets her finish reading before he takes a single step toward her.",
+        "reveal": "Elena understands the delay was not performance. Adrian took the thing he usually uses for charge, control, and turned it into the thing she needs most before she gives more back: reassurance.",
+        "expected_effect": "The moment lands as emotional certainty first and physical permission second. It changes the meaning of every silence that came before."
+      }
+    },
+    "retellable_selection": {
+      "chosen_type": "delay",
+      "reason": "Scored 7 based on gap intelligence, profile mapping, and story frame alignment with Controlled Delay.",
+      "matched_gap": "\"\"...",
+      "matched_profile": "",
+      "matched_story_frame": "Controlled Delay",
+      "template": {
+        "type": "delay",
+        "description": "The expected climax is artificially paused. A strict silence or waiting period is enforced.",
+        "driver": "delay"
+      }
+    },
+    "timeline": {
+      "timeline_type": "multi_day",
+      "phases": {
+        "pre": [
+          {
+            "id": "pre_1",
+            "type": "anticipation_signal",
+            "timing": "t-48h",
+            "channel": "app",
+            "trigger": "time",
+            "content": "You're going to need to be ready by 7 PM tomorrow.",
+            "tension_level": 2,
+            "visible_to": "host"
+          },
+          {
+            "id": "pre_2",
+            "type": "anticipation_signal",
+            "timing": "t-24h",
+            "channel": "app",
+            "trigger": "time",
+            "content": "Clear your evening plans. Something special is coming.",
+            "tension_level": 3,
+            "visible_to": "host"
+          },
+          {
+            "id": "pre_3",
+            "type": "anticipation_signal",
+            "timing": "t-6h",
+            "channel": "app",
+            "trigger": "time",
+            "content": "Tonight, patience will be your greatest ally.",
+            "tension_level": 3,
+            "visible_to": "host"
+          }
+        ],
+        "prep": [
+          {
+            "id": "prep_1",
+            "type": "prep_instruction",
+            "timing": "t-24h",
+            "channel": "app",
+            "trigger": "time",
+            "content": "Source a special bottle of wine. This will set the tone for the evening.",
+            "tension_level": 4,
+            "visible_to": "host"
+          },
+          {
+            "id": "prep_2",
+            "type": "prep_instruction",
+            "timing": "t-6h",
+            "channel": "app",
+            "trigger": "time",
+            "content": "Prepare the living room with soft lighting and music. Create an inviting atmosphere.",
+            "tension_level": 4,
+            "visible_to": "host"
+          },
+          {
+            "id": "prep_3",
+            "type": "prep_instruction",
+            "timing": "t-1h",
+            "channel": "app",
+            "trigger": "time",
+            "content": "Dress in something that makes you feel confident. The evening is about control and allure.",
+            "tension_level": 5,
+            "visible_to": "host"
+          }
+        ],
+        "live": [
+          {
+            "id": "live_1",
+            "type": "setup",
+            "timing": "t+0h",
+            "channel": "real_world",
+            "trigger": "time",
+            "content": "Invite Elena to join you in the living room. Offer her a glass of wine.",
+            "tension_level": 5,
+            "visible_to": "host"
+          },
+          {
+            "id": "live_2",
+            "type": "silence_window",
+            "timing": "t+0.5h",
+            "channel": "real_world",
+            "trigger": "time",
+            "content": "Enjoy the wine together in silence, letting the atmosphere build.",
+            "tension_level": 6,
+            "visible_to": "both",
+            "duration": 30
+          },
+          {
+            "id": "live_3",
+            "type": "trigger_event",
+            "timing": "t+1h",
+            "channel": "real_world",
+            "trigger": "action",
+            "content": "Gently take her hand and lead her to the next room, but stop at the threshold.",
+            "tension_level": 7,
+            "visible_to": "host"
+          },
+          {
+            "id": "live_4",
+            "type": "silence_window",
+            "timing": "t+1.15h",
+            "channel": "real_world",
+            "trigger": "time",
+            "content": "Stand together at the threshold, feeling the anticipation.",
+            "tension_level": 8,
+            "visible_to": "both",
+            "duration": 15
+          },
+          {
+            "id": "live_5",
+            "type": "trigger_event",
+            "timing": "t+1.3h",
+            "channel": "real_world",
+            "trigger": "action",
+            "content": "Whisper 'Not yet' and gently pull back, maintaining the tension.",
+            "tension_level": 9,
+            "visible_to": "host"
+          },
+          {
+            "id": "live_6",
+            "type": "silence_window",
+            "timing": "t+2h",
+            "channel": "real_world",
+            "trigger": "time",
+            "content": "Let the silence stretch, heightening the anticipation.",
+            "tension_level": 9,
+            "visible_to": "both",
+            "duration": 40
+          },
+          {
+            "id": "live_7",
+            "type": "retellable_moment",
+            "timing": "t+2.5h",
+            "channel": "real_world",
+            "trigger": "action",
+            "content": "Finally, lead her into the room, revealing a surprise setup that was hidden until now.",
+            "tension_level": 10,
+            "visible_to": "host"
+          },
+          {
+            "id": "live_8",
+            "type": "post_peak_silence",
+            "timing": "t+3h",
+            "channel": "real_world",
+            "trigger": "time",
+            "content": "Sit together in silence, absorbing the moment.",
+            "tension_level": 6,
+            "visible_to": "both",
+            "duration": 20
+          }
+        ],
+        "post": [
+          {
+            "id": "post_1",
+            "type": "morning_after",
+            "timing": "t+12h",
+            "channel": "app",
+            "trigger": "time",
+            "content": "Do not explain anything you planned last night. Let the mystery linger.",
+            "tension_level": 3,
+            "visible_to": "host"
+          },
+          {
+            "id": "post_2",
+            "type": "morning_after",
+            "timing": "t+14h",
+            "channel": "app",
+            "trigger": "time",
+            "content": "If she brings it up, say only: 'I knew what I was doing.'",
+            "tension_level": 4,
+            "visible_to": "host"
+          }
+        ]
+      }
+    },
+    "timeline_debug": {
+      "timeline_type": "multi_day",
+      "anticipation_score": 10,
+      "silence_ratio": 0.84,
+      "peak_position": 0.75,
+      "pacing_quality": "strong",
+      "issues": [],
+      "event_count": {
+        "pre": 3,
+        "prep": 3,
+        "live": 8,
+        "post": 2
+      }
+    },
+    "resilience_debug": {
+      "resilience_score": 10,
+      "failure_points": [],
+      "fallback_coverage": 1,
+      "retellable_protected": true
+    }
+  },
+  "generation_attempts": []
+}

@@ -6,6 +6,7 @@ import { computeGapIntelligence } from './gapIntelligence';
 import { generateWhyLayer } from './whyEngine';
 import { inferProfile } from './intimacyProfile';
 import { selectRetellableMoment } from './retellableSelector';
+import { selectStoryFrame } from './storyFrameEngine';
 import { sharpenOutput } from './emotionalSharpening';
 import { refineVoice } from './voiceEngine';
 import { evaluateTensionDensity } from './emotionalSharpening';
@@ -208,15 +209,34 @@ export async function runExperience(coupleId: string) {
   // WHY Engine
   const whyLayer = await generateWhyLayer(brief, narratives, gapData);
 
-  // NEW: Deterministic Retellable Moment Selector
-  // Analyzes all prior layers (Gap, Profile, Brief constraints) to pinpoint the exact psychological climax mechanism needed.
-  const isLongTerm = (coupleData.wishes.join(' ').toLowerCase().includes('years') || false); // basic heuristic check for mock
+  const isLongTerm = /years|long[- ]term|married|kids|routine|predictable/i.test(coupleData.wishes.join(' '));
+  const storyFrameBrief = [
+    brief,
+    `BAND LEVEL: ${coupleData.bandLevel}`,
+    `LONG_TERM_HINT: ${isLongTerm}`,
+    `STORY_FRAME_HISTORY: ${memory.storyFrameHistory?.join(' | ') || 'none'}`,
+    `RETELLABLE_HISTORY: ${memory.retellableHistory?.join(' | ') || 'none'}`
+  ].join('\n');
+
+  const storyFrame = selectStoryFrame(
+    storyFrameBrief,
+    gapData,
+    whyLayer,
+    profiles,
+    null
+  );
+
+  console.log(`[StoryFrame] Selected ${storyFrame.frame_name} (${storyFrame.frame_type}) | Confidence ${storyFrame.frame_confidence_score}/10`);
+
+  // Deterministic Retellable Moment Selector
+  // The story frame defines the reality container before the peak shape is chosen.
   const retellableSelection = selectRetellableMoment(
     gapData,
     profiles,
     coupleData.bandLevel,
-    memory.pastMechanicsAvoid || [],
-    isLongTerm
+    memory.retellableHistory || [],
+    isLongTerm,
+    storyFrame
   );
 
   console.log(`[Selector] Chose Retellable Pattern: ${retellableSelection.chosen_type} (Tension Driver: ${retellableSelection.template.driver})`);
@@ -224,8 +244,13 @@ export async function runExperience(coupleId: string) {
   // Pass 3 — Mechanic Selection with Validation & Retries
   let mechanics: ExperiencePlan | null = null;
   for (let i = 0; i < 3; i++) {
-    // We now inject the pre-selected Retellable Moment framework directly into the mechanic generator context
-    mechanics = await selectMechanics(coupleData.bandLevel, memory.pastMechanicsAvoid || [], whyLayer, retellableSelection);
+    mechanics = await selectMechanics(
+      coupleData.bandLevel,
+      memory.pastMechanicsAvoid || [],
+      whyLayer,
+      retellableSelection,
+      storyFrame
+    );
     const isValid = validatePlan(mechanics, coupleData.bandLevel, memory.pastMechanicsAvoid || []);
     if (isValid) break;
     console.warn(`[MechanicSelection] Retry ${i + 1}: plan invalid or missing strong retellable piece, retrying...`);
@@ -245,6 +270,7 @@ export async function runExperience(coupleId: string) {
   console.log('[TimingEngine] Generating temporal timeline...');
   let timeline = await generateTimeline(
     brief,
+    storyFrame,
     retellableSelection,
     whyLayer,
     coupleData.bandLevel,
@@ -285,6 +311,8 @@ export async function runExperience(coupleId: string) {
   const hostContext = [
     `--- COUPLE BRIEF ---`,
     brief,
+    `--- STORY FRAME (REALITY CONTAINER) ---`,
+    JSON.stringify(storyFrame),
     `--- HOST EMOTIONAL OBJECTIVE ---`,
     JSON.stringify(whyLayer.host_motivations),
     `--- GAP TO BRIDGE ---`,
@@ -308,6 +336,16 @@ export async function runExperience(coupleId: string) {
   ].join('\n');
 
   const partnerContext = [
+    `--- STORY FRAME (PARTNER REALITY ONLY) ---`,
+    JSON.stringify({
+      frame_name: storyFrame.frame_name,
+      frame_type: storyFrame.frame_type,
+      permission_model: storyFrame.permission_model,
+      partner_role: storyFrame.partner_role,
+      opening_hook: storyFrame.opening_hook,
+      story_rules: storyFrame.story_rules,
+      forbidden_elements: storyFrame.forbidden_elements
+    }),
     `--- PARTNER EMOTIONAL OBJECTIVE ---`,
     JSON.stringify(whyLayer.partner_motivations),
     `--- WHAT PARTNER FEELS (NOT WHAT THEY KNOW) ---`,
@@ -331,15 +369,26 @@ export async function runExperience(coupleId: string) {
   );
 
   // Save + return with debug state
-  const saved = await saveExperience({ coupleId, hostLetter, partnerLetter });
+  const saved = await saveExperience({
+    coupleId,
+    hostLetter,
+    partnerLetter,
+    storyFrame: storyFrame.frame_name,
+    retellableType: retellableSelection.chosen_type
+  });
 
   return {
     ...saved,
+    hostLetter,
+    partnerLetter,
     debug: {
       gap_intelligence: gapData,
       why_layer: whyLayer,
+      story_frame: storyFrame,
+      story_frame_debug: storyFrame.story_frame_debug,
       selected_mechanics: improvedMechanics,
       retellable_selection: retellableSelection,
+      timeline,
       timeline_debug: {
         timeline_type: timeline.timeline_type,
         anticipation_score: anticipationCurve.anticipation_score,

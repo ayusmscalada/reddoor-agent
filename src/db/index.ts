@@ -13,6 +13,69 @@ export interface CoupleData {
   partnerName: string;
   bandLevel: number;
   wishes: string[];
+  relationshipLengthYears?: number;
+  hostGender?: string;
+  partnerGender?: string;
+  hostBandLevel?: number;
+  partnerBandLevel?: number;
+  hostTraits?: string[];
+  partnerTraits?: string[];
+  gapFocus?: string;
+}
+
+
+async function persistExperienceSignals(
+  coupleId: string,
+  experienceId: string | null,
+  storyFrame?: string,
+  retellableType?: string
+): Promise<void> {
+  if (supabaseUrl === 'https://placeholder.supabase.co') {
+    return;
+  }
+
+  const writes: Promise<void>[] = [];
+
+  if (storyFrame) {
+    writes.push((async () => {
+      const payload: Record<string, string> = {
+        couple_id: coupleId,
+        frame_name: storyFrame
+      };
+      if (experienceId) {
+        payload.experience_id = experienceId;
+      }
+
+      const { error } = await supabase.from('story_frame_history').insert(payload);
+      if (error) {
+        throw error;
+      }
+    })());
+  }
+
+  if (retellableType) {
+    writes.push((async () => {
+      const payload: Record<string, string> = {
+        couple_id: coupleId,
+        retellable_type: retellableType
+      };
+      if (experienceId) {
+        payload.experience_id = experienceId;
+      }
+
+      const { error } = await supabase.from('retellable_history').insert(payload);
+      if (error) {
+        throw error;
+      }
+    })());
+  }
+
+  const results = await Promise.allSettled(writes);
+  for (const result of results) {
+    if (result.status === 'rejected') {
+      console.warn('Experience history persistence skipped:', result.reason);
+    }
+  }
 }
 
 // Pass 1 helper
@@ -58,6 +121,33 @@ export async function getCoupleData(coupleId: string): Promise<CoupleData> {
       return { coupleId, hostName: 'Grace', partnerName: 'Hank', bandLevel: 3, wishes: ['Push our boundaries completely', 'Something we have literally never tried'] };
     case 'case5_long_term':
       return { coupleId, hostName: 'Ivy', partnerName: 'Jack', bandLevel: 2, wishes: ['Reignite the spark from 12 years ago', 'Break the routine of the kids and work'] };
+    case 'demo_physical_emotional_gap':
+      return {
+        coupleId,
+        hostName: 'Adrian',
+        partnerName: 'Elena',
+        bandLevel: 5,
+        relationshipLengthYears: 3,
+        hostGender: 'Male',
+        partnerGender: 'Female',
+        hostBandLevel: 7,
+        partnerBandLevel: 5,
+        hostTraits: [
+          'Confident but emotionally inconsistent',
+          'Wants stronger physical intensity',
+          'Likes control, novelty, anticipation'
+        ],
+        partnerTraits: [
+          'Emotionally deep but slower to trust',
+          'Wants emotional certainty before escalation',
+          'Likes mystery, attention, subtle gestures'
+        ],
+        gapFocus: 'Physical intensity versus emotional certainty gap',
+        wishes: [
+          'Host wants stronger physical intensity, more control, novelty, and anticipation after three years together',
+          'Partner wants emotional certainty before escalation, mystery, attention, and subtle gestures after three years together'
+        ]
+      };
     default:
       return {
         coupleId,
@@ -70,7 +160,13 @@ export async function getCoupleData(coupleId: string): Promise<CoupleData> {
 }
 
 
-export async function saveExperience(data: { coupleId: string, hostLetter: string, partnerLetter: string }) {
+export async function saveExperience(data: {
+  coupleId: string;
+  hostLetter: string;
+  partnerLetter: string;
+  storyFrame?: string;
+  retellableType?: string;
+}) {
   if (supabaseUrl !== 'https://placeholder.supabase.co') {
     const { data: result, error } = await supabase
       .from('experiences')
@@ -83,7 +179,16 @@ export async function saveExperience(data: { coupleId: string, hostLetter: strin
       .select()
       .single();
       
-    if (error) console.error("Error saving experience:", error);
+    if (error || !result) {
+      console.error("Error saving experience:", error);
+      return {
+        id: 'mock-exp-local-fallback',
+        ...data,
+        status: 'generated'
+      };
+    }
+
+    await persistExperienceSignals(data.coupleId, (result as { id?: string } | null)?.id ?? null, data.storyFrame, data.retellableType);
     return result;
   }
   

@@ -2509,3 +2509,815 @@ Call log:
 2026-04-27 11:23:25 [INFO] reddoor_scraper — [Discover] Query 'unrequited love slow burn' complete: 1 unique stories
 2026-04-27 11:23:25 [INFO] reddoor_scraper — [Discover] Total so far: 2 stories
 2026-04-27 11:23:25 [INFO] reddoor_scraper — [Discover] Starting query: 'enemies to lovers slow burn' (target: 200)
+2026-04-27 11:23:47 [INFO] reddoor_scraper — [Discover] Query 'enemies to lovers slow burn' page 1: +0 new (0 total)
+2026-04-27 11:23:47 [INFO] reddoor_scraper — [Discover] All results on page 1 already seen — stopping query
+2026-04-27 11:23:47 [INFO] reddoor_scraper — [Discover] Query 'enemies to lovers slow burn' complete: 0 unique stories
+2026-04-27 11:23:47 [INFO] reddoor_scraper — [Discover] Total so far: 2 stories
+2026-04-27 11:23:47 [INFO] reddoor_scraper — [Discover] Starting query: 'arranged marriage romance tension' (target: 200)
+2026-04-27 11:24:08 [INFO] reddoor_scraper — [Discover] Query 'arranged marriage romance tension' page 1: +0 new (0 total)
+2026-04-27 11:24:08 [INFO] reddoor_scraper — [Discover] All results on page 1 already seen — stopping query
+2026-04-27 11:24:08 [INFO] reddoor_scraper — [Discover] Query 'arranged marriage romance tension' complete: 0 unique stories
+2026-04-27 11:24:08 [INFO] reddoor_scraper — [Discover] Total so far: 2 stories
+2026-04-27 11:24:08 [INFO] reddoor_scraper — [Discover] Starting query: 'one night stand second chance' (target: 200)
+2026-04-27 11:24:29 [INFO] reddoor_scraper — [Discover] Query 'one night stand second chance' page 1: +0 new (0 total)
+2026-04-27 11:24:29 [INFO] reddoor_scraper — [Discover] All results on page 1 already seen — stopping query
+2026-04-27 11:24:29 [INFO] reddoor_scraper — [Discover] Query 'one night stand second chance' complete: 0 unique stories
+2026-04-27 11:24:29 [INFO] reddoor_scraper — [Discover] Total so far: 2 stories
+2026-04-27 11:24:29 [INFO] reddoor_scraper — [Discover] Starting query: 'bodyguard romance tension' (target: 200)
+2026-04-27 11:24:51 [INFO] reddoor_scraper — [Discover] Query 'bodyguard romance tension' page 1: +0 new (0 total)
+2026-04-27 11:24:51 [INFO] reddoor_scraper — [Discover] All results on page 1 already seen — stopping query
+2026-04-27 11:24:51 [INFO] reddoor_scraper — [Discover] Query 'bodyguard romance tension' complete: 0 unique stories
+2026-04-27 11:24:52 [INFO] reddoor_scraper — [Discover] Total so far: 2 stories
+2026-04-27 11:24:52 [INFO] reddoor_scraper — [Discover] Starting query: 'CEO romance slow burn' (target: 200)
+2026-04-27 11:25:13 [INFO] reddoor_scraper — [Discover] Query 'CEO romance slow burn' page 1: +0 new (0 total)
+2026-04-27 11:25:13 [INFO] reddoor_scraper — [Discover] All results on page 1 already seen — stopping query
+2026-04-27 11:25:13 [INFO] reddoor_scraper — [Discover] Query 'CEO romance slow burn' complete: 0 unique stories
+2026-04-27 11:25:13 [INFO] reddoor_scraper — [Discover] Total so far: 2 stories
+2026-04-27 11:25:13 [INFO] reddoor_scraper — [Discover] Starting query: 'dark romance emotional intensity' (target: 200)
+2026-04-27 11:25:34 [INFO] reddoor_scraper — [Discover] Query 'dark romance emotional intensity' page 1: +0 new (0 total)
+2026-04-27 11:25:34 [INFO] reddoor_scraper — [Discover] All results on page 1 already seen — stopping query
+2026-04-27 11:25:34 [INFO] reddoor_scraper — [Discover] Query 'dark romance emotional intensity' complete: 0 unique stories
+2026-04-27 11:25:34 [INFO] reddoor_scraper — [Discover] Total so far: 2 stories
+2026-04-27 11:25:34 [INFO] reddoor_scraper — [Discover] Starting query: 'soulmate romance anticipation' (target: 200)
+2026-04-27 11:25:56 [INFO] reddoor_scraper — [Discover] Query 'soulmate romance anticipation' page 1: +0 new (0 total)
+2026-04-27 11:25:56 [INFO] reddoor_scraper — [Discover] All results on page 1 already seen — stopping query
+2026-04-27 11:25:56 [INFO] reddoor_scraper — [Discover] Query 'soulmate romance anticipation' complete: 0 unique stories
+2026-04-27 11:25:56 [INFO] reddoor_scraper — [Discover] Total so far: 2 stories
+2026-04-27 11:25:56 [INFO] reddoor_scraper — [Discover] Starting query: 'childhood friends lovers tension' (target: 200)
+2026-04-27 11:26:17 [INFO] reddoor_scraper — [Discover] Query 'childhood friends lovers tension' page 1: +0 new (0 total)
+2026-04-27 11:26:17 [INFO] reddoor_scraper — [Discover] All results on page 1 already seen — stopping query
+2026-04-27 11:26:17 [INFO] reddoor_scraper — [Discover] Query 'childhood friends lovers tension' complete: 0 unique stories
+2026-04-27 11:26:17 [INFO] reddoor_scraper — [Discover] Total so far: 2 stories
+2026-04-27 11:26:17 [INFO] reddoor_scraper — [Discover] Starting query: 'fake dating tension' (target: 200)
+2026-04-27 11:26:38 [INFO] reddoor_scraper — [Discover] Query 'fake dating tension' page 1: +18 new (18 total)
+2026-04-27 11:27:00 [INFO] reddoor_scraper — [Discover] Query 'fake dating tension' page 2: +0 new (18 total)
+2026-04-27 11:27:00 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:27:00 [INFO] reddoor_scraper — [Discover] Query 'fake dating tension' complete: 18 unique stories
+2026-04-27 11:27:00 [INFO] reddoor_scraper — [Discover] Total so far: 20 stories
+2026-04-27 11:27:00 [INFO] reddoor_scraper — [Discover] Starting query: 'grumpy x sunshine romance' (target: 200)
+2026-04-27 11:27:21 [INFO] reddoor_scraper — [Discover] Query 'grumpy x sunshine romance' page 1: +13 new (13 total)
+2026-04-27 11:27:43 [INFO] reddoor_scraper — [Discover] Query 'grumpy x sunshine romance' page 2: +0 new (13 total)
+2026-04-27 11:27:43 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:27:43 [INFO] reddoor_scraper — [Discover] Query 'grumpy x sunshine romance' complete: 13 unique stories
+2026-04-27 11:27:43 [INFO] reddoor_scraper — [Discover] Total so far: 33 stories
+2026-04-27 11:27:43 [INFO] reddoor_scraper — [Discover] Starting query: 'enemies with benefits slow burn' (target: 200)
+2026-04-27 11:28:04 [INFO] reddoor_scraper — [Discover] Query 'enemies with benefits slow burn' page 1: +17 new (17 total)
+2026-04-27 11:28:25 [INFO] reddoor_scraper — [Discover] Query 'enemies with benefits slow burn' page 2: +0 new (17 total)
+2026-04-27 11:28:25 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:28:25 [INFO] reddoor_scraper — [Discover] Query 'enemies with benefits slow burn' complete: 17 unique stories
+2026-04-27 11:28:25 [INFO] reddoor_scraper — [Discover] Total so far: 50 stories
+2026-04-27 11:28:25 [INFO] reddoor_scraper — [Discover] Starting query: 'forced proximity romance' (target: 200)
+2026-04-27 11:28:47 [INFO] reddoor_scraper — [Discover] Query 'forced proximity romance' page 1: +13 new (13 total)
+2026-04-27 11:29:08 [INFO] reddoor_scraper — [Discover] Query 'forced proximity romance' page 2: +0 new (13 total)
+2026-04-27 11:29:08 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:29:08 [INFO] reddoor_scraper — [Discover] Query 'forced proximity romance' complete: 13 unique stories
+2026-04-27 11:29:08 [INFO] reddoor_scraper — [Discover] Total so far: 63 stories
+2026-04-27 11:29:08 [INFO] reddoor_scraper — [Discover] Starting query: 'stolen glances romance' (target: 200)
+2026-04-27 11:29:29 [INFO] reddoor_scraper — [Discover] Query 'stolen glances romance' page 1: +11 new (11 total)
+2026-04-27 11:29:50 [INFO] reddoor_scraper — [Discover] Query 'stolen glances romance' page 2: +0 new (11 total)
+2026-04-27 11:29:50 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:29:50 [INFO] reddoor_scraper — [Discover] Query 'stolen glances romance' complete: 11 unique stories
+2026-04-27 11:29:50 [INFO] reddoor_scraper — [Discover] Total so far: 74 stories
+2026-04-27 11:29:50 [INFO] reddoor_scraper — [Discover] Starting query: 'lingering touches tension' (target: 200)
+2026-04-27 11:30:12 [INFO] reddoor_scraper — [Discover] Query 'lingering touches tension' page 1: +14 new (14 total)
+2026-04-27 11:30:33 [INFO] reddoor_scraper — [Discover] Query 'lingering touches tension' page 2: +1 new (15 total)
+2026-04-27 11:30:54 [INFO] reddoor_scraper — [Discover] Query 'lingering touches tension' page 3: +0 new (15 total)
+2026-04-27 11:30:54 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 11:30:54 [INFO] reddoor_scraper — [Discover] Query 'lingering touches tension' complete: 15 unique stories
+2026-04-27 11:30:54 [INFO] reddoor_scraper — [Discover] Total so far: 89 stories
+2026-04-27 11:30:54 [INFO] reddoor_scraper — [Discover] Starting query: 'accidental touch romance' (target: 200)
+2026-04-27 11:31:15 [INFO] reddoor_scraper — [Discover] Query 'accidental touch romance' page 1: +16 new (16 total)
+2026-04-27 11:31:37 [INFO] reddoor_scraper — [Discover] Query 'accidental touch romance' page 2: +0 new (16 total)
+2026-04-27 11:31:37 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:31:37 [INFO] reddoor_scraper — [Discover] Query 'accidental touch romance' complete: 16 unique stories
+2026-04-27 11:31:37 [INFO] reddoor_scraper — [Discover] Total so far: 105 stories
+2026-04-27 11:31:37 [INFO] reddoor_scraper — [Discover] Starting query: 'slow burn pining' (target: 200)
+2026-04-27 11:31:58 [INFO] reddoor_scraper — [Discover] Query 'slow burn pining' page 1: +14 new (14 total)
+2026-04-27 11:32:20 [INFO] reddoor_scraper — [Discover] Query 'slow burn pining' page 2: +0 new (14 total)
+2026-04-27 11:32:20 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:32:20 [INFO] reddoor_scraper — [Discover] Query 'slow burn pining' complete: 14 unique stories
+2026-04-27 11:32:20 [INFO] reddoor_scraper — [Discover] Total so far: 119 stories
+2026-04-27 11:32:20 [INFO] reddoor_scraper — [Discover] Starting query: 'mutual pining romance' (target: 200)
+2026-04-27 11:32:41 [INFO] reddoor_scraper — [Discover] Query 'mutual pining romance' page 1: +13 new (13 total)
+2026-04-27 11:33:02 [INFO] reddoor_scraper — [Discover] Query 'mutual pining romance' page 2: +0 new (13 total)
+2026-04-27 11:33:02 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:33:02 [INFO] reddoor_scraper — [Discover] Query 'mutual pining romance' complete: 13 unique stories
+2026-04-27 11:33:03 [INFO] reddoor_scraper — [Discover] Total so far: 132 stories
+2026-04-27 11:33:03 [INFO] reddoor_scraper — [Discover] Starting query: 'yearning romance' (target: 200)
+2026-04-27 11:33:24 [INFO] reddoor_scraper — [Discover] Query 'yearning romance' page 1: +14 new (14 total)
+2026-04-27 11:33:46 [INFO] reddoor_scraper — [Discover] Query 'yearning romance' page 2: +1 new (15 total)
+2026-04-27 11:34:08 [INFO] reddoor_scraper — [Discover] Query 'yearning romance' page 3: +0 new (15 total)
+2026-04-27 11:34:08 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 11:34:08 [INFO] reddoor_scraper — [Discover] Query 'yearning romance' complete: 15 unique stories
+2026-04-27 11:34:08 [INFO] reddoor_scraper — [Discover] Total so far: 147 stories
+2026-04-27 11:34:08 [INFO] reddoor_scraper — [Discover] Starting query: 'secret crush tension' (target: 200)
+2026-04-27 11:34:30 [INFO] reddoor_scraper — [Discover] Query 'secret crush tension' page 1: +15 new (15 total)
+2026-04-27 11:34:51 [INFO] reddoor_scraper — [Discover] Query 'secret crush tension' page 2: +0 new (15 total)
+2026-04-27 11:34:51 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:34:51 [INFO] reddoor_scraper — [Discover] Query 'secret crush tension' complete: 15 unique stories
+2026-04-27 11:34:51 [INFO] reddoor_scraper — [Discover] Total so far: 162 stories
+2026-04-27 11:34:51 [INFO] reddoor_scraper — [Discover] Starting query: 'brother's best friend romance' (target: 200)
+2026-04-27 11:35:12 [INFO] reddoor_scraper — [Discover] Query 'brother's best friend romance' page 1: +14 new (14 total)
+2026-04-27 11:35:33 [INFO] reddoor_scraper — [Discover] Query 'brother's best friend romance' page 2: +0 new (14 total)
+2026-04-27 11:35:33 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:35:33 [INFO] reddoor_scraper — [Discover] Query 'brother's best friend romance' complete: 14 unique stories
+2026-04-27 11:35:33 [INFO] reddoor_scraper — [Discover] Total so far: 176 stories
+2026-04-27 11:35:33 [INFO] reddoor_scraper — [Discover] Starting query: 'best friend's brother romance' (target: 200)
+2026-04-27 11:35:55 [INFO] reddoor_scraper — [Discover] Query 'best friend's brother romance' page 1: +13 new (13 total)
+2026-04-27 11:36:16 [INFO] reddoor_scraper — [Discover] Query 'best friend's brother romance' page 2: +0 new (13 total)
+2026-04-27 11:36:16 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:36:16 [INFO] reddoor_scraper — [Discover] Query 'best friend's brother romance' complete: 13 unique stories
+2026-04-27 11:36:16 [INFO] reddoor_scraper — [Discover] Total so far: 189 stories
+2026-04-27 11:36:16 [INFO] reddoor_scraper — [Discover] Starting query: 'rivals to lovers tension' (target: 200)
+2026-04-27 11:36:38 [INFO] reddoor_scraper — [Discover] Query 'rivals to lovers tension' page 1: +13 new (13 total)
+2026-04-27 11:36:59 [INFO] reddoor_scraper — [Discover] Query 'rivals to lovers tension' page 2: +0 new (13 total)
+2026-04-27 11:36:59 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:36:59 [INFO] reddoor_scraper — [Discover] Query 'rivals to lovers tension' complete: 13 unique stories
+2026-04-27 11:36:59 [INFO] reddoor_scraper — [Discover] Total so far: 202 stories
+2026-04-27 11:36:59 [INFO] reddoor_scraper — [Discover] Starting query: 'academic rivals romance' (target: 200)
+2026-04-27 11:37:21 [INFO] reddoor_scraper — [Discover] Query 'academic rivals romance' page 1: +13 new (13 total)
+2026-04-27 11:37:42 [INFO] reddoor_scraper — [Discover] Query 'academic rivals romance' page 2: +0 new (13 total)
+2026-04-27 11:37:42 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:37:42 [INFO] reddoor_scraper — [Discover] Query 'academic rivals romance' complete: 13 unique stories
+2026-04-27 11:37:42 [INFO] reddoor_scraper — [Discover] Total so far: 215 stories
+2026-04-27 11:37:42 [INFO] reddoor_scraper — [Discover] Starting query: 'workplace rivals slow burn' (target: 200)
+2026-04-27 11:38:03 [INFO] reddoor_scraper — [Discover] Query 'workplace rivals slow burn' page 1: +13 new (13 total)
+2026-04-27 11:38:24 [INFO] reddoor_scraper — [Discover] Query 'workplace rivals slow burn' page 2: +0 new (13 total)
+2026-04-27 11:38:24 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:38:24 [INFO] reddoor_scraper — [Discover] Query 'workplace rivals slow burn' complete: 13 unique stories
+2026-04-27 11:38:24 [INFO] reddoor_scraper — [Discover] Total so far: 228 stories
+2026-04-27 11:38:24 [INFO] reddoor_scraper — [Discover] Starting query: 'forbidden attraction' (target: 200)
+2026-04-27 11:38:46 [INFO] reddoor_scraper — [Discover] Query 'forbidden attraction' page 1: +18 new (18 total)
+2026-04-27 11:39:08 [INFO] reddoor_scraper — [Discover] Query 'forbidden attraction' page 2: +0 new (18 total)
+2026-04-27 11:39:08 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:39:08 [INFO] reddoor_scraper — [Discover] Query 'forbidden attraction' complete: 18 unique stories
+2026-04-27 11:39:08 [INFO] reddoor_scraper — [Discover] Total so far: 246 stories
+2026-04-27 11:39:08 [INFO] reddoor_scraper — [Discover] Starting query: 'only one bed trope' (target: 200)
+2026-04-27 11:39:30 [INFO] reddoor_scraper — [Discover] Query 'only one bed trope' page 1: +14 new (14 total)
+2026-04-27 11:39:51 [INFO] reddoor_scraper — [Discover] Query 'only one bed trope' page 2: +0 new (14 total)
+2026-04-27 11:39:51 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:39:51 [INFO] reddoor_scraper — [Discover] Query 'only one bed trope' complete: 14 unique stories
+2026-04-27 11:39:51 [INFO] reddoor_scraper — [Discover] Total so far: 260 stories
+2026-04-27 11:39:51 [INFO] reddoor_scraper — [Discover] Starting query: 'caught in the rain romance' (target: 200)
+2026-04-27 11:40:13 [INFO] reddoor_scraper — [Discover] Query 'caught in the rain romance' page 1: +17 new (17 total)
+2026-04-27 11:40:34 [INFO] reddoor_scraper — [Discover] Query 'caught in the rain romance' page 2: +1 new (18 total)
+2026-04-27 11:40:55 [INFO] reddoor_scraper — [Discover] Query 'caught in the rain romance' page 3: +0 new (18 total)
+2026-04-27 11:40:55 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 11:40:55 [INFO] reddoor_scraper — [Discover] Query 'caught in the rain romance' complete: 18 unique stories
+2026-04-27 11:40:55 [INFO] reddoor_scraper — [Discover] Total so far: 278 stories
+2026-04-27 11:40:55 [INFO] reddoor_scraper — [Discover] Starting query: 'nurse back to health tension' (target: 200)
+2026-04-27 11:41:16 [INFO] reddoor_scraper — [Discover] Query 'nurse back to health tension' page 1: +17 new (17 total)
+2026-04-27 11:41:37 [INFO] reddoor_scraper — [Discover] Query 'nurse back to health tension' page 2: +0 new (17 total)
+2026-04-27 11:41:37 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:41:37 [INFO] reddoor_scraper — [Discover] Query 'nurse back to health tension' complete: 17 unique stories
+2026-04-27 11:41:37 [INFO] reddoor_scraper — [Discover] Total so far: 295 stories
+2026-04-27 11:41:37 [INFO] reddoor_scraper — [Discover] Starting query: 'protective hero romance' (target: 200)
+2026-04-27 11:41:59 [INFO] reddoor_scraper — [Discover] Query 'protective hero romance' page 1: +13 new (13 total)
+2026-04-27 11:42:20 [INFO] reddoor_scraper — [Discover] Query 'protective hero romance' page 2: +0 new (13 total)
+2026-04-27 11:42:20 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:42:20 [INFO] reddoor_scraper — [Discover] Query 'protective hero romance' complete: 13 unique stories
+2026-04-27 11:42:20 [INFO] reddoor_scraper — [Discover] Total so far: 308 stories
+2026-04-27 11:42:20 [INFO] reddoor_scraper — [Discover] Starting query: 'possessive hero tension' (target: 200)
+2026-04-27 11:42:44 [INFO] reddoor_scraper — [Discover] Query 'possessive hero tension' page 1: +11 new (11 total)
+2026-04-27 11:43:05 [INFO] reddoor_scraper — [Discover] Query 'possessive hero tension' page 2: +1 new (12 total)
+2026-04-27 11:43:26 [INFO] reddoor_scraper — [Discover] Query 'possessive hero tension' page 3: +0 new (12 total)
+2026-04-27 11:43:26 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 11:43:26 [INFO] reddoor_scraper — [Discover] Query 'possessive hero tension' complete: 12 unique stories
+2026-04-27 11:43:26 [INFO] reddoor_scraper — [Discover] Total so far: 320 stories
+2026-04-27 11:43:26 [INFO] reddoor_scraper — [Discover] Starting query: 'jealousy romance' (target: 200)
+2026-04-27 11:43:49 [INFO] reddoor_scraper — [Discover] Query 'jealousy romance' page 1: +14 new (14 total)
+2026-04-27 11:44:10 [INFO] reddoor_scraper — [Discover] Query 'jealousy romance' page 2: +0 new (14 total)
+2026-04-27 11:44:10 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:44:10 [INFO] reddoor_scraper — [Discover] Query 'jealousy romance' complete: 14 unique stories
+2026-04-27 11:44:10 [INFO] reddoor_scraper — [Discover] Total so far: 334 stories
+2026-04-27 11:44:10 [INFO] reddoor_scraper — [Discover] Starting query: 'slow dance tension' (target: 200)
+2026-04-27 11:44:31 [INFO] reddoor_scraper — [Discover] Query 'slow dance tension' page 1: +9 new (9 total)
+2026-04-27 11:44:53 [INFO] reddoor_scraper — [Discover] Query 'slow dance tension' page 2: +0 new (9 total)
+2026-04-27 11:44:53 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:44:53 [INFO] reddoor_scraper — [Discover] Query 'slow dance tension' complete: 9 unique stories
+2026-04-27 11:44:53 [INFO] reddoor_scraper — [Discover] Total so far: 343 stories
+2026-04-27 11:44:53 [INFO] reddoor_scraper — [Discover] Starting query: 'first kiss anticipation' (target: 200)
+2026-04-27 11:45:14 [INFO] reddoor_scraper — [Discover] Query 'first kiss anticipation' page 1: +15 new (15 total)
+2026-04-27 11:45:35 [INFO] reddoor_scraper — [Discover] Query 'first kiss anticipation' page 2: +0 new (15 total)
+2026-04-27 11:45:35 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:45:35 [INFO] reddoor_scraper — [Discover] Query 'first kiss anticipation' complete: 15 unique stories
+2026-04-27 11:45:35 [INFO] reddoor_scraper — [Discover] Total so far: 358 stories
+2026-04-27 11:45:35 [INFO] reddoor_scraper — [Discover] Starting query: 'almost kiss tension' (target: 200)
+2026-04-27 11:45:57 [INFO] reddoor_scraper — [Discover] Query 'almost kiss tension' page 1: +12 new (12 total)
+2026-04-27 11:46:18 [INFO] reddoor_scraper — [Discover] Query 'almost kiss tension' page 2: +0 new (12 total)
+2026-04-27 11:46:18 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:46:18 [INFO] reddoor_scraper — [Discover] Query 'almost kiss tension' complete: 12 unique stories
+2026-04-27 11:46:18 [INFO] reddoor_scraper — [Discover] Total so far: 370 stories
+2026-04-27 11:46:18 [INFO] reddoor_scraper — [Discover] Starting query: 'whispered secrets romance' (target: 200)
+2026-04-27 11:46:40 [INFO] reddoor_scraper — [Discover] Query 'whispered secrets romance' page 1: +16 new (16 total)
+2026-04-27 11:47:01 [INFO] reddoor_scraper — [Discover] Query 'whispered secrets romance' page 2: +1 new (17 total)
+2026-04-27 11:47:22 [INFO] reddoor_scraper — [Discover] Query 'whispered secrets romance' page 3: +0 new (17 total)
+2026-04-27 11:47:22 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 11:47:22 [INFO] reddoor_scraper — [Discover] Query 'whispered secrets romance' complete: 17 unique stories
+2026-04-27 11:47:22 [INFO] reddoor_scraper — [Discover] Total so far: 387 stories
+2026-04-27 11:47:22 [INFO] reddoor_scraper — [Discover] Starting query: 'late night conversations tension' (target: 200)
+2026-04-27 11:47:44 [INFO] reddoor_scraper — [Discover] Query 'late night conversations tension' page 1: +17 new (17 total)
+2026-04-27 11:48:05 [INFO] reddoor_scraper — [Discover] Query 'late night conversations tension' page 2: +0 new (17 total)
+2026-04-27 11:48:05 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:48:05 [INFO] reddoor_scraper — [Discover] Query 'late night conversations tension' complete: 17 unique stories
+2026-04-27 11:48:05 [INFO] reddoor_scraper — [Discover] Total so far: 404 stories
+2026-04-27 11:48:05 [INFO] reddoor_scraper — [Discover] Starting query: 'hidden identity romance' (target: 200)
+2026-04-27 11:48:26 [INFO] reddoor_scraper — [Discover] Query 'hidden identity romance' page 1: +13 new (13 total)
+2026-04-27 11:48:47 [INFO] reddoor_scraper — [Discover] Query 'hidden identity romance' page 2: +0 new (13 total)
+2026-04-27 11:48:47 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:48:47 [INFO] reddoor_scraper — [Discover] Query 'hidden identity romance' complete: 13 unique stories
+2026-04-27 11:48:48 [INFO] reddoor_scraper — [Discover] Total so far: 417 stories
+2026-04-27 11:48:48 [INFO] reddoor_scraper — [Discover] Starting query: 'masked ball romance' (target: 200)
+2026-04-27 11:49:09 [INFO] reddoor_scraper — [Discover] Query 'masked ball romance' page 1: +12 new (12 total)
+2026-04-27 11:49:30 [INFO] reddoor_scraper — [Discover] Query 'masked ball romance' page 2: +0 new (12 total)
+2026-04-27 11:49:30 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:49:30 [INFO] reddoor_scraper — [Discover] Query 'masked ball romance' complete: 12 unique stories
+2026-04-27 11:49:30 [INFO] reddoor_scraper — [Discover] Total so far: 429 stories
+2026-04-27 11:49:30 [INFO] reddoor_scraper — [Discover] Starting query: 'secret meeting tension' (target: 200)
+2026-04-27 11:49:51 [INFO] reddoor_scraper — [Discover] Query 'secret meeting tension' page 1: +14 new (14 total)
+2026-04-27 11:50:13 [INFO] reddoor_scraper — [Discover] Query 'secret meeting tension' page 2: +0 new (14 total)
+2026-04-27 11:50:13 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:50:13 [INFO] reddoor_scraper — [Discover] Query 'secret meeting tension' complete: 14 unique stories
+2026-04-27 11:50:13 [INFO] reddoor_scraper — [Discover] Total so far: 443 stories
+2026-04-27 11:50:13 [INFO] reddoor_scraper — [Discover] Starting query: 'forbidden meeting romance' (target: 200)
+2026-04-27 11:50:34 [INFO] reddoor_scraper — [Discover] Query 'forbidden meeting romance' page 1: +11 new (11 total)
+2026-04-27 11:50:56 [INFO] reddoor_scraper — [Discover] Query 'forbidden meeting romance' page 2: +0 new (11 total)
+2026-04-27 11:50:56 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:50:56 [INFO] reddoor_scraper — [Discover] Query 'forbidden meeting romance' complete: 11 unique stories
+2026-04-27 11:50:56 [INFO] reddoor_scraper — [Discover] Total so far: 454 stories
+2026-04-27 11:50:56 [INFO] reddoor_scraper — [Discover] Starting query: 'star crossed lovers tension' (target: 200)
+2026-04-27 11:51:17 [INFO] reddoor_scraper — [Discover] Query 'star crossed lovers tension' page 1: +10 new (10 total)
+2026-04-27 11:51:38 [INFO] reddoor_scraper — [Discover] Query 'star crossed lovers tension' page 2: +0 new (10 total)
+2026-04-27 11:51:38 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:51:38 [INFO] reddoor_scraper — [Discover] Query 'star crossed lovers tension' complete: 10 unique stories
+2026-04-27 11:51:38 [INFO] reddoor_scraper — [Discover] Total so far: 464 stories
+2026-04-27 11:51:38 [INFO] reddoor_scraper — [Discover] Starting query: 'soulmate bond romance' (target: 200)
+2026-04-27 11:52:00 [INFO] reddoor_scraper — [Discover] Query 'soulmate bond romance' page 1: +14 new (14 total)
+2026-04-27 11:52:21 [INFO] reddoor_scraper — [Discover] Query 'soulmate bond romance' page 2: +0 new (14 total)
+2026-04-27 11:52:21 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:52:21 [INFO] reddoor_scraper — [Discover] Query 'soulmate bond romance' complete: 14 unique stories
+2026-04-27 11:52:21 [INFO] reddoor_scraper — [Discover] Total so far: 478 stories
+2026-04-27 11:52:21 [INFO] reddoor_scraper — [Discover] Starting query: 'destined to be together' (target: 200)
+2026-04-27 11:52:42 [INFO] reddoor_scraper — [Discover] Query 'destined to be together' page 1: +15 new (15 total)
+2026-04-27 11:53:03 [INFO] reddoor_scraper — [Discover] Query 'destined to be together' page 2: +0 new (15 total)
+2026-04-27 11:53:03 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:53:03 [INFO] reddoor_scraper — [Discover] Query 'destined to be together' complete: 15 unique stories
+2026-04-27 11:53:04 [INFO] reddoor_scraper — [Discover] Total so far: 493 stories
+2026-04-27 11:53:04 [INFO] reddoor_scraper — [Discover] Starting query: 'reincarnation romance' (target: 200)
+2026-04-27 11:53:25 [INFO] reddoor_scraper — [Discover] Query 'reincarnation romance' page 1: +16 new (16 total)
+2026-04-27 11:53:47 [INFO] reddoor_scraper — [Discover] Query 'reincarnation romance' page 2: +0 new (16 total)
+2026-04-27 11:53:47 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:53:47 [INFO] reddoor_scraper — [Discover] Query 'reincarnation romance' complete: 16 unique stories
+2026-04-27 11:53:47 [INFO] reddoor_scraper — [Discover] Total so far: 509 stories
+2026-04-27 11:53:47 [INFO] reddoor_scraper — [Discover] Starting query: 'time travel romance tension' (target: 200)
+2026-04-27 11:54:08 [INFO] reddoor_scraper — [Discover] Query 'time travel romance tension' page 1: +17 new (17 total)
+2026-04-27 11:54:30 [INFO] reddoor_scraper — [Discover] Query 'time travel romance tension' page 2: +0 new (17 total)
+2026-04-27 11:54:30 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:54:30 [INFO] reddoor_scraper — [Discover] Query 'time travel romance tension' complete: 17 unique stories
+2026-04-27 11:54:30 [INFO] reddoor_scraper — [Discover] Total so far: 526 stories
+2026-04-27 11:54:30 [INFO] reddoor_scraper — [Discover] Starting query: 'historical romance slow burn' (target: 200)
+2026-04-27 11:54:51 [INFO] reddoor_scraper — [Discover] Query 'historical romance slow burn' page 1: +14 new (14 total)
+2026-04-27 11:55:12 [INFO] reddoor_scraper — [Discover] Query 'historical romance slow burn' page 2: +0 new (14 total)
+2026-04-27 11:55:12 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:55:12 [INFO] reddoor_scraper — [Discover] Query 'historical romance slow burn' complete: 14 unique stories
+2026-04-27 11:55:12 [INFO] reddoor_scraper — [Discover] Total so far: 540 stories
+2026-04-27 11:55:12 [INFO] reddoor_scraper — [Discover] Starting query: 'regency romance tension' (target: 200)
+2026-04-27 11:55:34 [INFO] reddoor_scraper — [Discover] Query 'regency romance tension' page 1: +16 new (16 total)
+2026-04-27 11:55:55 [INFO] reddoor_scraper — [Discover] Query 'regency romance tension' page 2: +0 new (16 total)
+2026-04-27 11:55:55 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:55:55 [INFO] reddoor_scraper — [Discover] Query 'regency romance tension' complete: 16 unique stories
+2026-04-27 11:55:55 [INFO] reddoor_scraper — [Discover] Total so far: 556 stories
+2026-04-27 11:55:55 [INFO] reddoor_scraper — [Discover] Starting query: 'victorian romance longing' (target: 200)
+2026-04-27 11:56:17 [INFO] reddoor_scraper — [Discover] Query 'victorian romance longing' page 1: +15 new (15 total)
+2026-04-27 11:56:38 [INFO] reddoor_scraper — [Discover] Query 'victorian romance longing' page 2: +0 new (15 total)
+2026-04-27 11:56:38 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:56:38 [INFO] reddoor_scraper — [Discover] Query 'victorian romance longing' complete: 15 unique stories
+2026-04-27 11:56:38 [INFO] reddoor_scraper — [Discover] Total so far: 571 stories
+2026-04-27 11:56:38 [INFO] reddoor_scraper — [Discover] Starting query: 'highland romance tension' (target: 200)
+2026-04-27 11:56:59 [INFO] reddoor_scraper — [Discover] Query 'highland romance tension' page 1: +15 new (15 total)
+2026-04-27 11:57:21 [INFO] reddoor_scraper — [Discover] Query 'highland romance tension' page 2: +0 new (15 total)
+2026-04-27 11:57:21 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:57:21 [INFO] reddoor_scraper — [Discover] Query 'highland romance tension' complete: 15 unique stories
+2026-04-27 11:57:21 [INFO] reddoor_scraper — [Discover] Total so far: 586 stories
+2026-04-27 11:57:21 [INFO] reddoor_scraper — [Discover] Starting query: 'pirate romance slow burn' (target: 200)
+2026-04-27 11:57:42 [INFO] reddoor_scraper — [Discover] Query 'pirate romance slow burn' page 1: +15 new (15 total)
+2026-04-27 11:58:03 [INFO] reddoor_scraper — [Discover] Query 'pirate romance slow burn' page 2: +0 new (15 total)
+2026-04-27 11:58:03 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:58:03 [INFO] reddoor_scraper — [Discover] Query 'pirate romance slow burn' complete: 15 unique stories
+2026-04-27 11:58:03 [INFO] reddoor_scraper — [Discover] Total so far: 601 stories
+2026-04-27 11:58:03 [INFO] reddoor_scraper — [Discover] Starting query: 'royalty x commoner romance' (target: 200)
+2026-04-27 11:58:25 [INFO] reddoor_scraper — [Discover] Query 'royalty x commoner romance' page 1: +15 new (15 total)
+2026-04-27 11:58:46 [INFO] reddoor_scraper — [Discover] Query 'royalty x commoner romance' page 2: +4 new (19 total)
+2026-04-27 11:59:07 [INFO] reddoor_scraper — [Discover] Query 'royalty x commoner romance' page 3: +0 new (19 total)
+2026-04-27 11:59:07 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 11:59:07 [INFO] reddoor_scraper — [Discover] Query 'royalty x commoner romance' complete: 19 unique stories
+2026-04-27 11:59:07 [INFO] reddoor_scraper — [Discover] Total so far: 620 stories
+2026-04-27 11:59:07 [INFO] reddoor_scraper — [Discover] Starting query: 'prince x bodyguard tension' (target: 200)
+2026-04-27 11:59:28 [INFO] reddoor_scraper — [Discover] Query 'prince x bodyguard tension' page 1: +6 new (6 total)
+2026-04-27 11:59:50 [INFO] reddoor_scraper — [Discover] Query 'prince x bodyguard tension' page 2: +0 new (6 total)
+2026-04-27 11:59:50 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:59:50 [INFO] reddoor_scraper — [Discover] Query 'prince x bodyguard tension' complete: 6 unique stories
+2026-04-27 11:59:50 [INFO] reddoor_scraper — [Discover] Total so far: 626 stories
+2026-04-27 11:59:50 [INFO] reddoor_scraper — [Discover] Starting query: 'princess x knight romance' (target: 200)
+2026-04-27 12:00:11 [INFO] reddoor_scraper — [Discover] Query 'princess x knight romance' page 1: +13 new (13 total)
+2026-04-27 12:00:32 [INFO] reddoor_scraper — [Discover] Query 'princess x knight romance' page 2: +0 new (13 total)
+2026-04-27 12:00:32 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:00:32 [INFO] reddoor_scraper — [Discover] Query 'princess x knight romance' complete: 13 unique stories
+2026-04-27 12:00:32 [INFO] reddoor_scraper — [Discover] Total so far: 639 stories
+2026-04-27 12:00:32 [INFO] reddoor_scraper — [Discover] Starting query: 'forbidden royalty romance' (target: 200)
+2026-04-27 12:00:54 [INFO] reddoor_scraper — [Discover] Query 'forbidden royalty romance' page 1: +11 new (11 total)
+2026-04-27 12:01:15 [INFO] reddoor_scraper — [Discover] Query 'forbidden royalty romance' page 2: +3 new (14 total)
+2026-04-27 12:01:36 [INFO] reddoor_scraper — [Discover] Query 'forbidden royalty romance' page 3: +0 new (14 total)
+2026-04-27 12:01:36 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 12:01:36 [INFO] reddoor_scraper — [Discover] Query 'forbidden royalty romance' complete: 14 unique stories
+2026-04-27 12:01:36 [INFO] reddoor_scraper — [Discover] Total so far: 653 stories
+2026-04-27 12:01:36 [INFO] reddoor_scraper — [Discover] Starting query: 'arranged marriage pining' (target: 200)
+2026-04-27 12:01:58 [INFO] reddoor_scraper — [Discover] Query 'arranged marriage pining' page 1: +14 new (14 total)
+2026-04-27 12:02:19 [INFO] reddoor_scraper — [Discover] Query 'arranged marriage pining' page 2: +0 new (14 total)
+2026-04-27 12:02:19 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:02:19 [INFO] reddoor_scraper — [Discover] Query 'arranged marriage pining' complete: 14 unique stories
+2026-04-27 12:02:19 [INFO] reddoor_scraper — [Discover] Total so far: 667 stories
+2026-04-27 12:02:19 [INFO] reddoor_scraper — [Discover] Starting query: 'marriage of convenience tension' (target: 200)
+2026-04-27 12:02:41 [INFO] reddoor_scraper — [Discover] Query 'marriage of convenience tension' page 1: +14 new (14 total)
+2026-04-27 12:03:02 [INFO] reddoor_scraper — [Discover] Query 'marriage of convenience tension' page 2: +0 new (14 total)
+2026-04-27 12:03:02 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:03:02 [INFO] reddoor_scraper — [Discover] Query 'marriage of convenience tension' complete: 14 unique stories
+2026-04-27 12:03:02 [INFO] reddoor_scraper — [Discover] Total so far: 681 stories
+2026-04-27 12:03:02 [INFO] reddoor_scraper — [Discover] Starting query: 'fake marriage slow burn' (target: 200)
+2026-04-27 12:03:24 [INFO] reddoor_scraper — [Discover] Query 'fake marriage slow burn' page 1: +15 new (15 total)
+2026-04-27 12:03:45 [INFO] reddoor_scraper — [Discover] Query 'fake marriage slow burn' page 2: +0 new (15 total)
+2026-04-27 12:03:45 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:03:45 [INFO] reddoor_scraper — [Discover] Query 'fake marriage slow burn' complete: 15 unique stories
+2026-04-27 12:03:45 [INFO] reddoor_scraper — [Discover] Total so far: 696 stories
+2026-04-27 12:03:45 [INFO] reddoor_scraper — [Discover] Starting query: 'runaway bride romance' (target: 200)
+2026-04-27 12:04:06 [INFO] reddoor_scraper — [Discover] Query 'runaway bride romance' page 1: +18 new (18 total)
+2026-04-27 12:04:27 [INFO] reddoor_scraper — [Discover] Query 'runaway bride romance' page 2: +1 new (19 total)
+2026-04-27 12:04:49 [INFO] reddoor_scraper — [Discover] Query 'runaway bride romance' page 3: +0 new (19 total)
+2026-04-27 12:04:49 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 12:04:49 [INFO] reddoor_scraper — [Discover] Query 'runaway bride romance' complete: 19 unique stories
+2026-04-27 12:04:49 [INFO] reddoor_scraper — [Discover] Total so far: 715 stories
+2026-04-27 12:04:49 [INFO] reddoor_scraper — [Discover] Starting query: 'small town romance tension' (target: 200)
+2026-04-27 12:05:10 [INFO] reddoor_scraper — [Discover] Query 'small town romance tension' page 1: +12 new (12 total)
+2026-04-27 12:05:31 [INFO] reddoor_scraper — [Discover] Query 'small town romance tension' page 2: +1 new (13 total)
+2026-04-27 12:05:52 [INFO] reddoor_scraper — [Discover] Query 'small town romance tension' page 3: +0 new (13 total)
+2026-04-27 12:05:52 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 12:05:52 [INFO] reddoor_scraper — [Discover] Query 'small town romance tension' complete: 13 unique stories
+2026-04-27 12:05:52 [INFO] reddoor_scraper — [Discover] Total so far: 728 stories
+2026-04-27 12:05:52 [INFO] reddoor_scraper — [Discover] Starting query: 'city girl small town boy' (target: 200)
+2026-04-27 12:06:13 [INFO] reddoor_scraper — [Discover] Query 'city girl small town boy' page 1: +17 new (17 total)
+2026-04-27 12:06:35 [INFO] reddoor_scraper — [Discover] Query 'city girl small town boy' page 2: +0 new (17 total)
+2026-04-27 12:06:35 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:06:35 [INFO] reddoor_scraper — [Discover] Query 'city girl small town boy' complete: 17 unique stories
+2026-04-27 12:06:35 [INFO] reddoor_scraper — [Discover] Total so far: 745 stories
+2026-04-27 12:06:35 [INFO] reddoor_scraper — [Discover] Starting query: 'billionaire romance longing' (target: 200)
+2026-04-27 12:06:56 [INFO] reddoor_scraper — [Discover] Query 'billionaire romance longing' page 1: +12 new (12 total)
+2026-04-27 12:07:17 [INFO] reddoor_scraper — [Discover] Query 'billionaire romance longing' page 2: +0 new (12 total)
+2026-04-27 12:07:17 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:07:17 [INFO] reddoor_scraper — [Discover] Query 'billionaire romance longing' complete: 12 unique stories
+2026-04-27 12:07:18 [INFO] reddoor_scraper — [Discover] Total so far: 757 stories
+2026-04-27 12:07:18 [INFO] reddoor_scraper — [Discover] Starting query: 'mafia romance tension' (target: 200)
+2026-04-27 12:07:39 [INFO] reddoor_scraper — [Discover] Query 'mafia romance tension' page 1: +11 new (11 total)
+2026-04-27 12:08:01 [INFO] reddoor_scraper — [Discover] Query 'mafia romance tension' page 2: +0 new (11 total)
+2026-04-27 12:08:01 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:08:01 [INFO] reddoor_scraper — [Discover] Query 'mafia romance tension' complete: 11 unique stories
+2026-04-27 12:08:01 [INFO] reddoor_scraper — [Discover] Total so far: 768 stories
+2026-04-27 12:08:01 [INFO] reddoor_scraper — [Discover] Starting query: 'mafia princess x bodyguard' (target: 200)
+2026-04-27 12:08:22 [INFO] reddoor_scraper — [Discover] Query 'mafia princess x bodyguard' page 1: +7 new (7 total)
+2026-04-27 12:08:43 [INFO] reddoor_scraper — [Discover] Query 'mafia princess x bodyguard' page 2: +0 new (7 total)
+2026-04-27 12:08:43 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:08:43 [INFO] reddoor_scraper — [Discover] Query 'mafia princess x bodyguard' complete: 7 unique stories
+2026-04-27 12:08:43 [INFO] reddoor_scraper — [Discover] Total so far: 775 stories
+2026-04-27 12:08:43 [INFO] reddoor_scraper — [Discover] Starting query: 'enemies to lovers mafia' (target: 200)
+2026-04-27 12:09:05 [INFO] reddoor_scraper — [Discover] Query 'enemies to lovers mafia' page 1: +10 new (10 total)
+2026-04-27 12:09:27 [INFO] reddoor_scraper — [Discover] Query 'enemies to lovers mafia' page 2: +0 new (10 total)
+2026-04-27 12:09:27 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:09:27 [INFO] reddoor_scraper — [Discover] Query 'enemies to lovers mafia' complete: 10 unique stories
+2026-04-27 12:09:27 [INFO] reddoor_scraper — [Discover] Total so far: 785 stories
+2026-04-27 12:09:27 [INFO] reddoor_scraper — [Discover] Starting query: 'dark obsession romance' (target: 200)
+2026-04-27 12:09:48 [INFO] reddoor_scraper — [Discover] Query 'dark obsession romance' page 1: +8 new (8 total)
+2026-04-27 12:10:10 [INFO] reddoor_scraper — [Discover] Query 'dark obsession romance' page 2: +0 new (8 total)
+2026-04-27 12:10:10 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:10:10 [INFO] reddoor_scraper — [Discover] Query 'dark obsession romance' complete: 8 unique stories
+2026-04-27 12:10:10 [INFO] reddoor_scraper — [Discover] Total so far: 793 stories
+2026-04-27 12:10:10 [INFO] reddoor_scraper — [Discover] Starting query: 'stalker romance tension' (target: 200)
+2026-04-27 12:10:32 [INFO] reddoor_scraper — [Discover] Query 'stalker romance tension' page 1: +14 new (14 total)
+2026-04-27 12:10:53 [INFO] reddoor_scraper — [Discover] Query 'stalker romance tension' page 2: +1 new (15 total)
+2026-04-27 12:11:15 [INFO] reddoor_scraper — [Discover] Query 'stalker romance tension' page 3: +0 new (15 total)
+2026-04-27 12:11:15 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 12:11:15 [INFO] reddoor_scraper — [Discover] Query 'stalker romance tension' complete: 15 unique stories
+2026-04-27 12:11:15 [INFO] reddoor_scraper — [Discover] Total so far: 808 stories
+2026-04-27 12:11:15 [INFO] reddoor_scraper — [Discover] Starting query: 'secret observer romance' (target: 200)
+2026-04-27 12:11:37 [INFO] reddoor_scraper — [Discover] Query 'secret observer romance' page 1: +13 new (13 total)
+2026-04-27 12:11:58 [INFO] reddoor_scraper — [Discover] Query 'secret observer romance' page 2: +0 new (13 total)
+2026-04-27 12:11:58 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:11:58 [INFO] reddoor_scraper — [Discover] Query 'secret observer romance' complete: 13 unique stories
+2026-04-27 12:11:58 [INFO] reddoor_scraper — [Discover] Total so far: 821 stories
+2026-04-27 12:11:58 [INFO] reddoor_scraper — [Discover] Starting query: 'love letters mystery' (target: 200)
+2026-04-27 12:12:19 [INFO] reddoor_scraper — [Discover] Query 'love letters mystery' page 1: +17 new (17 total)
+2026-04-27 12:12:41 [INFO] reddoor_scraper — [Discover] Query 'love letters mystery' page 2: +2 new (19 total)
+2026-04-27 12:13:02 [INFO] reddoor_scraper — [Discover] Query 'love letters mystery' page 3: +2 new (21 total)
+2026-04-27 12:13:24 [INFO] reddoor_scraper — [Discover] Query 'love letters mystery' page 4: +0 new (21 total)
+2026-04-27 12:13:24 [INFO] reddoor_scraper — [Discover] All results on page 4 already seen — stopping query
+2026-04-27 12:13:24 [INFO] reddoor_scraper — [Discover] Query 'love letters mystery' complete: 21 unique stories
+2026-04-27 12:13:24 [INFO] reddoor_scraper — [Discover] Total so far: 842 stories
+2026-04-27 12:13:24 [INFO] reddoor_scraper — [Discover] Starting query: 'anonymous notes romance' (target: 200)
+2026-04-27 12:13:45 [INFO] reddoor_scraper — [Discover] Query 'anonymous notes romance' page 1: +15 new (15 total)
+2026-04-27 12:14:06 [INFO] reddoor_scraper — [Discover] Query 'anonymous notes romance' page 2: +0 new (15 total)
+2026-04-27 12:14:06 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:14:06 [INFO] reddoor_scraper — [Discover] Query 'anonymous notes romance' complete: 15 unique stories
+2026-04-27 12:14:06 [INFO] reddoor_scraper — [Discover] Total so far: 857 stories
+2026-04-27 12:14:06 [INFO] reddoor_scraper — [Discover] Starting query: 'online romance tension' (target: 200)
+2026-04-27 12:14:28 [INFO] reddoor_scraper — [Discover] Query 'online romance tension' page 1: +10 new (10 total)
+2026-04-27 12:14:49 [INFO] reddoor_scraper — [Discover] Query 'online romance tension' page 2: +0 new (10 total)
+2026-04-27 12:14:49 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:14:49 [INFO] reddoor_scraper — [Discover] Query 'online romance tension' complete: 10 unique stories
+2026-04-27 12:14:49 [INFO] reddoor_scraper — [Discover] Total so far: 867 stories
+2026-04-27 12:14:49 [INFO] reddoor_scraper — [Discover] Starting query: 'long distance longing' (target: 200)
+2026-04-27 12:15:11 [INFO] reddoor_scraper — [Discover] Query 'long distance longing' page 1: +17 new (17 total)
+2026-04-27 12:15:32 [INFO] reddoor_scraper — [Discover] Query 'long distance longing' page 2: +0 new (17 total)
+2026-04-27 12:15:32 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:15:32 [INFO] reddoor_scraper — [Discover] Query 'long distance longing' complete: 17 unique stories
+2026-04-27 12:15:32 [INFO] reddoor_scraper — [Discover] Total so far: 884 stories
+2026-04-27 12:15:32 [INFO] reddoor_scraper — [Discover] Starting query: 'reunited after years' (target: 200)
+2026-04-27 12:15:54 [INFO] reddoor_scraper — [Discover] Query 'reunited after years' page 1: +15 new (15 total)
+2026-04-27 12:16:15 [INFO] reddoor_scraper — [Discover] Query 'reunited after years' page 2: +0 new (15 total)
+2026-04-27 12:16:15 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:16:15 [INFO] reddoor_scraper — [Discover] Query 'reunited after years' complete: 15 unique stories
+2026-04-27 12:16:15 [INFO] reddoor_scraper — [Discover] Total so far: 899 stories
+2026-04-27 12:16:15 [INFO] reddoor_scraper — [Discover] Starting query: 'childhood sweetheart reunion' (target: 200)
+2026-04-27 12:16:36 [INFO] reddoor_scraper — [Discover] Query 'childhood sweetheart reunion' page 1: +13 new (13 total)
+2026-04-27 12:16:57 [INFO] reddoor_scraper — [Discover] Query 'childhood sweetheart reunion' page 2: +0 new (13 total)
+2026-04-27 12:16:57 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:16:57 [INFO] reddoor_scraper — [Discover] Query 'childhood sweetheart reunion' complete: 13 unique stories
+2026-04-27 12:16:57 [INFO] reddoor_scraper — [Discover] Total so far: 912 stories
+2026-04-27 12:16:57 [INFO] reddoor_scraper — [Discover] Starting query: 'first love second chance' (target: 200)
+2026-04-27 12:17:18 [INFO] reddoor_scraper — [Discover] Query 'first love second chance' page 1: +13 new (13 total)
+2026-04-27 12:17:40 [INFO] reddoor_scraper — [Discover] Query 'first love second chance' page 2: +0 new (13 total)
+2026-04-27 12:17:40 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:17:40 [INFO] reddoor_scraper — [Discover] Query 'first love second chance' complete: 13 unique stories
+2026-04-27 12:17:40 [INFO] reddoor_scraper — [Discover] Total so far: 925 stories
+2026-04-27 12:17:40 [INFO] reddoor_scraper — [Discover] Starting query: 'summer romance longing' (target: 200)
+2026-04-27 12:18:01 [INFO] reddoor_scraper — [Discover] Query 'summer romance longing' page 1: +16 new (16 total)
+2026-04-27 12:18:22 [INFO] reddoor_scraper — [Discover] Query 'summer romance longing' page 2: +0 new (16 total)
+2026-04-27 12:18:22 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:18:22 [INFO] reddoor_scraper — [Discover] Query 'summer romance longing' complete: 16 unique stories
+2026-04-27 12:18:22 [INFO] reddoor_scraper — [Discover] Total so far: 941 stories
+2026-04-27 12:18:22 [INFO] reddoor_scraper — [Discover] Starting query: 'holiday romance tension' (target: 200)
+2026-04-27 12:18:44 [INFO] reddoor_scraper — [Discover] Query 'holiday romance tension' page 1: +14 new (14 total)
+2026-04-27 12:19:05 [INFO] reddoor_scraper — [Discover] Query 'holiday romance tension' page 2: +0 new (14 total)
+2026-04-27 12:19:05 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:19:05 [INFO] reddoor_scraper — [Discover] Query 'holiday romance tension' complete: 14 unique stories
+2026-04-27 12:19:05 [INFO] reddoor_scraper — [Discover] Total so far: 955 stories
+2026-04-27 12:19:05 [INFO] reddoor_scraper — [Discover] Starting query: 'snowed in romance' (target: 200)
+2026-04-27 12:19:26 [INFO] reddoor_scraper — [Discover] Query 'snowed in romance' page 1: +14 new (14 total)
+2026-04-27 12:19:48 [INFO] reddoor_scraper — [Discover] Query 'snowed in romance' page 2: +0 new (14 total)
+2026-04-27 12:19:48 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:19:48 [INFO] reddoor_scraper — [Discover] Query 'snowed in romance' complete: 14 unique stories
+2026-04-27 12:19:48 [INFO] reddoor_scraper — [Discover] Total so far: 969 stories
+2026-04-27 12:19:48 [INFO] reddoor_scraper — [Discover] Starting query: 'cabin in the woods tension' (target: 200)
+2026-04-27 12:20:09 [INFO] reddoor_scraper — [Discover] Query 'cabin in the woods tension' page 1: +15 new (15 total)
+2026-04-27 12:20:31 [INFO] reddoor_scraper — [Discover] Query 'cabin in the woods tension' page 2: +0 new (15 total)
+2026-04-27 12:20:31 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:20:31 [INFO] reddoor_scraper — [Discover] Query 'cabin in the woods tension' complete: 15 unique stories
+2026-04-27 12:20:31 [INFO] reddoor_scraper — [Discover] Total so far: 984 stories
+2026-04-27 12:20:31 [INFO] reddoor_scraper — [Discover] Starting query: 'island romance slow burn' (target: 200)
+2026-04-27 12:20:52 [INFO] reddoor_scraper — [Discover] Query 'island romance slow burn' page 1: +14 new (14 total)
+2026-04-27 12:21:13 [INFO] reddoor_scraper — [Discover] Query 'island romance slow burn' page 2: +0 new (14 total)
+2026-04-27 12:21:13 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:21:13 [INFO] reddoor_scraper — [Discover] Query 'island romance slow burn' complete: 14 unique stories
+2026-04-27 12:21:13 [INFO] reddoor_scraper — [Discover] Total so far: 998 stories
+2026-04-27 12:21:13 [INFO] reddoor_scraper — [Discover] Starting query: 'travel romance tension' (target: 200)
+2026-04-27 12:21:35 [INFO] reddoor_scraper — [Discover] Query 'travel romance tension' page 1: +6 new (6 total)
+2026-04-27 12:21:56 [INFO] reddoor_scraper — [Discover] Query 'travel romance tension' page 2: +0 new (6 total)
+2026-04-27 12:21:56 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:21:56 [INFO] reddoor_scraper — [Discover] Query 'travel romance tension' complete: 6 unique stories
+2026-04-27 12:21:56 [INFO] reddoor_scraper — [Discover] Total so far: 1004 stories
+2026-04-27 12:21:56 [INFO] reddoor_scraper — [Discover] Starting query: 'accidental marriage romance' (target: 200)
+2026-04-27 12:22:17 [INFO] reddoor_scraper — [Discover] Query 'accidental marriage romance' page 1: +13 new (13 total)
+2026-04-27 12:22:39 [INFO] reddoor_scraper — [Discover] Query 'accidental marriage romance' page 2: +0 new (13 total)
+2026-04-27 12:22:39 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:22:39 [INFO] reddoor_scraper — [Discover] Query 'accidental marriage romance' complete: 13 unique stories
+2026-04-27 12:22:39 [INFO] reddoor_scraper — [Discover] Total so far: 1017 stories
+2026-04-27 12:22:39 [INFO] reddoor_scraper — [Discover] Starting query: 'forced marriage tension' (target: 200)
+2026-04-27 12:23:00 [INFO] reddoor_scraper — [Discover] Query 'forced marriage tension' page 1: +7 new (7 total)
+2026-04-27 12:23:22 [INFO] reddoor_scraper — [Discover] Query 'forced marriage tension' page 2: +1 new (8 total)
+2026-04-27 12:23:43 [INFO] reddoor_scraper — [Discover] Query 'forced marriage tension' page 3: +0 new (8 total)
+2026-04-27 12:23:43 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 12:23:43 [INFO] reddoor_scraper — [Discover] Query 'forced marriage tension' complete: 8 unique stories
+2026-04-27 12:23:43 [INFO] reddoor_scraper — [Discover] Total so far: 1025 stories
+2026-04-27 12:23:43 [INFO] reddoor_scraper — [Discover] Starting query: 'contract romance slow burn' (target: 200)
+2026-04-27 12:24:04 [INFO] reddoor_scraper — [Discover] Query 'contract romance slow burn' page 1: +12 new (12 total)
+2026-04-27 12:24:25 [INFO] reddoor_scraper — [Discover] Query 'contract romance slow burn' page 2: +0 new (12 total)
+2026-04-27 12:24:25 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:24:25 [INFO] reddoor_scraper — [Discover] Query 'contract romance slow burn' complete: 12 unique stories
+2026-04-27 12:24:25 [INFO] reddoor_scraper — [Discover] Total so far: 1037 stories
+2026-04-27 12:24:25 [INFO] reddoor_scraper — [Discover] Starting query: 'sugar daddy romance tension' (target: 200)
+2026-04-27 12:24:47 [INFO] reddoor_scraper — [Discover] Query 'sugar daddy romance tension' page 1: +14 new (14 total)
+2026-04-27 12:25:08 [INFO] reddoor_scraper — [Discover] Query 'sugar daddy romance tension' page 2: +0 new (14 total)
+2026-04-27 12:25:08 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:25:08 [INFO] reddoor_scraper — [Discover] Query 'sugar daddy romance tension' complete: 14 unique stories
+2026-04-27 12:25:08 [INFO] reddoor_scraper — [Discover] Total so far: 1051 stories
+2026-04-27 12:25:08 [INFO] reddoor_scraper — [Discover] Starting query: 'age gap romance longing' (target: 200)
+2026-04-27 12:25:29 [INFO] reddoor_scraper — [Discover] Query 'age gap romance longing' page 1: +10 new (10 total)
+2026-04-27 12:25:51 [INFO] reddoor_scraper — [Discover] Query 'age gap romance longing' page 2: +0 new (10 total)
+2026-04-27 12:25:51 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:25:51 [INFO] reddoor_scraper — [Discover] Query 'age gap romance longing' complete: 10 unique stories
+2026-04-27 12:25:51 [INFO] reddoor_scraper — [Discover] Total so far: 1061 stories
+2026-04-27 12:25:51 [INFO] reddoor_scraper — [Discover] Starting query: 'taboo romance tension' (target: 200)
+2026-04-27 12:26:12 [INFO] reddoor_scraper — [Discover] Query 'taboo romance tension' page 1: +11 new (11 total)
+2026-04-27 12:26:34 [INFO] reddoor_scraper — [Discover] Query 'taboo romance tension' page 2: +0 new (11 total)
+2026-04-27 12:26:34 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:26:34 [INFO] reddoor_scraper — [Discover] Query 'taboo romance tension' complete: 11 unique stories
+2026-04-27 12:26:34 [INFO] reddoor_scraper — [Discover] Total so far: 1072 stories
+2026-04-27 12:26:34 [INFO] reddoor_scraper — [Discover] Starting query: 'forbidden fruit romance' (target: 200)
+2026-04-27 12:26:55 [INFO] reddoor_scraper — [Discover] Query 'forbidden fruit romance' page 1: +15 new (15 total)
+2026-04-27 12:27:16 [INFO] reddoor_scraper — [Discover] Query 'forbidden fruit romance' page 2: +1 new (16 total)
+2026-04-27 12:27:37 [INFO] reddoor_scraper — [Discover] Query 'forbidden fruit romance' page 3: +0 new (16 total)
+2026-04-27 12:27:37 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 12:27:37 [INFO] reddoor_scraper — [Discover] Query 'forbidden fruit romance' complete: 16 unique stories
+2026-04-27 12:27:37 [INFO] reddoor_scraper — [Discover] Total so far: 1088 stories
+2026-04-27 12:27:37 [INFO] reddoor_scraper — [Discover] Starting query: 'secret affair tension' (target: 200)
+2026-04-27 12:27:59 [INFO] reddoor_scraper — [Discover] Query 'secret affair tension' page 1: +14 new (14 total)
+2026-04-27 12:28:20 [INFO] reddoor_scraper — [Discover] Query 'secret affair tension' page 2: +1 new (15 total)
+2026-04-27 12:28:41 [INFO] reddoor_scraper — [Discover] Query 'secret affair tension' page 3: +0 new (15 total)
+2026-04-27 12:28:41 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 12:28:41 [INFO] reddoor_scraper — [Discover] Query 'secret affair tension' complete: 15 unique stories
+2026-04-27 12:28:41 [INFO] reddoor_scraper — [Discover] Total so far: 1103 stories
+2026-04-27 12:28:41 [INFO] reddoor_scraper — [Discover] Starting query: 'clandestine meeting romance' (target: 200)
+2026-04-27 12:29:03 [INFO] reddoor_scraper — [Discover] Query 'clandestine meeting romance' page 1: +15 new (15 total)
+2026-04-27 12:29:24 [INFO] reddoor_scraper — [Discover] Query 'clandestine meeting romance' page 2: +0 new (15 total)
+2026-04-27 12:29:24 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:29:24 [INFO] reddoor_scraper — [Discover] Query 'clandestine meeting romance' complete: 15 unique stories
+2026-04-27 12:29:24 [INFO] reddoor_scraper — [Discover] Total so far: 1118 stories
+2026-04-27 12:29:24 [INFO] reddoor_scraper — [Discover] Starting query: 'hidden love tension' (target: 200)
+2026-04-27 12:29:45 [INFO] reddoor_scraper — [Discover] Query 'hidden love tension' page 1: +9 new (9 total)
+2026-04-27 12:30:06 [INFO] reddoor_scraper — [Discover] Query 'hidden love tension' page 2: +1 new (10 total)
+2026-04-27 12:30:27 [INFO] reddoor_scraper — [Discover] Query 'hidden love tension' page 3: +0 new (10 total)
+2026-04-27 12:30:27 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 12:30:27 [INFO] reddoor_scraper — [Discover] Query 'hidden love tension' complete: 10 unique stories
+2026-04-27 12:30:27 [INFO] reddoor_scraper — [Discover] Total so far: 1128 stories
+2026-04-27 12:30:27 [INFO] reddoor_scraper — [Discover] Starting query: 'unspoken feelings romance' (target: 200)
+2026-04-27 12:30:49 [INFO] reddoor_scraper — [Discover] Query 'unspoken feelings romance' page 1: +13 new (13 total)
+2026-04-27 12:31:10 [INFO] reddoor_scraper — [Discover] Query 'unspoken feelings romance' page 2: +0 new (13 total)
+2026-04-27 12:31:10 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:31:10 [INFO] reddoor_scraper — [Discover] Query 'unspoken feelings romance' complete: 13 unique stories
+2026-04-27 12:31:10 [INFO] reddoor_scraper — [Discover] Total so far: 1141 stories
+2026-04-27 12:31:10 [INFO] reddoor_scraper — [Discover] Starting query: 'slow burn realization' (target: 200)
+2026-04-27 12:31:31 [INFO] reddoor_scraper — [Discover] Query 'slow burn realization' page 1: +13 new (13 total)
+2026-04-27 12:31:53 [INFO] reddoor_scraper — [Discover] Query 'slow burn realization' page 2: +0 new (13 total)
+2026-04-27 12:31:53 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:31:53 [INFO] reddoor_scraper — [Discover] Query 'slow burn realization' complete: 13 unique stories
+2026-04-27 12:31:53 [INFO] reddoor_scraper — [Discover] Total so far: 1154 stories
+2026-04-27 12:31:53 [INFO] reddoor_scraper — [Discover] Starting query: 'denial of feelings tension' (target: 200)
+2026-04-27 12:32:14 [INFO] reddoor_scraper — [Discover] Query 'denial of feelings tension' page 1: +15 new (15 total)
+2026-04-27 12:32:36 [INFO] reddoor_scraper — [Discover] Query 'denial of feelings tension' page 2: +0 new (15 total)
+2026-04-27 12:32:36 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:32:36 [INFO] reddoor_scraper — [Discover] Query 'denial of feelings tension' complete: 15 unique stories
+2026-04-27 12:32:36 [INFO] reddoor_scraper — [Discover] Total so far: 1169 stories
+2026-04-27 12:32:36 [INFO] reddoor_scraper — [Discover] Starting query: 'fighting attraction romance' (target: 200)
+2026-04-27 12:32:57 [INFO] reddoor_scraper — [Discover] Query 'fighting attraction romance' page 1: +13 new (13 total)
+2026-04-27 12:33:19 [INFO] reddoor_scraper — [Discover] Query 'fighting attraction romance' page 2: +0 new (13 total)
+2026-04-27 12:33:19 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:33:19 [INFO] reddoor_scraper — [Discover] Query 'fighting attraction romance' complete: 13 unique stories
+2026-04-27 12:33:19 [INFO] reddoor_scraper — [Discover] Total so far: 1182 stories
+2026-04-27 12:33:19 [INFO] reddoor_scraper — [Discover] Starting query: 'irresistible tension' (target: 200)
+2026-04-27 12:33:40 [INFO] reddoor_scraper — [Discover] Query 'irresistible tension' page 1: +10 new (10 total)
+2026-04-27 12:34:02 [INFO] reddoor_scraper — [Discover] Query 'irresistible tension' page 2: +10 new (20 total)
+2026-04-27 12:34:24 [INFO] reddoor_scraper — [Discover] Query 'irresistible tension' page 3: +2 new (22 total)
+2026-04-27 12:34:45 [INFO] reddoor_scraper — [Discover] Query 'irresistible tension' page 4: +0 new (22 total)
+2026-04-27 12:34:45 [INFO] reddoor_scraper — [Discover] All results on page 4 already seen — stopping query
+2026-04-27 12:34:45 [INFO] reddoor_scraper — [Discover] Query 'irresistible tension' complete: 22 unique stories
+2026-04-27 12:34:45 [INFO] reddoor_scraper — [Discover] Total so far: 1204 stories
+2026-04-27 12:34:45 [INFO] reddoor_scraper — [Discover] Starting query: 'magnetic pull romance' (target: 200)
+2026-04-27 12:35:07 [INFO] reddoor_scraper — [Discover] Query 'magnetic pull romance' page 1: +14 new (14 total)
+2026-04-27 12:35:28 [INFO] reddoor_scraper — [Discover] Query 'magnetic pull romance' page 2: +0 new (14 total)
+2026-04-27 12:35:28 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:35:28 [INFO] reddoor_scraper — [Discover] Query 'magnetic pull romance' complete: 14 unique stories
+2026-04-27 12:35:28 [INFO] reddoor_scraper — [Discover] Total so far: 1218 stories
+2026-04-27 12:35:28 [INFO] reddoor_scraper — [Discover] Starting query: 'electric chemistry tension' (target: 200)
+2026-04-27 12:35:49 [INFO] reddoor_scraper — [Discover] Query 'electric chemistry tension' page 1: +15 new (15 total)
+2026-04-27 12:36:10 [INFO] reddoor_scraper — [Discover] Query 'electric chemistry tension' page 2: +0 new (15 total)
+2026-04-27 12:36:10 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:36:10 [INFO] reddoor_scraper — [Discover] Query 'electric chemistry tension' complete: 15 unique stories
+2026-04-27 12:36:10 [INFO] reddoor_scraper — [Discover] Total so far: 1233 stories
+2026-04-27 12:36:10 [INFO] reddoor_scraper — [Discover] Starting query: 'seductive whispers romance' (target: 200)
+2026-04-27 12:36:32 [INFO] reddoor_scraper — [Discover] Query 'seductive whispers romance' page 1: +13 new (13 total)
+2026-04-27 12:36:53 [INFO] reddoor_scraper — [Discover] Query 'seductive whispers romance' page 2: +1 new (14 total)
+2026-04-27 12:37:14 [INFO] reddoor_scraper — [Discover] Query 'seductive whispers romance' page 3: +0 new (14 total)
+2026-04-27 12:37:14 [INFO] reddoor_scraper — [Discover] All results on page 3 already seen — stopping query
+2026-04-27 12:37:14 [INFO] reddoor_scraper — [Discover] Query 'seductive whispers romance' complete: 14 unique stories
+2026-04-27 12:37:14 [INFO] reddoor_scraper — [Discover] Total so far: 1247 stories
+2026-04-27 12:37:14 [INFO] reddoor_scraper — [Discover] Starting query: 'teasing romance tension' (target: 200)
+2026-04-27 12:37:35 [INFO] reddoor_scraper — [Discover] Query 'teasing romance tension' page 1: +8 new (8 total)
+2026-04-27 12:37:57 [INFO] reddoor_scraper — [Discover] Query 'teasing romance tension' page 2: +0 new (8 total)
+2026-04-27 12:37:57 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:37:57 [INFO] reddoor_scraper — [Discover] Query 'teasing romance tension' complete: 8 unique stories
+2026-04-27 12:37:57 [INFO] reddoor_scraper — [Discover] Total so far: 1255 stories
+2026-04-27 12:37:57 [INFO] reddoor_scraper — [Discover] Starting query: 'playful banter slow burn' (target: 200)
+2026-04-27 12:38:18 [INFO] reddoor_scraper — [Discover] Query 'playful banter slow burn' page 1: +15 new (15 total)
+2026-04-27 12:38:39 [INFO] reddoor_scraper — [Discover] Query 'playful banter slow burn' page 2: +0 new (15 total)
+2026-04-27 12:38:39 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:38:39 [INFO] reddoor_scraper — [Discover] Query 'playful banter slow burn' complete: 15 unique stories
+2026-04-27 12:38:39 [INFO] reddoor_scraper — [Discover] Total so far: 1270 stories
+2026-04-27 12:38:39 [INFO] reddoor_scraper — [Discover] Starting query: 'witty banter tension' (target: 200)
+2026-04-27 12:39:00 [INFO] reddoor_scraper — [Discover] Query 'witty banter tension' page 1: +9 new (9 total)
+2026-04-27 12:39:21 [INFO] reddoor_scraper — [Discover] Query 'witty banter tension' page 2: +0 new (9 total)
+2026-04-27 12:39:21 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:39:21 [INFO] reddoor_scraper — [Discover] Query 'witty banter tension' complete: 9 unique stories
+2026-04-27 12:39:21 [INFO] reddoor_scraper — [Discover] Total so far: 1279 stories
+2026-04-27 12:39:21 [INFO] reddoor_scraper — [Discover] Starting query: 'sarcastic lovers romance' (target: 200)
+2026-04-27 12:39:43 [INFO] reddoor_scraper — [Discover] Query 'sarcastic lovers romance' page 1: +15 new (15 total)
+2026-04-27 12:40:04 [INFO] reddoor_scraper — [Discover] Query 'sarcastic lovers romance' page 2: +0 new (15 total)
+2026-04-27 12:40:04 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:40:04 [INFO] reddoor_scraper — [Discover] Query 'sarcastic lovers romance' complete: 15 unique stories
+2026-04-27 12:40:04 [INFO] reddoor_scraper — [Discover] Total so far: 1294 stories
+2026-04-27 12:40:04 [INFO] reddoor_scraper — [Discover] Starting query: 'enemies with chemistry' (target: 200)
+2026-04-27 12:40:25 [INFO] reddoor_scraper — [Discover] Query 'enemies with chemistry' page 1: +10 new (10 total)
+2026-04-27 12:40:47 [INFO] reddoor_scraper — [Discover] Query 'enemies with chemistry' page 2: +0 new (10 total)
+2026-04-27 12:40:47 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:40:47 [INFO] reddoor_scraper — [Discover] Query 'enemies with chemistry' complete: 10 unique stories
+2026-04-27 12:40:47 [INFO] reddoor_scraper — [Discover] Total so far: 1304 stories
+2026-04-27 12:40:47 [INFO] reddoor_scraper — [Discover] Starting query: 'hate to love you tension' (target: 200)
+2026-04-27 12:41:08 [INFO] reddoor_scraper — [Discover] Query 'hate to love you tension' page 1: +6 new (6 total)
+2026-04-27 12:41:29 [INFO] reddoor_scraper — [Discover] Query 'hate to love you tension' page 2: +0 new (6 total)
+2026-04-27 12:41:29 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:41:29 [INFO] reddoor_scraper — [Discover] Query 'hate to love you tension' complete: 6 unique stories
+2026-04-27 12:41:29 [INFO] reddoor_scraper — [Discover] Total so far: 1310 stories
+2026-04-27 12:41:29 [INFO] reddoor_scraper — [Discover] Starting query: 'love to hate you romance' (target: 200)
+2026-04-27 12:41:50 [INFO] reddoor_scraper — [Discover] Query 'love to hate you romance' page 1: +7 new (7 total)
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Discover] Query 'love to hate you romance' page 2: +0 new (7 total)
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Discover] Query 'love to hate you romance' complete: 7 unique stories
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Discover] Total so far: 1317 stories
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Discover] ✅ Complete. 1317 stories saved to discovered_stories.json
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Pipeline] Discovery complete. Found 1317 stories.
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Pipeline] Phase 2: Filtering...
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Filter] Loading discovered stories…
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Filter] Evaluating 1317 candidates…
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Filter] Hard rejected: 50 | Passed: 1267
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Filter] Soft rejected (below top 2000): 0
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Filter] Final selection: 1267 stories
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Filter] Score range: 11.0 – 44.0
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Filter] ✅ Complete. 1267 stories saved to filtered_stories.json
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Pipeline] Filtering complete. 1267 stories passed.
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Pipeline] Phase 3: Content Extraction (Excerpts)...
+2026-04-27 12:42:12 [INFO] reddoor_scraper — [Scraper] Loading filtered stories…
+2026-04-27 12:42:13 [INFO] reddoor_scraper — [Dedup] Loaded 1544 known hashes from dedup_scraper.json
+2026-04-27 12:42:13 [INFO] reddoor_scraper — [Progress] Resumed from existing progress file.
+2026-04-27 12:42:13 [INFO] reddoor_scraper — [Scraper] 1267 total stories | 1267 pending | 3041 existing excerpts
+2026-04-27 12:42:14 [INFO] reddoor_scraper — [Scraper] Story 1/1267: Between The Ashes And Obsession
+2026-04-27 12:42:14 [INFO] reddoor_scraper — [Scraper] Processing: 'Between The Ashes And Obsession'
+2026-04-27 12:42:14 [INFO] reddoor_scraper — [Scraper] Story 2/1267: Mr Gynaecologist
+2026-04-27 12:42:14 [INFO] reddoor_scraper — [Scraper] Processing: 'Mr Gynaecologist'
+2026-04-27 12:42:14 [INFO] reddoor_scraper — [Scraper] Story 3/1267: Stolen Glances, Unspoken Words {JEONGCHEOL}
+2026-04-27 12:42:14 [INFO] reddoor_scraper — [Scraper] Processing: 'Stolen Glances, Unspoken Words {JEONGCHEOL}'
+2026-04-27 12:42:47 [WARNING] reddoor_scraper — [Scraper] Timeout loading story page: https://www.wattpad.com/story/390520980
+2026-04-27 12:42:47 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'Stolen Glances, Unspoken Words {JEONGCHEOL}'
+2026-04-27 12:42:47 [INFO] reddoor_scraper — [Scraper] Story 4/1267: Fractured signals ( Hua yong x Gao tu)
+2026-04-27 12:42:47 [INFO] reddoor_scraper — [Scraper] Processing: 'Fractured signals ( Hua yong x Gao tu)'
+2026-04-27 12:42:48 [WARNING] reddoor_scraper — [Scraper] Timeout loading story page: https://www.wattpad.com/story/399250696
+2026-04-27 12:42:48 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'Mr Gynaecologist'
+2026-04-27 12:42:48 [INFO] reddoor_scraper — [Scraper] Story 5/1267: Stitched in Silence
+2026-04-27 12:42:48 [INFO] reddoor_scraper — [Scraper] Processing: 'Stitched in Silence'
+2026-04-27 12:42:58 [INFO] reddoor_scraper — [Scraper] 'Between The Ashes And Obsession': extracted 5 excerpts
+2026-04-27 12:42:59 [INFO] reddoor_scraper — [Scraper] Story 6/1267: The Rivalry Rule
+2026-04-27 12:42:59 [INFO] reddoor_scraper — [Scraper] Processing: 'The Rivalry Rule'
+2026-04-27 12:43:32 [INFO] reddoor_scraper — [Scraper] 'Stitched in Silence': extracted 5 excerpts
+2026-04-27 12:43:32 [INFO] reddoor_scraper — [Scraper] Story 7/1267: Behind Closed Stages || NutHong
+2026-04-27 12:43:32 [INFO] reddoor_scraper — [Scraper] Processing: 'Behind Closed Stages || NutHong'
+2026-04-27 12:43:35 [INFO] reddoor_scraper — [Scraper] 'Fractured signals ( Hua yong x Gao tu)': extracted 5 excerpts
+2026-04-27 12:43:36 [INFO] reddoor_scraper — [Scraper] Story 8/1267: Through the Window - Judd X Reader
+2026-04-27 12:43:36 [INFO] reddoor_scraper — [Scraper] Processing: 'Through the Window - Judd X Reader'
+2026-04-27 12:43:42 [INFO] reddoor_scraper — [Scraper] 'The Rivalry Rule': extracted 5 excerpts
+2026-04-27 12:43:43 [INFO] reddoor_scraper — [Scraper] Story 9/1267: The Forbidden Desire ✨
+2026-04-27 12:43:43 [INFO] reddoor_scraper — [Scraper] Processing: 'The Forbidden Desire ✨'
+2026-04-27 12:44:18 [INFO] reddoor_scraper — [Scraper] 'Behind Closed Stages || NutHong': extracted 5 excerpts
+2026-04-27 12:44:19 [INFO] reddoor_scraper — [Scraper] Story 10/1267: Call Me RIYAN
+2026-04-27 12:44:19 [INFO] reddoor_scraper — [Scraper] Processing: 'Call Me RIYAN'
+2026-04-27 12:44:30 [INFO] reddoor_scraper — [Scraper] 'The Forbidden Desire ✨': extracted 5 excerpts
+2026-04-27 12:44:30 [INFO] reddoor_scraper — [Scraper] Story 11/1267: Beyond The Ivory Castle | Historic-Romance | (Completed)
+2026-04-27 12:44:30 [INFO] reddoor_scraper — [Scraper] Processing: 'Beyond The Ivory Castle | Historic-Romance | (Completed)'
+2026-04-27 12:45:04 [INFO] reddoor_scraper — [Scraper] 'Call Me RIYAN': extracted 5 excerpts
+2026-04-27 12:45:04 [INFO] reddoor_scraper — [Scraper] Story 12/1267: Forbid My Gaze
+2026-04-27 12:45:04 [INFO] reddoor_scraper — [Scraper] Processing: 'Forbid My Gaze'
+2026-04-27 12:45:14 [INFO] reddoor_scraper — [Scraper] 'Beyond The Ivory Castle | Historic-Romance | (Completed)': extracted 5 excerpts
+2026-04-27 12:45:14 [INFO] reddoor_scraper — [Scraper] Story 13/1267: My Dad is a Mafia
+2026-04-27 12:45:14 [INFO] reddoor_scraper — [Scraper] Processing: 'My Dad is a Mafia'
+2026-04-27 12:45:47 [INFO] reddoor_scraper — [Scraper] 'Forbid My Gaze': extracted 5 excerpts
+2026-04-27 12:45:48 [INFO] reddoor_scraper — [Scraper] Story 14/1267: Revenged Love: Chi Cheng & Wei Suowei - A Mafia Romance
+2026-04-27 12:45:48 [INFO] reddoor_scraper — [Scraper] Processing: 'Revenged Love: Chi Cheng & Wei Suowei - A Mafia Romance'
+2026-04-27 12:45:58 [INFO] reddoor_scraper — [Scraper] 'My Dad is a Mafia': extracted 5 excerpts
+2026-04-27 12:45:58 [INFO] reddoor_scraper — [Scraper] Story 15/1267: Undercover Hearts: The Last Uchiha and His Bride
+2026-04-27 12:45:58 [INFO] reddoor_scraper — [Scraper] Processing: 'Undercover Hearts: The Last Uchiha and His Bride'
+2026-04-27 12:46:33 [INFO] reddoor_scraper — [Scraper] 'Undercover Hearts: The Last Uchiha and His Bride': extracted 5 excerpts
+2026-04-27 12:46:34 [INFO] reddoor_scraper — [Scraper] 'Revenged Love: Chi Cheng & Wei Suowei - A Mafia Romance': extracted 5 excerpts
+2026-04-27 12:46:34 [INFO] reddoor_scraper — [Scraper] Story 16/1267: Secrets & Vows
+2026-04-27 12:46:34 [INFO] reddoor_scraper — [Scraper] Processing: 'Secrets & Vows'
+2026-04-27 12:46:34 [INFO] reddoor_scraper — [Scraper] Story 17/1267: Makhfi E Ishq
+2026-04-27 12:46:34 [INFO] reddoor_scraper — [Scraper] Processing: 'Makhfi E Ishq'
+2026-04-27 12:47:13 [INFO] reddoor_scraper — [Scraper] 'Makhfi E Ishq': extracted 5 excerpts
+2026-04-27 12:47:14 [INFO] reddoor_scraper — [Scraper] Story 18/1267: My Best Friend's Mother.
+2026-04-27 12:47:14 [INFO] reddoor_scraper — [Scraper] Processing: 'My Best Friend's Mother.'
+2026-04-27 12:47:16 [INFO] reddoor_scraper — [Scraper] 'Secrets & Vows': extracted 5 excerpts
+2026-04-27 12:47:16 [INFO] reddoor_scraper — [Scraper] Story 19/1267: Lust Before Boundaries Break💦🕯️💋
+2026-04-27 12:47:16 [INFO] reddoor_scraper — [Scraper] Processing: 'Lust Before Boundaries Break💦🕯️💋'
+2026-04-27 12:47:52 [INFO] reddoor_scraper — [Scraper] 'My Best Friend's Mother.': extracted 5 excerpts
+2026-04-27 12:47:53 [INFO] reddoor_scraper — [Scraper] Story 20/1267: Dirty Little Secret
+2026-04-27 12:47:53 [INFO] reddoor_scraper — [Scraper] Processing: 'Dirty Little Secret'
+2026-04-27 12:48:01 [INFO] reddoor_scraper — [Scraper] 'Lust Before Boundaries Break💦🕯️💋': extracted 5 excerpts
+2026-04-27 12:48:02 [INFO] reddoor_scraper — [Scraper] Story 21/1267: The Secrets of the Surrogacy
+2026-04-27 12:48:02 [INFO] reddoor_scraper — [Scraper] Processing: 'The Secrets of the Surrogacy'
+2026-04-27 12:48:29 [INFO] reddoor_scraper — [Scraper] 'Dirty Little Secret': extracted 5 excerpts
+2026-04-27 12:48:30 [INFO] reddoor_scraper — [Scraper] Story 22/1267: The Racer and the Royal
+2026-04-27 12:48:30 [INFO] reddoor_scraper — [Scraper] Processing: 'The Racer and the Royal'
+2026-04-27 12:48:48 [INFO] reddoor_scraper — [Scraper] 'The Secrets of the Surrogacy': extracted 5 excerpts
+2026-04-27 12:48:49 [INFO] reddoor_scraper — [Scraper] Story 23/1267: Hidden Hearts || OhmNanon
+2026-04-27 12:48:49 [INFO] reddoor_scraper — [Scraper] Processing: 'Hidden Hearts || OhmNanon'
+2026-04-27 12:49:11 [INFO] reddoor_scraper — [Scraper] 'The Racer and the Royal': extracted 5 excerpts
+2026-04-27 12:49:12 [INFO] reddoor_scraper — [Scraper] Story 24/1267: The Secret Desire
+2026-04-27 12:49:12 [INFO] reddoor_scraper — [Scraper] Processing: 'The Secret Desire'
+2026-04-27 12:49:26 [INFO] reddoor_scraper — [Scraper] 'Hidden Hearts || OhmNanon': extracted 5 excerpts
+2026-04-27 12:49:27 [INFO] reddoor_scraper — [Scraper] Story 25/1267: Besotted
+2026-04-27 12:49:27 [INFO] reddoor_scraper — [Scraper] Processing: 'Besotted'
+2026-04-27 12:49:54 [INFO] reddoor_scraper — [Scraper] 'The Secret Desire': extracted 5 excerpts
+2026-04-27 12:49:55 [INFO] reddoor_scraper — [Scraper] Story 26/1267: Off Limits
+2026-04-27 12:49:55 [INFO] reddoor_scraper — [Scraper] Processing: 'Off Limits'
+2026-04-27 12:50:25 [INFO] reddoor_scraper — [Scraper] 'Off Limits': extracted 5 excerpts
+2026-04-27 12:50:26 [INFO] reddoor_scraper — [Scraper] Story 27/1267: The Man By the Window { WilliamEst }
+2026-04-27 12:50:26 [INFO] reddoor_scraper — [Scraper] Processing: 'The Man By the Window { WilliamEst }'
+2026-04-27 12:51:01 [INFO] reddoor_scraper — [Scraper] 'The Man By the Window { WilliamEst }': extracted 5 excerpts
+2026-04-27 12:51:01 [INFO] reddoor_scraper — [Scraper] Story 28/1267: Beneath The Ashes
+2026-04-27 12:51:01 [INFO] reddoor_scraper — [Scraper] Processing: 'Beneath The Ashes'
+2026-04-27 12:51:37 [ERROR] reddoor_scraper — [Scraper] Error loading chapter https://www.wattpad.com/1559725803-beneath-the-ashes-91-%7E-something-like-hope: Page.content: Target crashed 
+2026-04-27 12:51:37 [INFO] reddoor_scraper — [Scraper] 'Beneath The Ashes': extracted 4 excerpts
+2026-04-27 12:51:37 [INFO] reddoor_scraper — [Scraper] Story 29/1267: CRUSH - Norenmin
+2026-04-27 12:51:37 [INFO] reddoor_scraper — [Scraper] Processing: 'CRUSH - Norenmin'
+2026-04-27 12:52:09 [INFO] reddoor_scraper — [Scraper] 'CRUSH - Norenmin': extracted 5 excerpts
+2026-04-27 12:52:09 [INFO] reddoor_scraper — [Scraper] Story 30/1267: Tempting | My Brother's Best Friend [18+]
+2026-04-27 12:52:09 [INFO] reddoor_scraper — [Scraper] Processing: 'Tempting | My Brother's Best Friend [18+]'
+2026-04-27 12:52:44 [INFO] reddoor_scraper — [Scraper] 'Tempting | My Brother's Best Friend [18+]': extracted 5 excerpts
+2026-04-27 12:52:45 [INFO] reddoor_scraper — [Scraper] Story 31/1267: Cardiac Arrest | Scarlett Johansson x OC Daughter
+2026-04-27 12:52:45 [INFO] reddoor_scraper — [Scraper] Processing: 'Cardiac Arrest | Scarlett Johansson x OC Daughter'
+2026-04-27 12:53:17 [INFO] reddoor_scraper — [Scraper] 'Cardiac Arrest | Scarlett Johansson x OC Daughter': extracted 5 excerpts
+2026-04-27 12:53:17 [INFO] reddoor_scraper — [Scraper] Story 32/1267: Halfblood
+2026-04-27 12:53:17 [INFO] reddoor_scraper — [Scraper] Processing: 'Halfblood'
+2026-04-27 12:53:51 [INFO] reddoor_scraper — [Scraper] 'Halfblood': extracted 5 excerpts
+2026-04-27 12:53:51 [INFO] reddoor_scraper — [Scraper] Story 33/1267: Altitude Sickness [SkyNani]
+2026-04-27 12:53:51 [INFO] reddoor_scraper — [Scraper] Processing: 'Altitude Sickness [SkyNani]'
+2026-04-27 12:54:24 [INFO] reddoor_scraper — [Scraper] 'Altitude Sickness [SkyNani]': extracted 5 excerpts
+2026-04-27 12:54:24 [INFO] reddoor_scraper — [Scraper] Story 34/1267: Almost Always [EmiBonnie]
+2026-04-27 12:54:24 [INFO] reddoor_scraper — [Scraper] Processing: 'Almost Always [EmiBonnie]'
+2026-04-27 12:54:57 [INFO] reddoor_scraper — [Scraper] 'Almost Always [EmiBonnie]': extracted 5 excerpts
+2026-04-27 12:54:57 [INFO] reddoor_scraper — [Scraper] Story 35/1267: You Drive Me Crazy
+2026-04-27 12:54:57 [INFO] reddoor_scraper — [Scraper] Processing: 'You Drive Me Crazy'
+2026-04-27 12:55:28 [INFO] reddoor_scraper — [Scraper] 'You Drive Me Crazy': extracted 4 excerpts
+2026-04-27 12:55:28 [INFO] reddoor_scraper — [Scraper] Story 36/1267: maybe, us - a choi seungcheol story
+2026-04-27 12:55:28 [INFO] reddoor_scraper — [Scraper] Processing: 'maybe, us - a choi seungcheol story'
+2026-04-27 12:56:01 [INFO] reddoor_scraper — [Scraper] 'maybe, us - a choi seungcheol story': extracted 5 excerpts
+2026-04-27 12:56:02 [INFO] reddoor_scraper — [Scraper] Story 37/1267: Chaotic Love on the Basketball Court (เรื่องรักชุลมุนบนสนามบาส )
+2026-04-27 12:56:02 [INFO] reddoor_scraper — [Scraper] Processing: 'Chaotic Love on the Basketball Court (เรื่องรักชุลมุนบนสนามบาส )'
+2026-04-27 12:56:34 [INFO] reddoor_scraper — [Scraper] 'Chaotic Love on the Basketball Court (เรื่องรักชุลมุนบนสนามบาส )': extracted 5 excerpts
+2026-04-27 12:56:35 [INFO] reddoor_scraper — [Scraper] Story 38/1267: Tension in the Silence ( Ushijima Wakatoshi x Reader)
+2026-04-27 12:56:35 [INFO] reddoor_scraper — [Scraper] Processing: 'Tension in the Silence ( Ushijima Wakatoshi x Reader)'
+2026-04-27 12:57:07 [INFO] reddoor_scraper — [Scraper] 'Tension in the Silence ( Ushijima Wakatoshi x Reader)': extracted 5 excerpts
+2026-04-27 12:57:07 [INFO] reddoor_scraper — [Scraper] Story 39/1267: Until We Say Forever
+2026-04-27 12:57:07 [INFO] reddoor_scraper — [Scraper] Processing: 'Until We Say Forever'
+2026-04-27 12:57:42 [INFO] reddoor_scraper — [Scraper] 'Until We Say Forever': extracted 5 excerpts
+2026-04-27 12:57:43 [INFO] reddoor_scraper — [Scraper] Story 40/1267: Beneath His Gaze
+2026-04-27 12:57:43 [INFO] reddoor_scraper — [Scraper] Processing: 'Beneath His Gaze'
+2026-04-27 12:58:16 [INFO] reddoor_scraper — [Scraper] 'Beneath His Gaze': extracted 5 excerpts
+2026-04-27 12:58:16 [INFO] reddoor_scraper — [Scraper] Story 41/1267: Until I Met You: A Dark Mafia Romance (PREVIEW ONLY)
+2026-04-27 12:58:16 [INFO] reddoor_scraper — [Scraper] Processing: 'Until I Met You: A Dark Mafia Romance (PREVIEW ONLY)'
+2026-04-27 12:58:49 [INFO] reddoor_scraper — [Scraper] 'Until I Met You: A Dark Mafia Romance (PREVIEW ONLY)': extracted 5 excerpts
+2026-04-27 12:58:50 [INFO] reddoor_scraper — [Scraper] Story 42/1267: The Professor's Bride
+2026-04-27 12:58:50 [INFO] reddoor_scraper — [Scraper] Processing: 'The Professor's Bride'
+2026-04-27 12:59:21 [INFO] reddoor_scraper — [Scraper] 'The Professor's Bride': extracted 5 excerpts
+2026-04-27 12:59:22 [INFO] reddoor_scraper — [Scraper] Story 43/1267: In Waves | ✔️
+2026-04-27 12:59:22 [INFO] reddoor_scraper — [Scraper] Processing: 'In Waves | ✔️'
+2026-04-27 12:59:57 [INFO] reddoor_scraper — [Scraper] 'In Waves | ✔️': extracted 5 excerpts
+2026-04-27 12:59:57 [INFO] reddoor_scraper — [Scraper] Story 44/1267: Underneath The Lies
+2026-04-27 12:59:57 [INFO] reddoor_scraper — [Scraper] Processing: 'Underneath The Lies'
+2026-04-27 13:00:30 [INFO] reddoor_scraper — [Scraper] 'Underneath The Lies': extracted 5 excerpts
+2026-04-27 13:00:30 [INFO] reddoor_scraper — [Scraper] Story 45/1267: Blood & Buttercream
+2026-04-27 13:00:30 [INFO] reddoor_scraper — [Scraper] Processing: 'Blood & Buttercream'
+2026-04-27 13:01:03 [INFO] reddoor_scraper — [Scraper] 'Blood & Buttercream': extracted 5 excerpts
+2026-04-27 13:01:04 [INFO] reddoor_scraper — [Scraper] Story 46/1267: Abo Desire: Enigma's Forbidden Omega
+2026-04-27 13:01:04 [INFO] reddoor_scraper — [Scraper] Processing: 'Abo Desire: Enigma's Forbidden Omega'
+2026-04-27 13:01:40 [INFO] reddoor_scraper — [Scraper] 'Abo Desire: Enigma's Forbidden Omega': extracted 5 excerpts
+2026-04-27 13:01:40 [INFO] reddoor_scraper — [Scraper] Story 47/1267: Nazdeekiyan
+2026-04-27 13:01:40 [INFO] reddoor_scraper — [Scraper] Processing: 'Nazdeekiyan'
+2026-04-27 13:02:14 [INFO] reddoor_scraper — [Scraper] 'Nazdeekiyan': extracted 5 excerpts
+2026-04-27 13:02:15 [INFO] reddoor_scraper — [Scraper] Story 48/1267: Tempest ( OrmLing  )
+2026-04-27 13:02:15 [INFO] reddoor_scraper — [Scraper] Processing: 'Tempest ( OrmLing  )'
+2026-04-27 13:02:53 [INFO] reddoor_scraper — [Scraper] 'Tempest ( OrmLing  )': extracted 5 excerpts
+2026-04-27 13:02:54 [INFO] reddoor_scraper — [Scraper] Story 49/1267: MY ICE PRINCE ⛸️❄️
+2026-04-27 13:02:54 [INFO] reddoor_scraper — [Scraper] Processing: 'MY ICE PRINCE ⛸️❄️'
+2026-04-27 13:03:33 [INFO] reddoor_scraper — [Scraper] 'MY ICE PRINCE ⛸️❄️': extracted 5 excerpts
+2026-04-27 13:03:34 [INFO] reddoor_scraper — [Scraper] Story 50/1267: Matters Of The Heart
+2026-04-27 13:03:34 [INFO] reddoor_scraper — [Scraper] Processing: 'Matters Of The Heart'
+2026-04-27 13:04:13 [INFO] reddoor_scraper — [Scraper] 'Matters Of The Heart': extracted 5 excerpts
+2026-04-27 13:04:13 [INFO] reddoor_scraper — [Scraper] Story 51/1267: Dress | Max Verstappen
+2026-04-27 13:04:13 [INFO] reddoor_scraper — [Scraper] Processing: 'Dress | Max Verstappen'
+2026-04-27 13:04:46 [INFO] reddoor_scraper — [Scraper] 'Dress | Max Verstappen': extracted 5 excerpts
+2026-04-27 13:04:47 [INFO] reddoor_scraper — [Scraper] Story 52/1267: pippaxvada
+2026-04-27 13:04:47 [INFO] reddoor_scraper — [Scraper] Processing: 'pippaxvada'
