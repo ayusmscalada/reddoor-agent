@@ -2503,3 +2503,9 @@ Call log:
 2026-04-27 11:22:42 [INFO] reddoor_scraper — [Discover] Query 'reintroduction romance' complete: 1 unique stories
 2026-04-27 11:22:42 [INFO] reddoor_scraper — [Discover] Total so far: 1 stories
 2026-04-27 11:22:42 [INFO] reddoor_scraper — [Discover] Starting query: 'unrequited love slow burn' (target: 200)
+2026-04-27 11:23:03 [INFO] reddoor_scraper — [Discover] Query 'unrequited love slow burn' page 1: +1 new (1 total)
+2026-04-27 11:23:25 [INFO] reddoor_scraper — [Discover] Query 'unrequited love slow burn' page 2: +0 new (1 total)
+2026-04-27 11:23:25 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-27 11:23:25 [INFO] reddoor_scraper — [Discover] Query 'unrequited love slow burn' complete: 1 unique stories
+2026-04-27 11:23:25 [INFO] reddoor_scraper — [Discover] Total so far: 2 stories
+2026-04-27 11:23:25 [INFO] reddoor_scraper — [Discover] Starting query: 'enemies to lovers slow burn' (target: 200)
