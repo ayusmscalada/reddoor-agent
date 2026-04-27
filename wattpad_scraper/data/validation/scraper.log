@@ -1,0 +1,1786 @@
+2026-04-26 19:28:09 [INFO] reddoor_scraper — [Validation] Clearing previous validation data...
+2026-04-26 19:28:09 [INFO] reddoor_scraper — =========================================
+2026-04-26 19:28:09 [INFO] reddoor_scraper — 🚀 STARTING VALIDATION RUNNER
+2026-04-26 19:28:09 [INFO] reddoor_scraper — =========================================
+2026-04-26 19:28:09 [INFO] reddoor_scraper — [Discover] Starting. Already have 0 stories, 0 queries done.
+2026-04-26 19:28:10 [INFO] reddoor_scraper — [Discover] Starting query: 'secret admirer romance' (target: 5)
+2026-04-26 19:28:31 [ERROR] reddoor_scraper — [Discover] Unexpected error on 'secret admirer romance' page 1: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.wattpad.com/search/secret+admirer+romance?sortBy=hot&language=1&genre=Romance
+Call log:
+  - navigating to "https://www.wattpad.com/search/secret+admirer+romance?sortBy=hot&language=1&genre=Romance", waiting until "domcontentloaded"
+
+2026-04-26 19:28:31 [INFO] reddoor_scraper — [Discover] Query 'secret admirer romance' complete: 0 unique stories
+2026-04-26 19:28:31 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 19:28:31 [INFO] reddoor_scraper — [Discover] Starting query: 'slow burn romance' (target: 5)
+2026-04-26 19:28:31 [ERROR] reddoor_scraper — [Discover] Unexpected error on 'slow burn romance' page 1: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.wattpad.com/search/slow+burn+romance?sortBy=hot&language=1&genre=Romance
+Call log:
+  - navigating to "https://www.wattpad.com/search/slow+burn+romance?sortBy=hot&language=1&genre=Romance", waiting until "domcontentloaded"
+
+2026-04-26 19:28:31 [INFO] reddoor_scraper — [Discover] Query 'slow burn romance' complete: 0 unique stories
+2026-04-26 19:28:31 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 19:28:31 [INFO] reddoor_scraper — [Discover] Starting query: 'forbidden romance' (target: 5)
+2026-04-26 19:28:52 [ERROR] reddoor_scraper — [Discover] Unexpected error on 'forbidden romance' page 1: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.wattpad.com/search/forbidden+romance?sortBy=hot&language=1&genre=Romance
+Call log:
+  - navigating to "https://www.wattpad.com/search/forbidden+romance?sortBy=hot&language=1&genre=Romance", waiting until "domcontentloaded"
+
+2026-04-26 19:28:52 [INFO] reddoor_scraper — [Discover] Query 'forbidden romance' complete: 0 unique stories
+2026-04-26 19:28:52 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 19:28:52 [INFO] reddoor_scraper — [Discover] Starting query: 'romantic tension' (target: 5)
+2026-04-26 19:28:54 [ERROR] reddoor_scraper — [Discover] Unexpected error on 'romantic tension' page 1: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.wattpad.com/search/romantic+tension?sortBy=hot&language=1&genre=Romance
+Call log:
+  - navigating to "https://www.wattpad.com/search/romantic+tension?sortBy=hot&language=1&genre=Romance", waiting until "domcontentloaded"
+
+2026-04-26 19:28:54 [INFO] reddoor_scraper — [Discover] Query 'romantic tension' complete: 0 unique stories
+2026-04-26 19:28:54 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 19:28:54 [INFO] reddoor_scraper — [Discover] Starting query: 'emotional seduction' (target: 5)
+2026-04-26 19:37:23 [INFO] reddoor_scraper — [Validation] Clearing previous validation data...
+2026-04-26 19:37:23 [INFO] reddoor_scraper — =========================================
+2026-04-26 19:37:23 [INFO] reddoor_scraper — 🚀 STARTING VALIDATION RUNNER
+2026-04-26 19:37:23 [INFO] reddoor_scraper — =========================================
+2026-04-26 19:37:23 [INFO] reddoor_scraper — [Discover] Starting. Already have 0 stories, 0 queries done.
+2026-04-26 19:37:24 [INFO] reddoor_scraper — [Discover] Starting query: 'secret admirer romance' (target: 5)
+2026-04-26 19:37:42 [INFO] reddoor_scraper — [Discover] Query 'secret admirer romance' page 1: +1 new (1 total)
+2026-04-26 19:37:56 [INFO] reddoor_scraper — [Discover] Query 'secret admirer romance' page 2: +0 new (1 total)
+2026-04-26 19:37:56 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:37:56 [INFO] reddoor_scraper — [Discover] Query 'secret admirer romance' complete: 1 unique stories
+2026-04-26 19:37:56 [INFO] reddoor_scraper — [Discover] Total so far: 1 stories
+2026-04-26 19:37:56 [INFO] reddoor_scraper — [Discover] Starting query: 'slow burn romance' (target: 5)
+2026-04-26 19:38:09 [INFO] reddoor_scraper — [Discover] Query 'slow burn romance' page 1: +1 new (1 total)
+2026-04-26 19:38:22 [INFO] reddoor_scraper — [Discover] Query 'slow burn romance' page 2: +0 new (1 total)
+2026-04-26 19:38:22 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:38:22 [INFO] reddoor_scraper — [Discover] Query 'slow burn romance' complete: 1 unique stories
+2026-04-26 19:38:22 [INFO] reddoor_scraper — [Discover] Total so far: 2 stories
+2026-04-26 19:38:22 [INFO] reddoor_scraper — [Discover] Starting query: 'forbidden romance' (target: 5)
+2026-04-26 19:38:36 [INFO] reddoor_scraper — [Discover] Query 'forbidden romance' page 1: +1 new (1 total)
+2026-04-26 19:38:50 [INFO] reddoor_scraper — [Discover] Query 'forbidden romance' page 2: +0 new (1 total)
+2026-04-26 19:38:50 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:38:50 [INFO] reddoor_scraper — [Discover] Query 'forbidden romance' complete: 1 unique stories
+2026-04-26 19:38:50 [INFO] reddoor_scraper — [Discover] Total so far: 3 stories
+2026-04-26 19:38:50 [INFO] reddoor_scraper — [Discover] Starting query: 'romantic tension' (target: 5)
+2026-04-26 19:39:05 [INFO] reddoor_scraper — [Discover] Query 'romantic tension' page 1: +1 new (1 total)
+2026-04-26 19:39:19 [INFO] reddoor_scraper — [Discover] Query 'romantic tension' page 2: +0 new (1 total)
+2026-04-26 19:39:19 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:39:19 [INFO] reddoor_scraper — [Discover] Query 'romantic tension' complete: 1 unique stories
+2026-04-26 19:39:19 [INFO] reddoor_scraper — [Discover] Total so far: 4 stories
+2026-04-26 19:39:19 [INFO] reddoor_scraper — [Discover] Starting query: 'emotional seduction' (target: 5)
+2026-04-26 19:39:34 [INFO] reddoor_scraper — [Discover] Query 'emotional seduction' page 1: +1 new (1 total)
+2026-04-26 19:39:48 [INFO] reddoor_scraper — [Discover] Query 'emotional seduction' page 2: +0 new (1 total)
+2026-04-26 19:39:48 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:39:48 [INFO] reddoor_scraper — [Discover] Query 'emotional seduction' complete: 1 unique stories
+2026-04-26 19:39:48 [INFO] reddoor_scraper — [Discover] Total so far: 5 stories
+2026-04-26 19:39:48 [INFO] reddoor_scraper — [Discover] Starting query: 'second chance romance' (target: 5)
+2026-04-26 19:40:02 [INFO] reddoor_scraper — [Discover] Query 'second chance romance' page 1: +1 new (1 total)
+2026-04-26 19:40:17 [INFO] reddoor_scraper — [Discover] Query 'second chance romance' page 2: +0 new (1 total)
+2026-04-26 19:40:17 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:40:17 [INFO] reddoor_scraper — [Discover] Query 'second chance romance' complete: 1 unique stories
+2026-04-26 19:40:17 [INFO] reddoor_scraper — [Discover] Total so far: 6 stories
+2026-04-26 19:40:17 [INFO] reddoor_scraper — [Discover] Starting query: 'obsession romance' (target: 5)
+2026-04-26 19:40:31 [INFO] reddoor_scraper — [Discover] Query 'obsession romance' page 1: +1 new (1 total)
+2026-04-26 19:40:46 [INFO] reddoor_scraper — [Discover] Query 'obsession romance' page 2: +0 new (1 total)
+2026-04-26 19:40:46 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:40:46 [INFO] reddoor_scraper — [Discover] Query 'obsession romance' complete: 1 unique stories
+2026-04-26 19:40:46 [INFO] reddoor_scraper — [Discover] Total so far: 7 stories
+2026-04-26 19:40:46 [INFO] reddoor_scraper — [Discover] Starting query: 'masked stranger romance' (target: 5)
+2026-04-26 19:40:59 [INFO] reddoor_scraper — [Discover] Query 'masked stranger romance' page 1: +1 new (1 total)
+2026-04-26 19:41:13 [INFO] reddoor_scraper — [Discover] Query 'masked stranger romance' page 2: +0 new (1 total)
+2026-04-26 19:41:13 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:41:13 [INFO] reddoor_scraper — [Discover] Query 'masked stranger romance' complete: 1 unique stories
+2026-04-26 19:41:13 [INFO] reddoor_scraper — [Discover] Total so far: 8 stories
+2026-04-26 19:41:13 [INFO] reddoor_scraper — [Discover] Starting query: 'stranger at the bar romance' (target: 5)
+2026-04-26 19:41:26 [INFO] reddoor_scraper — [Discover] Query 'stranger at the bar romance' page 1: +1 new (1 total)
+2026-04-26 19:41:41 [INFO] reddoor_scraper — [Discover] Query 'stranger at the bar romance' page 2: +0 new (1 total)
+2026-04-26 19:41:41 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:41:41 [INFO] reddoor_scraper — [Discover] Query 'stranger at the bar romance' complete: 1 unique stories
+2026-04-26 19:41:41 [INFO] reddoor_scraper — [Discover] Total so far: 9 stories
+2026-04-26 19:41:41 [INFO] reddoor_scraper — [Discover] Starting query: 'office romance tension' (target: 5)
+2026-04-26 19:41:55 [INFO] reddoor_scraper — [Discover] Query 'office romance tension' page 1: +1 new (1 total)
+2026-04-26 19:42:09 [INFO] reddoor_scraper — [Discover] Query 'office romance tension' page 2: +0 new (1 total)
+2026-04-26 19:42:09 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:42:09 [INFO] reddoor_scraper — [Discover] Query 'office romance tension' complete: 1 unique stories
+2026-04-26 19:42:09 [INFO] reddoor_scraper — [Discover] Total so far: 10 stories
+2026-04-26 19:42:09 [INFO] reddoor_scraper — [Discover] Starting query: 'reintroduction romance' (target: 5)
+2026-04-26 19:42:24 [INFO] reddoor_scraper — [Discover] Query 'reintroduction romance' page 1: +1 new (1 total)
+2026-04-26 19:42:38 [INFO] reddoor_scraper — [Discover] Query 'reintroduction romance' page 2: +0 new (1 total)
+2026-04-26 19:42:38 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:42:38 [INFO] reddoor_scraper — [Discover] Query 'reintroduction romance' complete: 1 unique stories
+2026-04-26 19:42:38 [INFO] reddoor_scraper — [Discover] Total so far: 11 stories
+2026-04-26 19:42:38 [INFO] reddoor_scraper — [Discover] Starting query: 'unrequited love slow burn' (target: 5)
+2026-04-26 19:42:52 [INFO] reddoor_scraper — [Discover] Query 'unrequited love slow burn' page 1: +1 new (1 total)
+2026-04-26 19:43:06 [INFO] reddoor_scraper — [Discover] Query 'unrequited love slow burn' page 2: +0 new (1 total)
+2026-04-26 19:43:06 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:43:06 [INFO] reddoor_scraper — [Discover] Query 'unrequited love slow burn' complete: 1 unique stories
+2026-04-26 19:43:06 [INFO] reddoor_scraper — [Discover] Total so far: 12 stories
+2026-04-26 19:43:06 [INFO] reddoor_scraper — [Discover] Starting query: 'enemies to lovers slow burn' (target: 5)
+2026-04-26 19:43:20 [INFO] reddoor_scraper — [Discover] Query 'enemies to lovers slow burn' page 1: +1 new (1 total)
+2026-04-26 19:43:34 [INFO] reddoor_scraper — [Discover] Query 'enemies to lovers slow burn' page 2: +0 new (1 total)
+2026-04-26 19:43:34 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:43:34 [INFO] reddoor_scraper — [Discover] Query 'enemies to lovers slow burn' complete: 1 unique stories
+2026-04-26 19:43:34 [INFO] reddoor_scraper — [Discover] Total so far: 13 stories
+2026-04-26 19:43:34 [INFO] reddoor_scraper — [Discover] Starting query: 'arranged marriage romance tension' (target: 5)
+2026-04-26 19:43:49 [INFO] reddoor_scraper — [Discover] Query 'arranged marriage romance tension' page 1: +1 new (1 total)
+2026-04-26 19:44:03 [INFO] reddoor_scraper — [Discover] Query 'arranged marriage romance tension' page 2: +0 new (1 total)
+2026-04-26 19:44:03 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:44:03 [INFO] reddoor_scraper — [Discover] Query 'arranged marriage romance tension' complete: 1 unique stories
+2026-04-26 19:44:03 [INFO] reddoor_scraper — [Discover] Total so far: 14 stories
+2026-04-26 19:44:03 [INFO] reddoor_scraper — [Discover] Starting query: 'one night stand second chance' (target: 5)
+2026-04-26 19:44:17 [INFO] reddoor_scraper — [Discover] Query 'one night stand second chance' page 1: +1 new (1 total)
+2026-04-26 19:44:31 [INFO] reddoor_scraper — [Discover] Query 'one night stand second chance' page 2: +0 new (1 total)
+2026-04-26 19:44:31 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:44:31 [INFO] reddoor_scraper — [Discover] Query 'one night stand second chance' complete: 1 unique stories
+2026-04-26 19:44:31 [INFO] reddoor_scraper — [Discover] Total so far: 15 stories
+2026-04-26 19:44:31 [INFO] reddoor_scraper — [Discover] Starting query: 'bodyguard romance tension' (target: 5)
+2026-04-26 19:44:46 [INFO] reddoor_scraper — [Discover] Query 'bodyguard romance tension' page 1: +1 new (1 total)
+2026-04-26 19:45:02 [INFO] reddoor_scraper — [Discover] Query 'bodyguard romance tension' page 2: +1 new (2 total)
+2026-04-26 19:45:02 [INFO] reddoor_scraper — [Discover] Query 'bodyguard romance tension' complete: 2 unique stories
+2026-04-26 19:45:02 [INFO] reddoor_scraper — [Discover] Total so far: 17 stories
+2026-04-26 19:45:02 [INFO] reddoor_scraper — [Discover] Starting query: 'CEO romance slow burn' (target: 5)
+2026-04-26 19:45:17 [INFO] reddoor_scraper — [Discover] Query 'CEO romance slow burn' page 1: +1 new (1 total)
+2026-04-26 19:45:31 [INFO] reddoor_scraper — [Discover] Query 'CEO romance slow burn' page 2: +0 new (1 total)
+2026-04-26 19:45:31 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:45:31 [INFO] reddoor_scraper — [Discover] Query 'CEO romance slow burn' complete: 1 unique stories
+2026-04-26 19:45:31 [INFO] reddoor_scraper — [Discover] Total so far: 18 stories
+2026-04-26 19:45:31 [INFO] reddoor_scraper — [Discover] Starting query: 'dark romance emotional intensity' (target: 5)
+2026-04-26 19:45:45 [INFO] reddoor_scraper — [Discover] Query 'dark romance emotional intensity' page 1: +1 new (1 total)
+2026-04-26 19:45:59 [INFO] reddoor_scraper — [Discover] Query 'dark romance emotional intensity' page 2: +0 new (1 total)
+2026-04-26 19:45:59 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:45:59 [INFO] reddoor_scraper — [Discover] Query 'dark romance emotional intensity' complete: 1 unique stories
+2026-04-26 19:45:59 [INFO] reddoor_scraper — [Discover] Total so far: 19 stories
+2026-04-26 19:45:59 [INFO] reddoor_scraper — [Discover] Starting query: 'soulmate romance anticipation' (target: 5)
+2026-04-26 19:46:14 [INFO] reddoor_scraper — [Discover] Query 'soulmate romance anticipation' page 1: +1 new (1 total)
+2026-04-26 19:46:28 [INFO] reddoor_scraper — [Discover] Query 'soulmate romance anticipation' page 2: +0 new (1 total)
+2026-04-26 19:46:28 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:46:28 [INFO] reddoor_scraper — [Discover] Query 'soulmate romance anticipation' complete: 1 unique stories
+2026-04-26 19:46:28 [INFO] reddoor_scraper — [Discover] Total so far: 20 stories
+2026-04-26 19:46:28 [INFO] reddoor_scraper — [Discover] Starting query: 'childhood friends lovers tension' (target: 5)
+2026-04-26 19:46:42 [INFO] reddoor_scraper — [Discover] Query 'childhood friends lovers tension' page 1: +1 new (1 total)
+2026-04-26 19:46:56 [INFO] reddoor_scraper — [Discover] Query 'childhood friends lovers tension' page 2: +0 new (1 total)
+2026-04-26 19:46:56 [INFO] reddoor_scraper — [Discover] All results on page 2 already seen — stopping query
+2026-04-26 19:46:56 [INFO] reddoor_scraper — [Discover] Query 'childhood friends lovers tension' complete: 1 unique stories
+2026-04-26 19:46:56 [INFO] reddoor_scraper — [Discover] Total so far: 21 stories
+2026-04-26 19:46:57 [INFO] reddoor_scraper — [Discover] ✅ Complete. 21 stories saved to discovered_stories.json
+2026-04-26 19:46:57 [INFO] reddoor_scraper — [Filter] Loading discovered stories…
+2026-04-26 19:46:57 [INFO] reddoor_scraper — [Filter] Evaluating 21 candidates…
+2026-04-26 19:46:57 [INFO] reddoor_scraper — [Filter] Hard rejected: 2 | Passed: 19
+2026-04-26 19:46:57 [INFO] reddoor_scraper — [Filter] Soft rejected (below top 20): 0
+2026-04-26 19:46:57 [INFO] reddoor_scraper — [Filter] Final selection: 19 stories
+2026-04-26 19:46:57 [INFO] reddoor_scraper — [Filter] Score range: 16.0 – 44.0
+2026-04-26 19:46:57 [INFO] reddoor_scraper — [Filter] ✅ Complete. 19 stories saved to filtered_stories.json
+2026-04-26 19:46:57 [INFO] reddoor_scraper — [Scraper] Loading filtered stories…
+2026-04-26 19:46:57 [INFO] reddoor_scraper — [Progress] Resumed from existing progress file.
+2026-04-26 19:46:57 [INFO] reddoor_scraper — [Scraper] 19 total stories | 19 pending | 0 existing excerpts
+2026-04-26 19:46:58 [INFO] reddoor_scraper — [Scraper] Story 1/19: ᴊᴀʙ ᴡᴇ ᴍᴇᴛ...ᴀɢᴀɪɴ  [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]ᴊᴀʙ ᴡᴇ ᴍᴇᴛ...ᴀɢᴀɪɴ  [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]CompleteCompleteReadsReads 32,97332,97332.9KVotesVotes 1,9411,9411.9KPartsParts 515151TimeTime 13h 31m13 hours, 31 minutes13h 31mAfter years apart, Mayukh, a confident and ambitious engineer freshly graduated from Stanford, travels to London with his closest friends for a graduation trip. What starts as a carefree reunion quickly turns complicated the moment he unexpectedly spots Nikita - his school-time friend and secret crush who has been building her own path as an intern in the same city.
+
+Though they lost touch when their lives took them across continents, the spark between them reignites with a powerful intensity. Mayukh's calm, collected exterior begins to crack as he finds himself drawn irresistibly to Nikita. As Mayukh's quiet longing turns into a determined pursuit, Nikita wrestles with her own feelings and the guilt of a close friend's unspoken love for Mayukh. Their chemistry crackles with tension - sometimes fierce, sometimes fragile - as they navigate jealousy, hesitation, and the powerful pull of what could be.
+
+Can they risk for a love that neither dared to name before?
+
+How do you fight for someone when the past and the present are both standing in your way?
+
+
+
+Tropes: 
+
+• Fighting Attraction
+• Possessive ML x Fighting it FL
+• Childhood tension/crush
+• Tension 
+• Friends to Loversᴊᴀʙ ᴡᴇ ᴍᴇᴛ...ᴀɢᴀɪɴ  [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]ᴊᴀʙ ᴡᴇ ᴍᴇᴛ...ᴀɢᴀɪɴ  [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]CompleteCompleteReadsReads 32,97332,97332.9KVotesVotes 1,9411,9411.9KPartsParts 515151TimeTime 13h 31m13 hours, 31 minutes13h 31mAfter years apart, Mayukh, a confident and ambitious engineer freshly graduated from Stanford, travels to London with his closest friends for a graduation trip. What starts as a carefree reunion quickly turns complicated the moment he unexpectedly spots Nikita - his school-time friend and secret crush who has been building her own path as an intern in the same city.
+
+Though they lost touch when their lives took them across continents, the spark between them reignites with a powerful intensity. Mayukh's calm, collected exterior begins to crack as he finds himself drawn irresistibly to Nikita. As Mayukh's quiet longing turns into a determined pursuit, Nikita wrestles with her own feelings and the guilt of a close friend's unspoken love for Mayukh. Their chemistry crackles with tension - sometimes fierce, sometimes fragile - as they navigate jealousy, hesitation, and the powerful pull of what could be.
+
+Can they risk for a love that neither dared to name before?
+
+How do you fight for someone when the past and the present are both standing in your way?
+
+
+
+Tropes: 
+
+• Fighting Attraction
+• Possessive ML x Fighting it FL
+• Childhood tension/crush
+• Tension 
+• Friends to Lovers
+2026-04-26 19:46:58 [INFO] reddoor_scraper — [Scraper] Processing: 'ᴊᴀʙ ᴡᴇ ᴍᴇᴛ...ᴀɢᴀɪɴ  [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]ᴊᴀʙ ᴡᴇ ᴍᴇᴛ...ᴀɢᴀɪɴ  [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]CompleteCompleteReadsReads 32,97332,97332.9KVotesVotes 1,9411,9411.9KPartsParts 515151TimeTime 13h 31m13 hours, 31 minutes13h 31mAfter years apart, Mayukh, a confident and ambitious engineer freshly graduated from Stanford, travels to London with his closest friends for a graduation trip. What starts as a carefree reunion quickly turns complicated the moment he unexpectedly spots Nikita - his school-time friend and secret crush who has been building her own path as an intern in the same city.
+
+Though they lost touch when their lives took them across continents, the spark between them reignites with a powerful intensity. Mayukh's calm, collected exterior begins to crack as he finds himself drawn irresistibly to Nikita. As Mayukh's quiet longing turns into a determined pursuit, Nikita wrestles with her own feelings and the guilt of a close friend's unspoken love for Mayukh. Their chemistry crackles with tension - sometimes fierce, sometimes fragile - as they navigate jealousy, hesitation, and the powerful pull of what could be.
+
+Can they risk for a love that neither dared to name before?
+
+How do you fight for someone when the past and the present are both standing in your way?
+
+
+
+Tropes: 
+
+• Fighting Attraction
+• Possessive ML x Fighting it FL
+• Childhood tension/crush
+• Tension 
+• Friends to Loversᴊᴀʙ ᴡᴇ ᴍᴇᴛ...ᴀɢᴀɪɴ  [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]ᴊᴀʙ ᴡᴇ ᴍᴇᴛ...ᴀɢᴀɪɴ  [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]CompleteCompleteReadsReads 32,97332,97332.9KVotesVotes 1,9411,9411.9KPartsParts 515151TimeTime 13h 31m13 hours, 31 minutes13h 31mAfter years apart, Mayukh, a confident and ambitious engineer freshly graduated from Stanford, travels to London with his closest friends for a graduation trip. What starts as a carefree reunion quickly turns complicated the moment he unexpectedly spots Nikita - his school-time friend and secret crush who has been building her own path as an intern in the same city.
+
+Though they lost touch when their lives took them across continents, the spark between them reignites with a powerful intensity. Mayukh's calm, collected exterior begins to crack as he finds himself drawn irresistibly to Nikita. As Mayukh's quiet longing turns into a determined pursuit, Nikita wrestles with her own feelings and the guilt of a close friend's unspoken love for Mayukh. Their chemistry crackles with tension - sometimes fierce, sometimes fragile - as they navigate jealousy, hesitation, and the powerful pull of what could be.
+
+Can they risk for a love that neither dared to name before?
+
+How do you fight for someone when the past and the present are both standing in your way?
+
+
+
+Tropes: 
+
+• Fighting Attraction
+• Possessive ML x Fighting it FL
+• Childhood tension/crush
+• Tension 
+• Friends to Lovers'
+2026-04-26 19:47:08 [INFO] reddoor_scraper — [Scraper] 'ᴊᴀʙ ᴡᴇ ᴍᴇᴛ...ᴀɢᴀɪɴ  [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]ᴊᴀʙ ᴡᴇ ᴍᴇᴛ...ᴀɢᴀɪɴ  [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]CompleteCompleteReadsReads 32,97332,97332.9KVotesVotes 1,9411,9411.9KPartsParts 515151TimeTime 13h 31m13 hours, 31 minutes13h 31mAfter years apart, Mayukh, a confident and ambitious engineer freshly graduated from Stanford, travels to London with his closest friends for a graduation trip. What starts as a carefree reunion quickly turns complicated the moment he unexpectedly spots Nikita - his school-time friend and secret crush who has been building her own path as an intern in the same city.
+
+Though they lost touch when their lives took them across continents, the spark between them reignites with a powerful intensity. Mayukh's calm, collected exterior begins to crack as he finds himself drawn irresistibly to Nikita. As Mayukh's quiet longing turns into a determined pursuit, Nikita wrestles with her own feelings and the guilt of a close friend's unspoken love for Mayukh. Their chemistry crackles with tension - sometimes fierce, sometimes fragile - as they navigate jealousy, hesitation, and the powerful pull of what could be.
+
+Can they risk for a love that neither dared to name before?
+
+How do you fight for someone when the past and the present are both standing in your way?
+
+
+
+Tropes: 
+
+• Fighting Attraction
+• Possessive ML x Fighting it FL
+• Childhood tension/crush
+• Tension 
+• Friends to Loversᴊᴀʙ ᴡᴇ ᴍᴇᴛ...ᴀɢᴀɪɴ  [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]ᴊᴀʙ ᴡᴇ ᴍᴇᴛ...ᴀɢᴀɪɴ  [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]CompleteCompleteReadsReads 32,97332,97332.9KVotesVotes 1,9411,9411.9KPartsParts 515151TimeTime 13h 31m13 hours, 31 minutes13h 31mAfter years apart, Mayukh, a confident and ambitious engineer freshly graduated from Stanford, travels to London with his closest friends for a graduation trip. What starts as a carefree reunion quickly turns complicated the moment he unexpectedly spots Nikita - his school-time friend and secret crush who has been building her own path as an intern in the same city.
+
+Though they lost touch when their lives took them across continents, the spark between them reignites with a powerful intensity. Mayukh's calm, collected exterior begins to crack as he finds himself drawn irresistibly to Nikita. As Mayukh's quiet longing turns into a determined pursuit, Nikita wrestles with her own feelings and the guilt of a close friend's unspoken love for Mayukh. Their chemistry crackles with tension - sometimes fierce, sometimes fragile - as they navigate jealousy, hesitation, and the powerful pull of what could be.
+
+Can they risk for a love that neither dared to name before?
+
+How do you fight for someone when the past and the present are both standing in your way?
+
+
+
+Tropes: 
+
+• Fighting Attraction
+• Possessive ML x Fighting it FL
+• Childhood tension/crush
+• Tension 
+• Friends to Lovers': extracted 0 excerpts
+2026-04-26 19:47:08 [INFO] reddoor_scraper — [Scraper] Story 2/19: Light to his DarknessLight to his DarknessCompleteCompleteReadsReads 21,40421,40421.4KVotesVotes 232323PartsParts 222TimeTime <5 mins0 hours, 2 minutes<5 minsA grumpy CEO and his fiery assistant clash in an office filled with tension, sarcasm, and undeniable chemistry. She's a burst of sunshine in his cold, controlled world, and he's the storm she never saw coming. As unexpected moments pull them closer, secrets and deception threaten to break them apart. In a battle of wills and hearts, will she be the light that melts his darkness?Light to his DarknessLight to his DarknessCompleteCompleteReadsReads 21,40421,40421.4KVotesVotes 232323PartsParts 222TimeTime <5 mins0 hours, 2 minutes<5 minsA grumpy CEO and his fiery assistant clash in an office filled with tension, sarcasm, and undeniable chemistry. She's a burst of sunshine in his cold, controlled world, and he's the storm she never saw coming. As unexpected moments pull them closer, secrets and deception threaten to break them apart. In a battle of wills and hearts, will she be the light that melts his darkness?
+2026-04-26 19:47:08 [INFO] reddoor_scraper — [Scraper] Processing: 'Light to his DarknessLight to his DarknessCompleteCompleteReadsReads 21,40421,40421.4KVotesVotes 232323PartsParts 222TimeTime <5 mins0 hours, 2 minutes<5 minsA grumpy CEO and his fiery assistant clash in an office filled with tension, sarcasm, and undeniable chemistry. She's a burst of sunshine in his cold, controlled world, and he's the storm she never saw coming. As unexpected moments pull them closer, secrets and deception threaten to break them apart. In a battle of wills and hearts, will she be the light that melts his darkness?Light to his DarknessLight to his DarknessCompleteCompleteReadsReads 21,40421,40421.4KVotesVotes 232323PartsParts 222TimeTime <5 mins0 hours, 2 minutes<5 minsA grumpy CEO and his fiery assistant clash in an office filled with tension, sarcasm, and undeniable chemistry. She's a burst of sunshine in his cold, controlled world, and he's the storm she never saw coming. As unexpected moments pull them closer, secrets and deception threaten to break them apart. In a battle of wills and hearts, will she be the light that melts his darkness?'
+2026-04-26 19:47:16 [INFO] reddoor_scraper — [Scraper] 'Light to his DarknessLight to his DarknessCompleteCompleteReadsReads 21,40421,40421.4KVotesVotes 232323PartsParts 222TimeTime <5 mins0 hours, 2 minutes<5 minsA grumpy CEO and his fiery assistant clash in an office filled with tension, sarcasm, and undeniable chemistry. She's a burst of sunshine in his cold, controlled world, and he's the storm she never saw coming. As unexpected moments pull them closer, secrets and deception threaten to break them apart. In a battle of wills and hearts, will she be the light that melts his darkness?Light to his DarknessLight to his DarknessCompleteCompleteReadsReads 21,40421,40421.4KVotesVotes 232323PartsParts 222TimeTime <5 mins0 hours, 2 minutes<5 minsA grumpy CEO and his fiery assistant clash in an office filled with tension, sarcasm, and undeniable chemistry. She's a burst of sunshine in his cold, controlled world, and he's the storm she never saw coming. As unexpected moments pull them closer, secrets and deception threaten to break them apart. In a battle of wills and hearts, will she be the light that melts his darkness?': extracted 0 excerpts
+2026-04-26 19:47:16 [INFO] reddoor_scraper — [Scraper] Story 3/19: Wrecked by a SmileWrecked by a SmileCompleteCompleteReadsReads 12,07612,07612KVotesVotes 1,0341,0341KPartsParts 141414TimeTime 1h 25m1 hours, 25 minutes1h 25mHe was just supposed to protect me.
+Not ruin me with-that damn smile.
+
+A spoiled rich brat.
+A dangerously composed bodyguard.
+
+Lines were never meant to blur.
+
+A slow-burn bodyguard x rich boy romance packed with unresolved tension, stolen glances, and a smile that was never meant to be his.Wrecked by a SmileWrecked by a SmileCompleteCompleteReadsReads 12,07612,07612KVotesVotes 1,0341,0341KPartsParts 141414TimeTime 1h 25m1 hours, 25 minutes1h 25mHe was just supposed to protect me.
+Not ruin me with-that damn smile.
+
+A spoiled rich brat.
+A dangerously composed bodyguard.
+
+Lines were never meant to blur.
+
+A slow-burn bodyguard x rich boy romance packed with unresolved tension, stolen glances, and a smile that was never meant to be his.
+2026-04-26 19:47:16 [INFO] reddoor_scraper — [Scraper] Processing: 'Wrecked by a SmileWrecked by a SmileCompleteCompleteReadsReads 12,07612,07612KVotesVotes 1,0341,0341KPartsParts 141414TimeTime 1h 25m1 hours, 25 minutes1h 25mHe was just supposed to protect me.
+Not ruin me with-that damn smile.
+
+A spoiled rich brat.
+A dangerously composed bodyguard.
+
+Lines were never meant to blur.
+
+A slow-burn bodyguard x rich boy romance packed with unresolved tension, stolen glances, and a smile that was never meant to be his.Wrecked by a SmileWrecked by a SmileCompleteCompleteReadsReads 12,07612,07612KVotesVotes 1,0341,0341KPartsParts 141414TimeTime 1h 25m1 hours, 25 minutes1h 25mHe was just supposed to protect me.
+Not ruin me with-that damn smile.
+
+A spoiled rich brat.
+A dangerously composed bodyguard.
+
+Lines were never meant to blur.
+
+A slow-burn bodyguard x rich boy romance packed with unresolved tension, stolen glances, and a smile that was never meant to be his.'
+2026-04-26 19:47:24 [INFO] reddoor_scraper — [Scraper] 'Wrecked by a SmileWrecked by a SmileCompleteCompleteReadsReads 12,07612,07612KVotesVotes 1,0341,0341KPartsParts 141414TimeTime 1h 25m1 hours, 25 minutes1h 25mHe was just supposed to protect me.
+Not ruin me with-that damn smile.
+
+A spoiled rich brat.
+A dangerously composed bodyguard.
+
+Lines were never meant to blur.
+
+A slow-burn bodyguard x rich boy romance packed with unresolved tension, stolen glances, and a smile that was never meant to be his.Wrecked by a SmileWrecked by a SmileCompleteCompleteReadsReads 12,07612,07612KVotesVotes 1,0341,0341KPartsParts 141414TimeTime 1h 25m1 hours, 25 minutes1h 25mHe was just supposed to protect me.
+Not ruin me with-that damn smile.
+
+A spoiled rich brat.
+A dangerously composed bodyguard.
+
+Lines were never meant to blur.
+
+A slow-burn bodyguard x rich boy romance packed with unresolved tension, stolen glances, and a smile that was never meant to be his.': extracted 0 excerpts
+2026-04-26 19:47:24 [INFO] reddoor_scraper — [Scraper] Story 4/19: ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)CompleteCompleteReadsReads 6,0506,0506KVotesVotes 1,7951,7951.7KPartsParts 797979TimeTime 10h 54m10 hours, 54 minutes10h 54mA story of two opposite characters with completely different personalities. 
+
+"Eternal Scent of..." follows the unlikely dynamic between Marcus, a formidable billionaire boss with an intimidating presence, and Elowen, the ever-optimistic "sunshine girl" whose warmth brightens even the darkest moments. In the high-stakes corporate world, their clashing personalities spark constant friction-his strict discipline against her supportive approach. Yet, beneath the tension, a reluctant admiration grows. As they navigate their differences, Marcus finds himself drawn to Elowen's infectious energy, while she discovers the depth behind his gruff exterior. Can these polar opposites find balance, or will their differences drive them apart?ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)CompleteCompleteReadsReads 6,0506,0506KVotesVotes 1,7951,7951.7KPartsParts 797979TimeTime 10h 54m10 hours, 54 minutes10h 54mA story of two opposite characters with completely different personalities. 
+
+"Eternal Scent of..." follows the unlikely dynamic between Marcus, a formidable billionaire boss with an intimidating presence, and Elowen, the ever-optimistic "sunshine girl" whose warmth brightens even the darkest moments. In the high-stakes corporate world, their clashing personalities spark constant friction-his strict discipline against her supportive approach. Yet, beneath the tension, a reluctant admiration grows. As they navigate their differences, Marcus finds himself drawn to Elowen's infectious energy, while she discovers the depth behind his gruff exterior. Can these polar opposites find balance, or will their differences drive them apart?
+2026-04-26 19:47:24 [INFO] reddoor_scraper — [Scraper] Processing: 'ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)CompleteCompleteReadsReads 6,0506,0506KVotesVotes 1,7951,7951.7KPartsParts 797979TimeTime 10h 54m10 hours, 54 minutes10h 54mA story of two opposite characters with completely different personalities. 
+
+"Eternal Scent of..." follows the unlikely dynamic between Marcus, a formidable billionaire boss with an intimidating presence, and Elowen, the ever-optimistic "sunshine girl" whose warmth brightens even the darkest moments. In the high-stakes corporate world, their clashing personalities spark constant friction-his strict discipline against her supportive approach. Yet, beneath the tension, a reluctant admiration grows. As they navigate their differences, Marcus finds himself drawn to Elowen's infectious energy, while she discovers the depth behind his gruff exterior. Can these polar opposites find balance, or will their differences drive them apart?ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)CompleteCompleteReadsReads 6,0506,0506KVotesVotes 1,7951,7951.7KPartsParts 797979TimeTime 10h 54m10 hours, 54 minutes10h 54mA story of two opposite characters with completely different personalities. 
+
+"Eternal Scent of..." follows the unlikely dynamic between Marcus, a formidable billionaire boss with an intimidating presence, and Elowen, the ever-optimistic "sunshine girl" whose warmth brightens even the darkest moments. In the high-stakes corporate world, their clashing personalities spark constant friction-his strict discipline against her supportive approach. Yet, beneath the tension, a reluctant admiration grows. As they navigate their differences, Marcus finds himself drawn to Elowen's infectious energy, while she discovers the depth behind his gruff exterior. Can these polar opposites find balance, or will their differences drive them apart?'
+2026-04-26 19:47:29 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)CompleteCompleteReadsReads 6,0506,0506KVotesVotes 1,7951,7951.7KPartsParts 797979TimeTime 10h 54m10 hours, 54 minutes10h 54mA story of two opposite characters with completely different personalities. 
+
+"Eternal Scent of..." follows the unlikely dynamic between Marcus, a formidable billionaire boss with an intimidating presence, and Elowen, the ever-optimistic "sunshine girl" whose warmth brightens even the darkest moments. In the high-stakes corporate world, their clashing personalities spark constant friction-his strict discipline against her supportive approach. Yet, beneath the tension, a reluctant admiration grows. As they navigate their differences, Marcus finds himself drawn to Elowen's infectious energy, while she discovers the depth behind his gruff exterior. Can these polar opposites find balance, or will their differences drive them apart?ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)CompleteCompleteReadsReads 6,0506,0506KVotesVotes 1,7951,7951.7KPartsParts 797979TimeTime 10h 54m10 hours, 54 minutes10h 54mA story of two opposite characters with completely different personalities. 
+
+"Eternal Scent of..." follows the unlikely dynamic between Marcus, a formidable billionaire boss with an intimidating presence, and Elowen, the ever-optimistic "sunshine girl" whose warmth brightens even the darkest moments. In the high-stakes corporate world, their clashing personalities spark constant friction-his strict discipline against her supportive approach. Yet, beneath the tension, a reluctant admiration grows. As they navigate their differences, Marcus finds himself drawn to Elowen's infectious energy, while she discovers the depth behind his gruff exterior. Can these polar opposites find balance, or will their differences drive them apart?'
+2026-04-26 19:47:29 [INFO] reddoor_scraper — [Scraper] Story 5/19: Sulphite By Noor RajputSulphite By Noor RajputCompleteCompleteReadsReads 66,31766,31766.3KVotesVotes 1,3721,3721.3KPartsParts 222222TimeTime 16h 47m16 hours, 47 minutes16h 47mSulphite by Noor Rajput:
+
+Title: Sulphite - Roman Urdu Translation
+
+Description:
+
+"Sulphite," written by [ Noor Rajpot ], is a gripping tale filled with suspense, love, and intense emotions. This is an unofficial Roman Urdu translation, and all credits go to the original author. My aim is to bring this captivating story to a wider audience who love thrilling and emotionally driven narratives.
+Follow the twists and turns of this unforgettable story and get lost in the world of complex characters and their intertwined fates.
+
+
+"Sulphite" (Zindagi ke sath pehron ki Kahani) story based on the unique story, Islamic, singer hero, hijabi-heroin, Muslim-scholar, university mate, abroad, science, Romantic, stubborn-hero and much other knowledge you can gain from it.
+
+
+
+Please note: This translation is for entertainment and educational purposes only, with immense respect to the original work.Sulphite By Noor RajputSulphite By Noor RajputCompleteCompleteReadsReads 66,31766,31766.3KVotesVotes 1,3721,3721.3KPartsParts 222222TimeTime 16h 47m16 hours, 47 minutes16h 47mSulphite by Noor Rajput:
+
+Title: Sulphite - Roman Urdu Translation
+
+Description:
+
+"Sulphite," written by [ Noor Rajpot ], is a gripping tale filled with suspense, love, and intense emotions. This is an unofficial Roman Urdu translation, and all credits go to the original author. My aim is to bring this captivating story to a wider audience who love thrilling and emotionally driven narratives.
+Follow the twists and turns of this unforgettable story and get lost in the world of complex characters and their intertwined fates.
+
+
+"Sulphite" (Zindagi ke sath pehron ki Kahani) story based on the unique story, Islamic, singer hero, hijabi-heroin, Muslim-scholar, university mate, abroad, science, Romantic, stubborn-hero and much other knowledge you can gain from it.
+
+
+
+Please note: This translation is for entertainment and educational purposes only, with immense respect to the original work.
+2026-04-26 19:47:29 [INFO] reddoor_scraper — [Scraper] Processing: 'Sulphite By Noor RajputSulphite By Noor RajputCompleteCompleteReadsReads 66,31766,31766.3KVotesVotes 1,3721,3721.3KPartsParts 222222TimeTime 16h 47m16 hours, 47 minutes16h 47mSulphite by Noor Rajput:
+
+Title: Sulphite - Roman Urdu Translation
+
+Description:
+
+"Sulphite," written by [ Noor Rajpot ], is a gripping tale filled with suspense, love, and intense emotions. This is an unofficial Roman Urdu translation, and all credits go to the original author. My aim is to bring this captivating story to a wider audience who love thrilling and emotionally driven narratives.
+Follow the twists and turns of this unforgettable story and get lost in the world of complex characters and their intertwined fates.
+
+
+"Sulphite" (Zindagi ke sath pehron ki Kahani) story based on the unique story, Islamic, singer hero, hijabi-heroin, Muslim-scholar, university mate, abroad, science, Romantic, stubborn-hero and much other knowledge you can gain from it.
+
+
+
+Please note: This translation is for entertainment and educational purposes only, with immense respect to the original work.Sulphite By Noor RajputSulphite By Noor RajputCompleteCompleteReadsReads 66,31766,31766.3KVotesVotes 1,3721,3721.3KPartsParts 222222TimeTime 16h 47m16 hours, 47 minutes16h 47mSulphite by Noor Rajput:
+
+Title: Sulphite - Roman Urdu Translation
+
+Description:
+
+"Sulphite," written by [ Noor Rajpot ], is a gripping tale filled with suspense, love, and intense emotions. This is an unofficial Roman Urdu translation, and all credits go to the original author. My aim is to bring this captivating story to a wider audience who love thrilling and emotionally driven narratives.
+Follow the twists and turns of this unforgettable story and get lost in the world of complex characters and their intertwined fates.
+
+
+"Sulphite" (Zindagi ke sath pehron ki Kahani) story based on the unique story, Islamic, singer hero, hijabi-heroin, Muslim-scholar, university mate, abroad, science, Romantic, stubborn-hero and much other knowledge you can gain from it.
+
+
+
+Please note: This translation is for entertainment and educational purposes only, with immense respect to the original work.'
+2026-04-26 19:47:38 [INFO] reddoor_scraper — [Scraper] 'Sulphite By Noor RajputSulphite By Noor RajputCompleteCompleteReadsReads 66,31766,31766.3KVotesVotes 1,3721,3721.3KPartsParts 222222TimeTime 16h 47m16 hours, 47 minutes16h 47mSulphite by Noor Rajput:
+
+Title: Sulphite - Roman Urdu Translation
+
+Description:
+
+"Sulphite," written by [ Noor Rajpot ], is a gripping tale filled with suspense, love, and intense emotions. This is an unofficial Roman Urdu translation, and all credits go to the original author. My aim is to bring this captivating story to a wider audience who love thrilling and emotionally driven narratives.
+Follow the twists and turns of this unforgettable story and get lost in the world of complex characters and their intertwined fates.
+
+
+"Sulphite" (Zindagi ke sath pehron ki Kahani) story based on the unique story, Islamic, singer hero, hijabi-heroin, Muslim-scholar, university mate, abroad, science, Romantic, stubborn-hero and much other knowledge you can gain from it.
+
+
+
+Please note: This translation is for entertainment and educational purposes only, with immense respect to the original work.Sulphite By Noor RajputSulphite By Noor RajputCompleteCompleteReadsReads 66,31766,31766.3KVotesVotes 1,3721,3721.3KPartsParts 222222TimeTime 16h 47m16 hours, 47 minutes16h 47mSulphite by Noor Rajput:
+
+Title: Sulphite - Roman Urdu Translation
+
+Description:
+
+"Sulphite," written by [ Noor Rajpot ], is a gripping tale filled with suspense, love, and intense emotions. This is an unofficial Roman Urdu translation, and all credits go to the original author. My aim is to bring this captivating story to a wider audience who love thrilling and emotionally driven narratives.
+Follow the twists and turns of this unforgettable story and get lost in the world of complex characters and their intertwined fates.
+
+
+"Sulphite" (Zindagi ke sath pehron ki Kahani) story based on the unique story, Islamic, singer hero, hijabi-heroin, Muslim-scholar, university mate, abroad, science, Romantic, stubborn-hero and much other knowledge you can gain from it.
+
+
+
+Please note: This translation is for entertainment and educational purposes only, with immense respect to the original work.': extracted 0 excerpts
+2026-04-26 19:47:38 [INFO] reddoor_scraper — [Scraper] Story 6/19: Second Chance Romance (Southern Nights) CompletedSecond Chance Romance (Southern Nights) CompletedCompleteCompleteReadsReads 9,099,0669,099,0669MVotesVotes 113,663113,663113KPartsParts 292929TimeTime 7h 9m7 hours, 9 minutes7h 9mAt eighteen, Jade Sampson thought she had found the one man she would spend the rest of her life with, Austin Giles.  He had been a long time childhood friend and later became her high school sweetheart.
+
+He was perfect in every way... or that's what she once thought.
+
+It was your typical hot southern, summer afternoon when she made the dreadful mistake of walking in on him with another woman in a rather compromising position. 
+
+In a matter of minutes, her easy-going, perfect world came crashing down like a ton of bricks.
+
+Utterly heart broken and destroyed, Jade made the decision to leave her small home town and make her own way. 
+
+It wasn't until five years later she received a call that would turn her new life upside down again. Her father, the same father that turned his back on her all those years ago had passed away. 
+
+Now that she is forced to go back home and settle his affairs, how will she handle seeing Austin once again? Can she protect her heart any better this go round or will she relive the same mistakes and lose it all again.Second Chance Romance (Southern Nights) CompletedSecond Chance Romance (Southern Nights) CompletedCompleteCompleteReadsReads 9,099,0669,099,0669MVotesVotes 113,663113,663113KPartsParts 292929TimeTime 7h 9m7 hours, 9 minutes7h 9mAt eighteen, Jade Sampson thought she had found the one man she would spend the rest of her life with, Austin Giles.  He had been a long time childhood friend and later became her high school sweetheart.
+
+He was perfect in every way... or that's what she once thought.
+
+It was your typical hot southern, summer afternoon when she made the dreadful mistake of walking in on him with another woman in a rather compromising position. 
+
+In a matter of minutes, her easy-going, perfect world came crashing down like a ton of bricks.
+
+Utterly heart broken and destroyed, Jade made the decision to leave her small home town and make her own way. 
+
+It wasn't until five years later she received a call that would turn her new life upside down again. Her father, the same father that turned his back on her all those years ago had passed away. 
+
+Now that she is forced to go back home and settle his affairs, how will she handle seeing Austin once again? Can she protect her heart any better this go round or will she relive the same mistakes and lose it all again.
+2026-04-26 19:47:38 [INFO] reddoor_scraper — [Scraper] Processing: 'Second Chance Romance (Southern Nights) CompletedSecond Chance Romance (Southern Nights) CompletedCompleteCompleteReadsReads 9,099,0669,099,0669MVotesVotes 113,663113,663113KPartsParts 292929TimeTime 7h 9m7 hours, 9 minutes7h 9mAt eighteen, Jade Sampson thought she had found the one man she would spend the rest of her life with, Austin Giles.  He had been a long time childhood friend and later became her high school sweetheart.
+
+He was perfect in every way... or that's what she once thought.
+
+It was your typical hot southern, summer afternoon when she made the dreadful mistake of walking in on him with another woman in a rather compromising position. 
+
+In a matter of minutes, her easy-going, perfect world came crashing down like a ton of bricks.
+
+Utterly heart broken and destroyed, Jade made the decision to leave her small home town and make her own way. 
+
+It wasn't until five years later she received a call that would turn her new life upside down again. Her father, the same father that turned his back on her all those years ago had passed away. 
+
+Now that she is forced to go back home and settle his affairs, how will she handle seeing Austin once again? Can she protect her heart any better this go round or will she relive the same mistakes and lose it all again.Second Chance Romance (Southern Nights) CompletedSecond Chance Romance (Southern Nights) CompletedCompleteCompleteReadsReads 9,099,0669,099,0669MVotesVotes 113,663113,663113KPartsParts 292929TimeTime 7h 9m7 hours, 9 minutes7h 9mAt eighteen, Jade Sampson thought she had found the one man she would spend the rest of her life with, Austin Giles.  He had been a long time childhood friend and later became her high school sweetheart.
+
+He was perfect in every way... or that's what she once thought.
+
+It was your typical hot southern, summer afternoon when she made the dreadful mistake of walking in on him with another woman in a rather compromising position. 
+
+In a matter of minutes, her easy-going, perfect world came crashing down like a ton of bricks.
+
+Utterly heart broken and destroyed, Jade made the decision to leave her small home town and make her own way. 
+
+It wasn't until five years later she received a call that would turn her new life upside down again. Her father, the same father that turned his back on her all those years ago had passed away. 
+
+Now that she is forced to go back home and settle his affairs, how will she handle seeing Austin once again? Can she protect her heart any better this go round or will she relive the same mistakes and lose it all again.'
+2026-04-26 19:47:46 [INFO] reddoor_scraper — [Scraper] 'Second Chance Romance (Southern Nights) CompletedSecond Chance Romance (Southern Nights) CompletedCompleteCompleteReadsReads 9,099,0669,099,0669MVotesVotes 113,663113,663113KPartsParts 292929TimeTime 7h 9m7 hours, 9 minutes7h 9mAt eighteen, Jade Sampson thought she had found the one man she would spend the rest of her life with, Austin Giles.  He had been a long time childhood friend and later became her high school sweetheart.
+
+He was perfect in every way... or that's what she once thought.
+
+It was your typical hot southern, summer afternoon when she made the dreadful mistake of walking in on him with another woman in a rather compromising position. 
+
+In a matter of minutes, her easy-going, perfect world came crashing down like a ton of bricks.
+
+Utterly heart broken and destroyed, Jade made the decision to leave her small home town and make her own way. 
+
+It wasn't until five years later she received a call that would turn her new life upside down again. Her father, the same father that turned his back on her all those years ago had passed away. 
+
+Now that she is forced to go back home and settle his affairs, how will she handle seeing Austin once again? Can she protect her heart any better this go round or will she relive the same mistakes and lose it all again.Second Chance Romance (Southern Nights) CompletedSecond Chance Romance (Southern Nights) CompletedCompleteCompleteReadsReads 9,099,0669,099,0669MVotesVotes 113,663113,663113KPartsParts 292929TimeTime 7h 9m7 hours, 9 minutes7h 9mAt eighteen, Jade Sampson thought she had found the one man she would spend the rest of her life with, Austin Giles.  He had been a long time childhood friend and later became her high school sweetheart.
+
+He was perfect in every way... or that's what she once thought.
+
+It was your typical hot southern, summer afternoon when she made the dreadful mistake of walking in on him with another woman in a rather compromising position. 
+
+In a matter of minutes, her easy-going, perfect world came crashing down like a ton of bricks.
+
+Utterly heart broken and destroyed, Jade made the decision to leave her small home town and make her own way. 
+
+It wasn't until five years later she received a call that would turn her new life upside down again. Her father, the same father that turned his back on her all those years ago had passed away. 
+
+Now that she is forced to go back home and settle his affairs, how will she handle seeing Austin once again? Can she protect her heart any better this go round or will she relive the same mistakes and lose it all again.': extracted 0 excerpts
+2026-04-26 19:47:46 [INFO] reddoor_scraper — [Scraper] Story 7/19: 𝐇𝐈𝐒 𝐃𝐀𝐑𝐊𝐄𝐒𝐓 𝐎𝐁𝐒𝐄𝐒𝐒𝐈𝐎𝐍 [ᴄᴏᴍᴘʟᴇᴛᴇ ]𝐇𝐈𝐒 𝐃𝐀𝐑𝐊𝐄𝐒𝐓 𝐎𝐁𝐒𝐄𝐒𝐒𝐈𝐎𝐍 [ᴄᴏᴍᴘʟᴇᴛᴇ ]CompleteCompleteReadsReads 3,214,0853,214,0853.2MVotesVotes 146,172146,172146KPartsParts 636363TimeTime 5h 44m5 hours, 44 minutes5h 44m#1 book of Obsession series (complete)
+
+Maya X Rudra (Professor X Student)
+
+→
+   MAYA RAICHAND, a 21-year-old college student, is the cherished youngest daughter of her family. Loved and spoiled by everyone, she carries an infectious smile that can brighten even the darkest days. But beneath her cheerful exterior lies a lingering fear-fear of HIM.
+
+→
+    RUDRA SINGHANIA, the 29-year-old mathematics professor, is as feared as he is respected. With a stern demeanor, a short temper, and an unyielding sense of discipline, he keeps everyone at a distance. But there is one exception-HER. She is his only weakness, the only thing he would break his own rules for... the only thing he would kill for.𝐇𝐈𝐒 𝐃𝐀𝐑𝐊𝐄𝐒𝐓 𝐎𝐁𝐒𝐄𝐒𝐒𝐈𝐎𝐍 [ᴄᴏᴍᴘʟᴇᴛᴇ ]𝐇𝐈𝐒 𝐃𝐀𝐑𝐊𝐄𝐒𝐓 𝐎𝐁𝐒𝐄𝐒𝐒𝐈𝐎𝐍 [ᴄᴏᴍᴘʟᴇᴛᴇ ]CompleteCompleteReadsReads 3,214,0853,214,0853.2MVotesVotes 146,172146,172146KPartsParts 636363TimeTime 5h 44m5 hours, 44 minutes5h 44m#1 book of Obsession series (complete)
+
+Maya X Rudra (Professor X Student)
+
+→
+   MAYA RAICHAND, a 21-year-old college student, is the cherished youngest daughter of her family. Loved and spoiled by everyone, she carries an infectious smile that can brighten even the darkest days. But beneath her cheerful exterior lies a lingering fear-fear of HIM.
+
+→
+    RUDRA SINGHANIA, the 29-year-old mathematics professor, is as feared as he is respected. With a stern demeanor, a short temper, and an unyielding sense of discipline, he keeps everyone at a distance. But there is one exception-HER. She is his only weakness, the only thing he would break his own rules for... the only thing he would kill for.
+2026-04-26 19:47:46 [INFO] reddoor_scraper — [Scraper] Processing: '𝐇𝐈𝐒 𝐃𝐀𝐑𝐊𝐄𝐒𝐓 𝐎𝐁𝐒𝐄𝐒𝐒𝐈𝐎𝐍 [ᴄᴏᴍᴘʟᴇᴛᴇ ]𝐇𝐈𝐒 𝐃𝐀𝐑𝐊𝐄𝐒𝐓 𝐎𝐁𝐒𝐄𝐒𝐒𝐈𝐎𝐍 [ᴄᴏᴍᴘʟᴇᴛᴇ ]CompleteCompleteReadsReads 3,214,0853,214,0853.2MVotesVotes 146,172146,172146KPartsParts 636363TimeTime 5h 44m5 hours, 44 minutes5h 44m#1 book of Obsession series (complete)
+
+Maya X Rudra (Professor X Student)
+
+→
+   MAYA RAICHAND, a 21-year-old college student, is the cherished youngest daughter of her family. Loved and spoiled by everyone, she carries an infectious smile that can brighten even the darkest days. But beneath her cheerful exterior lies a lingering fear-fear of HIM.
+
+→
+    RUDRA SINGHANIA, the 29-year-old mathematics professor, is as feared as he is respected. With a stern demeanor, a short temper, and an unyielding sense of discipline, he keeps everyone at a distance. But there is one exception-HER. She is his only weakness, the only thing he would break his own rules for... the only thing he would kill for.𝐇𝐈𝐒 𝐃𝐀𝐑𝐊𝐄𝐒𝐓 𝐎𝐁𝐒𝐄𝐒𝐒𝐈𝐎𝐍 [ᴄᴏᴍᴘʟᴇᴛᴇ ]𝐇𝐈𝐒 𝐃𝐀𝐑𝐊𝐄𝐒𝐓 𝐎𝐁𝐒𝐄𝐒𝐒𝐈𝐎𝐍 [ᴄᴏᴍᴘʟᴇᴛᴇ ]CompleteCompleteReadsReads 3,214,0853,214,0853.2MVotesVotes 146,172146,172146KPartsParts 636363TimeTime 5h 44m5 hours, 44 minutes5h 44m#1 book of Obsession series (complete)
+
+Maya X Rudra (Professor X Student)
+
+→
+   MAYA RAICHAND, a 21-year-old college student, is the cherished youngest daughter of her family. Loved and spoiled by everyone, she carries an infectious smile that can brighten even the darkest days. But beneath her cheerful exterior lies a lingering fear-fear of HIM.
+
+→
+    RUDRA SINGHANIA, the 29-year-old mathematics professor, is as feared as he is respected. With a stern demeanor, a short temper, and an unyielding sense of discipline, he keeps everyone at a distance. But there is one exception-HER. She is his only weakness, the only thing he would break his own rules for... the only thing he would kill for.'
+2026-04-26 19:48:04 [INFO] reddoor_scraper — [Scraper] '𝐇𝐈𝐒 𝐃𝐀𝐑𝐊𝐄𝐒𝐓 𝐎𝐁𝐒𝐄𝐒𝐒𝐈𝐎𝐍 [ᴄᴏᴍᴘʟᴇᴛᴇ ]𝐇𝐈𝐒 𝐃𝐀𝐑𝐊𝐄𝐒𝐓 𝐎𝐁𝐒𝐄𝐒𝐒𝐈𝐎𝐍 [ᴄᴏᴍᴘʟᴇᴛᴇ ]CompleteCompleteReadsReads 3,214,0853,214,0853.2MVotesVotes 146,172146,172146KPartsParts 636363TimeTime 5h 44m5 hours, 44 minutes5h 44m#1 book of Obsession series (complete)
+
+Maya X Rudra (Professor X Student)
+
+→
+   MAYA RAICHAND, a 21-year-old college student, is the cherished youngest daughter of her family. Loved and spoiled by everyone, she carries an infectious smile that can brighten even the darkest days. But beneath her cheerful exterior lies a lingering fear-fear of HIM.
+
+→
+    RUDRA SINGHANIA, the 29-year-old mathematics professor, is as feared as he is respected. With a stern demeanor, a short temper, and an unyielding sense of discipline, he keeps everyone at a distance. But there is one exception-HER. She is his only weakness, the only thing he would break his own rules for... the only thing he would kill for.𝐇𝐈𝐒 𝐃𝐀𝐑𝐊𝐄𝐒𝐓 𝐎𝐁𝐒𝐄𝐒𝐒𝐈𝐎𝐍 [ᴄᴏᴍᴘʟᴇᴛᴇ ]𝐇𝐈𝐒 𝐃𝐀𝐑𝐊𝐄𝐒𝐓 𝐎𝐁𝐒𝐄𝐒𝐒𝐈𝐎𝐍 [ᴄᴏᴍᴘʟᴇᴛᴇ ]CompleteCompleteReadsReads 3,214,0853,214,0853.2MVotesVotes 146,172146,172146KPartsParts 636363TimeTime 5h 44m5 hours, 44 minutes5h 44m#1 book of Obsession series (complete)
+
+Maya X Rudra (Professor X Student)
+
+→
+   MAYA RAICHAND, a 21-year-old college student, is the cherished youngest daughter of her family. Loved and spoiled by everyone, she carries an infectious smile that can brighten even the darkest days. But beneath her cheerful exterior lies a lingering fear-fear of HIM.
+
+→
+    RUDRA SINGHANIA, the 29-year-old mathematics professor, is as feared as he is respected. With a stern demeanor, a short temper, and an unyielding sense of discipline, he keeps everyone at a distance. But there is one exception-HER. She is his only weakness, the only thing he would break his own rules for... the only thing he would kill for.': extracted 0 excerpts
+2026-04-26 19:48:04 [INFO] reddoor_scraper — [Scraper] Story 8/19: Love Unrushed! | ✓ [Under Editing]Love Unrushed! | ✓ [Under Editing]CompleteCompleteReadsReads 1,892,1231,892,1231.8MVotesVotes 128,680128,680128KPartsParts 666666TimeTime 22h 14m22 hours, 14 minutes22h 14mAn Arranged Setup that Sparkled into a Love Story of Its Own.
+
+»»---♡---««
+
+'His nose is crooked!'
+
+'I think he has some gray hair!'
+
+'He looks too mature for his age!'
+
+'Nah! He is seven years older than you!'
+
+'One of his eyes seems smaller!'
+
+'Don't you think he is smiling too much in this photo?'
+
+'God! I wonder how, even after looking at hundreds of biodatas every day, none could catch my parents' attention. With every biodata they see, they manage to point out some flaw or another.'
+
+»»---♡---««
+
+An Indian Arranged Marriage Story.
+
+Modern-day marriages are no cakewalk, and arranged marriages are certainly not.
+
+Set against an Indian backdrop, "Love Unrushed!" explores not only the complexities of an arranged marriage but also the pursuit of individual happiness within the confines of societal norms.
+
+If you are up for a simple and subtle blooming love story, ponder-worthy thoughts with social stigmas and taboos effortlessly slipped in here and there, and some real, relatable characters, then this story is definitely for you.
+
+You will find a part of Riya and Aditya hidden within you as they navigate their arranged marriage, unveiling the hidden layers of their personal and professional insecurities.
+
+There will be no unrealistic villains or overdramatic plots, but this story will undoubtedly highlight the true version of how marriages are arranged in India.
+
+Thus, this book tends toward a realistic portrayal with a touch of fiction.
+
+Please be kind. This book is under editing and the chapters with (•) are recently edited. Rest are in progress.Love Unrushed! | ✓ [Under Editing]Love Unrushed! | ✓ [Under Editing]CompleteCompleteReadsReads 1,892,1231,892,1231.8MVotesVotes 128,680128,680128KPartsParts 666666TimeTime 22h 14m22 hours, 14 minutes22h 14mAn Arranged Setup that Sparkled into a Love Story of Its Own.
+
+»»---♡---««
+
+'His nose is crooked!'
+
+'I think he has some gray hair!'
+
+'He looks too mature for his age!'
+
+'Nah! He is seven years older than you!'
+
+'One of his eyes seems smaller!'
+
+'Don't you think he is smiling too much in this photo?'
+
+'God! I wonder how, even after looking at hundreds of biodatas every day, none could catch my parents' attention. With every biodata they see, they manage to point out some flaw or another.'
+
+»»---♡---««
+
+An Indian Arranged Marriage Story.
+
+Modern-day marriages are no cakewalk, and arranged marriages are certainly not.
+
+Set against an Indian backdrop, "Love Unrushed!" explores not only the complexities of an arranged marriage but also the pursuit of individual happiness within the confines of societal norms.
+
+If you are up for a simple and subtle blooming love story, ponder-worthy thoughts with social stigmas and taboos effortlessly slipped in here and there, and some real, relatable characters, then this story is definitely for you.
+
+You will find a part of Riya and Aditya hidden within you as they navigate their arranged marriage, unveiling the hidden layers of their personal and professional insecurities.
+
+There will be no unrealistic villains or overdramatic plots, but this story will undoubtedly highlight the true version of how marriages are arranged in India.
+
+Thus, this book tends toward a realistic portrayal with a touch of fiction.
+
+Please be kind. This book is under editing and the chapters with (•) are recently edited. Rest are in progress.
+2026-04-26 19:48:04 [INFO] reddoor_scraper — [Scraper] Processing: 'Love Unrushed! | ✓ [Under Editing]Love Unrushed! | ✓ [Under Editing]CompleteCompleteReadsReads 1,892,1231,892,1231.8MVotesVotes 128,680128,680128KPartsParts 666666TimeTime 22h 14m22 hours, 14 minutes22h 14mAn Arranged Setup that Sparkled into a Love Story of Its Own.
+
+»»---♡---««
+
+'His nose is crooked!'
+
+'I think he has some gray hair!'
+
+'He looks too mature for his age!'
+
+'Nah! He is seven years older than you!'
+
+'One of his eyes seems smaller!'
+
+'Don't you think he is smiling too much in this photo?'
+
+'God! I wonder how, even after looking at hundreds of biodatas every day, none could catch my parents' attention. With every biodata they see, they manage to point out some flaw or another.'
+
+»»---♡---««
+
+An Indian Arranged Marriage Story.
+
+Modern-day marriages are no cakewalk, and arranged marriages are certainly not.
+
+Set against an Indian backdrop, "Love Unrushed!" explores not only the complexities of an arranged marriage but also the pursuit of individual happiness within the confines of societal norms.
+
+If you are up for a simple and subtle blooming love story, ponder-worthy thoughts with social stigmas and taboos effortlessly slipped in here and there, and some real, relatable characters, then this story is definitely for you.
+
+You will find a part of Riya and Aditya hidden within you as they navigate their arranged marriage, unveiling the hidden layers of their personal and professional insecurities.
+
+There will be no unrealistic villains or overdramatic plots, but this story will undoubtedly highlight the true version of how marriages are arranged in India.
+
+Thus, this book tends toward a realistic portrayal with a touch of fiction.
+
+Please be kind. This book is under editing and the chapters with (•) are recently edited. Rest are in progress.Love Unrushed! | ✓ [Under Editing]Love Unrushed! | ✓ [Under Editing]CompleteCompleteReadsReads 1,892,1231,892,1231.8MVotesVotes 128,680128,680128KPartsParts 666666TimeTime 22h 14m22 hours, 14 minutes22h 14mAn Arranged Setup that Sparkled into a Love Story of Its Own.
+
+»»---♡---««
+
+'His nose is crooked!'
+
+'I think he has some gray hair!'
+
+'He looks too mature for his age!'
+
+'Nah! He is seven years older than you!'
+
+'One of his eyes seems smaller!'
+
+'Don't you think he is smiling too much in this photo?'
+
+'God! I wonder how, even after looking at hundreds of biodatas every day, none could catch my parents' attention. With every biodata they see, they manage to point out some flaw or another.'
+
+»»---♡---««
+
+An Indian Arranged Marriage Story.
+
+Modern-day marriages are no cakewalk, and arranged marriages are certainly not.
+
+Set against an Indian backdrop, "Love Unrushed!" explores not only the complexities of an arranged marriage but also the pursuit of individual happiness within the confines of societal norms.
+
+If you are up for a simple and subtle blooming love story, ponder-worthy thoughts with social stigmas and taboos effortlessly slipped in here and there, and some real, relatable characters, then this story is definitely for you.
+
+You will find a part of Riya and Aditya hidden within you as they navigate their arranged marriage, unveiling the hidden layers of their personal and professional insecurities.
+
+There will be no unrealistic villains or overdramatic plots, but this story will undoubtedly highlight the true version of how marriages are arranged in India.
+
+Thus, this book tends toward a realistic portrayal with a touch of fiction.
+
+Please be kind. This book is under editing and the chapters with (•) are recently edited. Rest are in progress.'
+2026-04-26 19:48:34 [WARNING] reddoor_scraper — [Scraper] Timeout loading story page: https://www.wattpad.com/story/262286159
+2026-04-26 19:48:34 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'Love Unrushed! | ✓ [Under Editing]Love Unrushed! | ✓ [Under Editing]CompleteCompleteReadsReads 1,892,1231,892,1231.8MVotesVotes 128,680128,680128KPartsParts 666666TimeTime 22h 14m22 hours, 14 minutes22h 14mAn Arranged Setup that Sparkled into a Love Story of Its Own.
+
+»»---♡---««
+
+'His nose is crooked!'
+
+'I think he has some gray hair!'
+
+'He looks too mature for his age!'
+
+'Nah! He is seven years older than you!'
+
+'One of his eyes seems smaller!'
+
+'Don't you think he is smiling too much in this photo?'
+
+'God! I wonder how, even after looking at hundreds of biodatas every day, none could catch my parents' attention. With every biodata they see, they manage to point out some flaw or another.'
+
+»»---♡---««
+
+An Indian Arranged Marriage Story.
+
+Modern-day marriages are no cakewalk, and arranged marriages are certainly not.
+
+Set against an Indian backdrop, "Love Unrushed!" explores not only the complexities of an arranged marriage but also the pursuit of individual happiness within the confines of societal norms.
+
+If you are up for a simple and subtle blooming love story, ponder-worthy thoughts with social stigmas and taboos effortlessly slipped in here and there, and some real, relatable characters, then this story is definitely for you.
+
+You will find a part of Riya and Aditya hidden within you as they navigate their arranged marriage, unveiling the hidden layers of their personal and professional insecurities.
+
+There will be no unrealistic villains or overdramatic plots, but this story will undoubtedly highlight the true version of how marriages are arranged in India.
+
+Thus, this book tends toward a realistic portrayal with a touch of fiction.
+
+Please be kind. This book is under editing and the chapters with (•) are recently edited. Rest are in progress.Love Unrushed! | ✓ [Under Editing]Love Unrushed! | ✓ [Under Editing]CompleteCompleteReadsReads 1,892,1231,892,1231.8MVotesVotes 128,680128,680128KPartsParts 666666TimeTime 22h 14m22 hours, 14 minutes22h 14mAn Arranged Setup that Sparkled into a Love Story of Its Own.
+
+»»---♡---««
+
+'His nose is crooked!'
+
+'I think he has some gray hair!'
+
+'He looks too mature for his age!'
+
+'Nah! He is seven years older than you!'
+
+'One of his eyes seems smaller!'
+
+'Don't you think he is smiling too much in this photo?'
+
+'God! I wonder how, even after looking at hundreds of biodatas every day, none could catch my parents' attention. With every biodata they see, they manage to point out some flaw or another.'
+
+»»---♡---««
+
+An Indian Arranged Marriage Story.
+
+Modern-day marriages are no cakewalk, and arranged marriages are certainly not.
+
+Set against an Indian backdrop, "Love Unrushed!" explores not only the complexities of an arranged marriage but also the pursuit of individual happiness within the confines of societal norms.
+
+If you are up for a simple and subtle blooming love story, ponder-worthy thoughts with social stigmas and taboos effortlessly slipped in here and there, and some real, relatable characters, then this story is definitely for you.
+
+You will find a part of Riya and Aditya hidden within you as they navigate their arranged marriage, unveiling the hidden layers of their personal and professional insecurities.
+
+There will be no unrealistic villains or overdramatic plots, but this story will undoubtedly highlight the true version of how marriages are arranged in India.
+
+Thus, this book tends toward a realistic portrayal with a touch of fiction.
+
+Please be kind. This book is under editing and the chapters with (•) are recently edited. Rest are in progress.'
+2026-04-26 19:48:34 [INFO] reddoor_scraper — [Scraper] Story 9/19: Qaid-e-IshqQaid-e-IshqCompleteCompleteReadsReads 12,61312,61312.6KVotesVotes 1,2371,2371.2KPartsParts 232323TimeTime 3h 10m3 hours, 10 minutes3h 10mHe had always ruled his world with iron-every law, every gaze, every word binding those around him.
+
+Then she arrived, fragile in appearance, fearless in spirit-a spark he neither wanted nor could resist.
+
+She should have bowed. She should have obeyed.
+
+But desire does not listen, and neither does love when it is a cage.
+
+And thus began their Qaid-e-Ishq-a prison of passion, power, and defiance.Qaid-e-IshqQaid-e-IshqCompleteCompleteReadsReads 12,61312,61312.6KVotesVotes 1,2371,2371.2KPartsParts 232323TimeTime 3h 10m3 hours, 10 minutes3h 10mHe had always ruled his world with iron-every law, every gaze, every word binding those around him.
+
+Then she arrived, fragile in appearance, fearless in spirit-a spark he neither wanted nor could resist.
+
+She should have bowed. She should have obeyed.
+
+But desire does not listen, and neither does love when it is a cage.
+
+And thus began their Qaid-e-Ishq-a prison of passion, power, and defiance.
+2026-04-26 19:48:34 [INFO] reddoor_scraper — [Scraper] Processing: 'Qaid-e-IshqQaid-e-IshqCompleteCompleteReadsReads 12,61312,61312.6KVotesVotes 1,2371,2371.2KPartsParts 232323TimeTime 3h 10m3 hours, 10 minutes3h 10mHe had always ruled his world with iron-every law, every gaze, every word binding those around him.
+
+Then she arrived, fragile in appearance, fearless in spirit-a spark he neither wanted nor could resist.
+
+She should have bowed. She should have obeyed.
+
+But desire does not listen, and neither does love when it is a cage.
+
+And thus began their Qaid-e-Ishq-a prison of passion, power, and defiance.Qaid-e-IshqQaid-e-IshqCompleteCompleteReadsReads 12,61312,61312.6KVotesVotes 1,2371,2371.2KPartsParts 232323TimeTime 3h 10m3 hours, 10 minutes3h 10mHe had always ruled his world with iron-every law, every gaze, every word binding those around him.
+
+Then she arrived, fragile in appearance, fearless in spirit-a spark he neither wanted nor could resist.
+
+She should have bowed. She should have obeyed.
+
+But desire does not listen, and neither does love when it is a cage.
+
+And thus began their Qaid-e-Ishq-a prison of passion, power, and defiance.'
+2026-04-26 19:48:59 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'Qaid-e-IshqQaid-e-IshqCompleteCompleteReadsReads 12,61312,61312.6KVotesVotes 1,2371,2371.2KPartsParts 232323TimeTime 3h 10m3 hours, 10 minutes3h 10mHe had always ruled his world with iron-every law, every gaze, every word binding those around him.
+
+Then she arrived, fragile in appearance, fearless in spirit-a spark he neither wanted nor could resist.
+
+She should have bowed. She should have obeyed.
+
+But desire does not listen, and neither does love when it is a cage.
+
+And thus began their Qaid-e-Ishq-a prison of passion, power, and defiance.Qaid-e-IshqQaid-e-IshqCompleteCompleteReadsReads 12,61312,61312.6KVotesVotes 1,2371,2371.2KPartsParts 232323TimeTime 3h 10m3 hours, 10 minutes3h 10mHe had always ruled his world with iron-every law, every gaze, every word binding those around him.
+
+Then she arrived, fragile in appearance, fearless in spirit-a spark he neither wanted nor could resist.
+
+She should have bowed. She should have obeyed.
+
+But desire does not listen, and neither does love when it is a cage.
+
+And thus began their Qaid-e-Ishq-a prison of passion, power, and defiance.'
+2026-04-26 19:48:59 [INFO] reddoor_scraper — [Scraper] Story 10/19: its just the gas! (not the romantic tension)its just the gas! (not the romantic tension)OngoingOngoingReadsReads 2,1852,1852.1KVotesVotes 303030PartsParts 888TimeTime 23m0 hours, 23 minutes23mOrin breaks up with Audrey but Seymour begins to fall in love. DISCLAIMER! : I don't ship this, I'm writing this for the people who do, even though I personally think Seymour is a little tutti frutti hot patootie, bless my soul I really love that rock and roll (RHPS joke lol) , please don't attack people who think otherwise :) also I write these at 3am so don't mind any grammar mistakes lol. Also Orin character dev AU :)its just the gas! (not the romantic tension)its just the gas! (not the romantic tension)OngoingOngoingReadsReads 2,1852,1852.1KVotesVotes 303030PartsParts 888TimeTime 23m0 hours, 23 minutes23mOrin breaks up with Audrey but Seymour begins to fall in love. DISCLAIMER! : I don't ship this, I'm writing this for the people who do, even though I personally think Seymour is a little tutti frutti hot patootie, bless my soul I really love that rock and roll (RHPS joke lol) , please don't attack people who think otherwise :) also I write these at 3am so don't mind any grammar mistakes lol. Also Orin character dev AU :)
+2026-04-26 19:48:59 [INFO] reddoor_scraper — [Scraper] Processing: 'its just the gas! (not the romantic tension)its just the gas! (not the romantic tension)OngoingOngoingReadsReads 2,1852,1852.1KVotesVotes 303030PartsParts 888TimeTime 23m0 hours, 23 minutes23mOrin breaks up with Audrey but Seymour begins to fall in love. DISCLAIMER! : I don't ship this, I'm writing this for the people who do, even though I personally think Seymour is a little tutti frutti hot patootie, bless my soul I really love that rock and roll (RHPS joke lol) , please don't attack people who think otherwise :) also I write these at 3am so don't mind any grammar mistakes lol. Also Orin character dev AU :)its just the gas! (not the romantic tension)its just the gas! (not the romantic tension)OngoingOngoingReadsReads 2,1852,1852.1KVotesVotes 303030PartsParts 888TimeTime 23m0 hours, 23 minutes23mOrin breaks up with Audrey but Seymour begins to fall in love. DISCLAIMER! : I don't ship this, I'm writing this for the people who do, even though I personally think Seymour is a little tutti frutti hot patootie, bless my soul I really love that rock and roll (RHPS joke lol) , please don't attack people who think otherwise :) also I write these at 3am so don't mind any grammar mistakes lol. Also Orin character dev AU :)'
+2026-04-26 19:49:02 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'its just the gas! (not the romantic tension)its just the gas! (not the romantic tension)OngoingOngoingReadsReads 2,1852,1852.1KVotesVotes 303030PartsParts 888TimeTime 23m0 hours, 23 minutes23mOrin breaks up with Audrey but Seymour begins to fall in love. DISCLAIMER! : I don't ship this, I'm writing this for the people who do, even though I personally think Seymour is a little tutti frutti hot patootie, bless my soul I really love that rock and roll (RHPS joke lol) , please don't attack people who think otherwise :) also I write these at 3am so don't mind any grammar mistakes lol. Also Orin character dev AU :)its just the gas! (not the romantic tension)its just the gas! (not the romantic tension)OngoingOngoingReadsReads 2,1852,1852.1KVotesVotes 303030PartsParts 888TimeTime 23m0 hours, 23 minutes23mOrin breaks up with Audrey but Seymour begins to fall in love. DISCLAIMER! : I don't ship this, I'm writing this for the people who do, even though I personally think Seymour is a little tutti frutti hot patootie, bless my soul I really love that rock and roll (RHPS joke lol) , please don't attack people who think otherwise :) also I write these at 3am so don't mind any grammar mistakes lol. Also Orin character dev AU :)'
+2026-04-26 19:49:02 [INFO] reddoor_scraper — [Scraper] Story 11/19: I Love You Monster: The blindfolded wife x the masked husbandI Love You Monster: The blindfolded wife x the masked husbandCompleteCompleteReadsReads 88,96188,96188.9KVotesVotes 4,2964,2964.2KPartsParts 242424TimeTime 2h 15m2 hours, 15 minutes2h 15m19 years old Davi, married a stranger whom she never seen at all to save her little brother. After marriage, she found herself being bound with a certain mission. 
+Her mission is to seduce her stone cold husband who is never romantically interested with anyone and bear his child.
+
+
+
+Follow my Instagram account @kazzenlx.xI Love You Monster: The blindfolded wife x the masked husbandI Love You Monster: The blindfolded wife x the masked husbandCompleteCompleteReadsReads 88,96188,96188.9KVotesVotes 4,2964,2964.2KPartsParts 242424TimeTime 2h 15m2 hours, 15 minutes2h 15m19 years old Davi, married a stranger whom she never seen at all to save her little brother. After marriage, she found herself being bound with a certain mission. 
+Her mission is to seduce her stone cold husband who is never romantically interested with anyone and bear his child.
+
+
+
+Follow my Instagram account @kazzenlx.x
+2026-04-26 19:49:02 [INFO] reddoor_scraper — [Scraper] Processing: 'I Love You Monster: The blindfolded wife x the masked husbandI Love You Monster: The blindfolded wife x the masked husbandCompleteCompleteReadsReads 88,96188,96188.9KVotesVotes 4,2964,2964.2KPartsParts 242424TimeTime 2h 15m2 hours, 15 minutes2h 15m19 years old Davi, married a stranger whom she never seen at all to save her little brother. After marriage, she found herself being bound with a certain mission. 
+Her mission is to seduce her stone cold husband who is never romantically interested with anyone and bear his child.
+
+
+
+Follow my Instagram account @kazzenlx.xI Love You Monster: The blindfolded wife x the masked husbandI Love You Monster: The blindfolded wife x the masked husbandCompleteCompleteReadsReads 88,96188,96188.9KVotesVotes 4,2964,2964.2KPartsParts 242424TimeTime 2h 15m2 hours, 15 minutes2h 15m19 years old Davi, married a stranger whom she never seen at all to save her little brother. After marriage, she found herself being bound with a certain mission. 
+Her mission is to seduce her stone cold husband who is never romantically interested with anyone and bear his child.
+
+
+
+Follow my Instagram account @kazzenlx.x'
+2026-04-26 19:49:06 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'I Love You Monster: The blindfolded wife x the masked husbandI Love You Monster: The blindfolded wife x the masked husbandCompleteCompleteReadsReads 88,96188,96188.9KVotesVotes 4,2964,2964.2KPartsParts 242424TimeTime 2h 15m2 hours, 15 minutes2h 15m19 years old Davi, married a stranger whom she never seen at all to save her little brother. After marriage, she found herself being bound with a certain mission. 
+Her mission is to seduce her stone cold husband who is never romantically interested with anyone and bear his child.
+
+
+
+Follow my Instagram account @kazzenlx.xI Love You Monster: The blindfolded wife x the masked husbandI Love You Monster: The blindfolded wife x the masked husbandCompleteCompleteReadsReads 88,96188,96188.9KVotesVotes 4,2964,2964.2KPartsParts 242424TimeTime 2h 15m2 hours, 15 minutes2h 15m19 years old Davi, married a stranger whom she never seen at all to save her little brother. After marriage, she found herself being bound with a certain mission. 
+Her mission is to seduce her stone cold husband who is never romantically interested with anyone and bear his child.
+
+
+
+Follow my Instagram account @kazzenlx.x'
+2026-04-26 19:49:06 [INFO] reddoor_scraper — [Scraper] Story 12/19: At First LightAt First LightCompleteCompleteReadsReads 73,05873,05873KVotesVotes 4,6294,6294.6KPartsParts 555TimeTime 58m0 hours, 58 minutes58mWhen Hannah Templeton ran away from an arranged marriage, she did not expect everything to go so wrong, so quickly. Now she's snowed into a barn on her first night of freedom - along with a drunken, obnoxious stranger. In the cold light of dawn, perhaps arranged marriage will be the least of her troubles...At First LightAt First LightCompleteCompleteReadsReads 73,05873,05873KVotesVotes 4,6294,6294.6KPartsParts 555TimeTime 58m0 hours, 58 minutes58mWhen Hannah Templeton ran away from an arranged marriage, she did not expect everything to go so wrong, so quickly. Now she's snowed into a barn on her first night of freedom - along with a drunken, obnoxious stranger. In the cold light of dawn, perhaps arranged marriage will be the least of her troubles...
+2026-04-26 19:49:06 [INFO] reddoor_scraper — [Scraper] Processing: 'At First LightAt First LightCompleteCompleteReadsReads 73,05873,05873KVotesVotes 4,6294,6294.6KPartsParts 555TimeTime 58m0 hours, 58 minutes58mWhen Hannah Templeton ran away from an arranged marriage, she did not expect everything to go so wrong, so quickly. Now she's snowed into a barn on her first night of freedom - along with a drunken, obnoxious stranger. In the cold light of dawn, perhaps arranged marriage will be the least of her troubles...At First LightAt First LightCompleteCompleteReadsReads 73,05873,05873KVotesVotes 4,6294,6294.6KPartsParts 555TimeTime 58m0 hours, 58 minutes58mWhen Hannah Templeton ran away from an arranged marriage, she did not expect everything to go so wrong, so quickly. Now she's snowed into a barn on her first night of freedom - along with a drunken, obnoxious stranger. In the cold light of dawn, perhaps arranged marriage will be the least of her troubles...'
+2026-04-26 19:49:19 [INFO] reddoor_scraper — [Scraper] 'At First LightAt First LightCompleteCompleteReadsReads 73,05873,05873KVotesVotes 4,6294,6294.6KPartsParts 555TimeTime 58m0 hours, 58 minutes58mWhen Hannah Templeton ran away from an arranged marriage, she did not expect everything to go so wrong, so quickly. Now she's snowed into a barn on her first night of freedom - along with a drunken, obnoxious stranger. In the cold light of dawn, perhaps arranged marriage will be the least of her troubles...At First LightAt First LightCompleteCompleteReadsReads 73,05873,05873KVotesVotes 4,6294,6294.6KPartsParts 555TimeTime 58m0 hours, 58 minutes58mWhen Hannah Templeton ran away from an arranged marriage, she did not expect everything to go so wrong, so quickly. Now she's snowed into a barn on her first night of freedom - along with a drunken, obnoxious stranger. In the cold light of dawn, perhaps arranged marriage will be the least of her troubles...': extracted 0 excerpts
+2026-04-26 19:49:19 [INFO] reddoor_scraper — [Scraper] Story 13/19: Reincarnated as an NPC?! (bxb) (DISCONTINUED ROUTES)Reincarnated as an NPC?! (bxb) (DISCONTINUED ROUTES)CompleteCompleteReadsReads 20,15520,15520.1KVotesVotes 436436436PartsParts 151515TimeTime 39m0 hours, 39 minutes39mHearing a unknown game that is popular in school.
+
+Miu who's about to go home got in a an accident. 
+
+Miu was about to try the game but he didn't know he would be IN the game.
+
+What happens if Miu is in the lowest grade of all ranks in the game?
+
+_______
+This story have routes so Miu has a chapter with every ML
+
+A short story
+
+Routes still in progressReincarnated as an NPC?! (bxb) (DISCONTINUED ROUTES)Reincarnated as an NPC?! (bxb) (DISCONTINUED ROUTES)CompleteCompleteReadsReads 20,15520,15520.1KVotesVotes 436436436PartsParts 151515TimeTime 39m0 hours, 39 minutes39mHearing a unknown game that is popular in school.
+
+Miu who's about to go home got in a an accident. 
+
+Miu was about to try the game but he didn't know he would be IN the game.
+
+What happens if Miu is in the lowest grade of all ranks in the game?
+
+_______
+This story have routes so Miu has a chapter with every ML
+
+A short story
+
+Routes still in progress
+2026-04-26 19:49:19 [INFO] reddoor_scraper — [Scraper] Processing: 'Reincarnated as an NPC?! (bxb) (DISCONTINUED ROUTES)Reincarnated as an NPC?! (bxb) (DISCONTINUED ROUTES)CompleteCompleteReadsReads 20,15520,15520.1KVotesVotes 436436436PartsParts 151515TimeTime 39m0 hours, 39 minutes39mHearing a unknown game that is popular in school.
+
+Miu who's about to go home got in a an accident. 
+
+Miu was about to try the game but he didn't know he would be IN the game.
+
+What happens if Miu is in the lowest grade of all ranks in the game?
+
+_______
+This story have routes so Miu has a chapter with every ML
+
+A short story
+
+Routes still in progressReincarnated as an NPC?! (bxb) (DISCONTINUED ROUTES)Reincarnated as an NPC?! (bxb) (DISCONTINUED ROUTES)CompleteCompleteReadsReads 20,15520,15520.1KVotesVotes 436436436PartsParts 151515TimeTime 39m0 hours, 39 minutes39mHearing a unknown game that is popular in school.
+
+Miu who's about to go home got in a an accident. 
+
+Miu was about to try the game but he didn't know he would be IN the game.
+
+What happens if Miu is in the lowest grade of all ranks in the game?
+
+_______
+This story have routes so Miu has a chapter with every ML
+
+A short story
+
+Routes still in progress'
+2026-04-26 19:49:29 [INFO] reddoor_scraper — [Scraper] 'Reincarnated as an NPC?! (bxb) (DISCONTINUED ROUTES)Reincarnated as an NPC?! (bxb) (DISCONTINUED ROUTES)CompleteCompleteReadsReads 20,15520,15520.1KVotesVotes 436436436PartsParts 151515TimeTime 39m0 hours, 39 minutes39mHearing a unknown game that is popular in school.
+
+Miu who's about to go home got in a an accident. 
+
+Miu was about to try the game but he didn't know he would be IN the game.
+
+What happens if Miu is in the lowest grade of all ranks in the game?
+
+_______
+This story have routes so Miu has a chapter with every ML
+
+A short story
+
+Routes still in progressReincarnated as an NPC?! (bxb) (DISCONTINUED ROUTES)Reincarnated as an NPC?! (bxb) (DISCONTINUED ROUTES)CompleteCompleteReadsReads 20,15520,15520.1KVotesVotes 436436436PartsParts 151515TimeTime 39m0 hours, 39 minutes39mHearing a unknown game that is popular in school.
+
+Miu who's about to go home got in a an accident. 
+
+Miu was about to try the game but he didn't know he would be IN the game.
+
+What happens if Miu is in the lowest grade of all ranks in the game?
+
+_______
+This story have routes so Miu has a chapter with every ML
+
+A short story
+
+Routes still in progress': extracted 0 excerpts
+2026-04-26 19:49:29 [INFO] reddoor_scraper — [Scraper] Story 14/19: oblivious  // ivantilloblivious  // ivantillCompleteCompleteReadsReads 108,058108,058108KVotesVotes 2,7502,7502.7KPartsParts 181818TimeTime 1h 5m1 hours, 5 minutes1h 5mALIEN STAGE - high school AU 
+
+• characters belong to VIVINOS !! 
+
+a rebellious guitarist and A+ violinist...
+
+(im coping from round 6 AND 7)
+
+book cover : made by me !! // stuff updated - 9/7/25
+
+ENDING - (updated, 10/26/24)oblivious  // ivantilloblivious  // ivantillCompleteCompleteReadsReads 108,058108,058108KVotesVotes 2,7502,7502.7KPartsParts 181818TimeTime 1h 5m1 hours, 5 minutes1h 5mALIEN STAGE - high school AU 
+
+• characters belong to VIVINOS !! 
+
+a rebellious guitarist and A+ violinist...
+
+(im coping from round 6 AND 7)
+
+book cover : made by me !! // stuff updated - 9/7/25
+
+ENDING - (updated, 10/26/24)
+2026-04-26 19:49:29 [INFO] reddoor_scraper — [Scraper] Processing: 'oblivious  // ivantilloblivious  // ivantillCompleteCompleteReadsReads 108,058108,058108KVotesVotes 2,7502,7502.7KPartsParts 181818TimeTime 1h 5m1 hours, 5 minutes1h 5mALIEN STAGE - high school AU 
+
+• characters belong to VIVINOS !! 
+
+a rebellious guitarist and A+ violinist...
+
+(im coping from round 6 AND 7)
+
+book cover : made by me !! // stuff updated - 9/7/25
+
+ENDING - (updated, 10/26/24)oblivious  // ivantilloblivious  // ivantillCompleteCompleteReadsReads 108,058108,058108KVotesVotes 2,7502,7502.7KPartsParts 181818TimeTime 1h 5m1 hours, 5 minutes1h 5mALIEN STAGE - high school AU 
+
+• characters belong to VIVINOS !! 
+
+a rebellious guitarist and A+ violinist...
+
+(im coping from round 6 AND 7)
+
+book cover : made by me !! // stuff updated - 9/7/25
+
+ENDING - (updated, 10/26/24)'
+2026-04-26 19:49:37 [INFO] reddoor_scraper — [Scraper] 'oblivious  // ivantilloblivious  // ivantillCompleteCompleteReadsReads 108,058108,058108KVotesVotes 2,7502,7502.7KPartsParts 181818TimeTime 1h 5m1 hours, 5 minutes1h 5mALIEN STAGE - high school AU 
+
+• characters belong to VIVINOS !! 
+
+a rebellious guitarist and A+ violinist...
+
+(im coping from round 6 AND 7)
+
+book cover : made by me !! // stuff updated - 9/7/25
+
+ENDING - (updated, 10/26/24)oblivious  // ivantilloblivious  // ivantillCompleteCompleteReadsReads 108,058108,058108KVotesVotes 2,7502,7502.7KPartsParts 181818TimeTime 1h 5m1 hours, 5 minutes1h 5mALIEN STAGE - high school AU 
+
+• characters belong to VIVINOS !! 
+
+a rebellious guitarist and A+ violinist...
+
+(im coping from round 6 AND 7)
+
+book cover : made by me !! // stuff updated - 9/7/25
+
+ENDING - (updated, 10/26/24)': extracted 0 excerpts
+2026-04-26 19:49:37 [INFO] reddoor_scraper — [Scraper] Story 15/19: The adopted daughterThe adopted daughterCompleteCompleteReadsReads 38,95238,95238.9KVotesVotes 5,2415,2415.2KPartsParts 333333TimeTime 2h 14m2 hours, 14 minutes2h 14mA 22 year old girl finds out that she has been adopted. She has had the best life and was loved unconditionally by her adopted parents but when she found out that she was adopted, she needed to meet her biological parents for answers. What does she find out? During this journey what else changes? Does true love meet her as well? What was her destiny?The adopted daughterThe adopted daughterCompleteCompleteReadsReads 38,95238,95238.9KVotesVotes 5,2415,2415.2KPartsParts 333333TimeTime 2h 14m2 hours, 14 minutes2h 14mA 22 year old girl finds out that she has been adopted. She has had the best life and was loved unconditionally by her adopted parents but when she found out that she was adopted, she needed to meet her biological parents for answers. What does she find out? During this journey what else changes? Does true love meet her as well? What was her destiny?
+2026-04-26 19:49:37 [INFO] reddoor_scraper — [Scraper] Processing: 'The adopted daughterThe adopted daughterCompleteCompleteReadsReads 38,95238,95238.9KVotesVotes 5,2415,2415.2KPartsParts 333333TimeTime 2h 14m2 hours, 14 minutes2h 14mA 22 year old girl finds out that she has been adopted. She has had the best life and was loved unconditionally by her adopted parents but when she found out that she was adopted, she needed to meet her biological parents for answers. What does she find out? During this journey what else changes? Does true love meet her as well? What was her destiny?The adopted daughterThe adopted daughterCompleteCompleteReadsReads 38,95238,95238.9KVotesVotes 5,2415,2415.2KPartsParts 333333TimeTime 2h 14m2 hours, 14 minutes2h 14mA 22 year old girl finds out that she has been adopted. She has had the best life and was loved unconditionally by her adopted parents but when she found out that she was adopted, she needed to meet her biological parents for answers. What does she find out? During this journey what else changes? Does true love meet her as well? What was her destiny?'
+2026-04-26 19:49:46 [INFO] reddoor_scraper — [Scraper] 'The adopted daughterThe adopted daughterCompleteCompleteReadsReads 38,95238,95238.9KVotesVotes 5,2415,2415.2KPartsParts 333333TimeTime 2h 14m2 hours, 14 minutes2h 14mA 22 year old girl finds out that she has been adopted. She has had the best life and was loved unconditionally by her adopted parents but when she found out that she was adopted, she needed to meet her biological parents for answers. What does she find out? During this journey what else changes? Does true love meet her as well? What was her destiny?The adopted daughterThe adopted daughterCompleteCompleteReadsReads 38,95238,95238.9KVotesVotes 5,2415,2415.2KPartsParts 333333TimeTime 2h 14m2 hours, 14 minutes2h 14mA 22 year old girl finds out that she has been adopted. She has had the best life and was loved unconditionally by her adopted parents but when she found out that she was adopted, she needed to meet her biological parents for answers. What does she find out? During this journey what else changes? Does true love meet her as well? What was her destiny?': extracted 0 excerpts
+2026-04-26 19:49:46 [INFO] reddoor_scraper — [Scraper] Story 16/19: 𝖲𝖾𝖼𝗋𝖾𝗍 𝖺𝖽𝗆𝗂𝗋𝖾𝗋𝖲𝖾𝖼𝗋𝖾𝗍 𝖺𝖽𝗆𝗂𝗋𝖾𝗋CompleteCompleteReadsReads 547,303547,303547KVotesVotes 17,60217,60217.6KPartsParts 585858TimeTime 3h 59m3 hours, 59 minutes3h 59mWhat happens when a girl falls for her secret admirer who became her stalker.𝖲𝖾𝖼𝗋𝖾𝗍 𝖺𝖽𝗆𝗂𝗋𝖾𝗋𝖲𝖾𝖼𝗋𝖾𝗍 𝖺𝖽𝗆𝗂𝗋𝖾𝗋CompleteCompleteReadsReads 547,303547,303547KVotesVotes 17,60217,60217.6KPartsParts 585858TimeTime 3h 59m3 hours, 59 minutes3h 59mWhat happens when a girl falls for her secret admirer who became her stalker.
+2026-04-26 19:49:46 [INFO] reddoor_scraper — [Scraper] Processing: '𝖲𝖾𝖼𝗋𝖾𝗍 𝖺𝖽𝗆𝗂𝗋𝖾𝗋𝖲𝖾𝖼𝗋𝖾𝗍 𝖺𝖽𝗆𝗂𝗋𝖾𝗋CompleteCompleteReadsReads 547,303547,303547KVotesVotes 17,60217,60217.6KPartsParts 585858TimeTime 3h 59m3 hours, 59 minutes3h 59mWhat happens when a girl falls for her secret admirer who became her stalker.𝖲𝖾𝖼𝗋𝖾𝗍 𝖺𝖽𝗆𝗂𝗋𝖾𝗋𝖲𝖾𝖼𝗋𝖾𝗍 𝖺𝖽𝗆𝗂𝗋𝖾𝗋CompleteCompleteReadsReads 547,303547,303547KVotesVotes 17,60217,60217.6KPartsParts 585858TimeTime 3h 59m3 hours, 59 minutes3h 59mWhat happens when a girl falls for her secret admirer who became her stalker.'
+2026-04-26 19:49:55 [INFO] reddoor_scraper — [Scraper] '𝖲𝖾𝖼𝗋𝖾𝗍 𝖺𝖽𝗆𝗂𝗋𝖾𝗋𝖲𝖾𝖼𝗋𝖾𝗍 𝖺𝖽𝗆𝗂𝗋𝖾𝗋CompleteCompleteReadsReads 547,303547,303547KVotesVotes 17,60217,60217.6KPartsParts 585858TimeTime 3h 59m3 hours, 59 minutes3h 59mWhat happens when a girl falls for her secret admirer who became her stalker.𝖲𝖾𝖼𝗋𝖾𝗍 𝖺𝖽𝗆𝗂𝗋𝖾𝗋𝖲𝖾𝖼𝗋𝖾𝗍 𝖺𝖽𝗆𝗂𝗋𝖾𝗋CompleteCompleteReadsReads 547,303547,303547KVotesVotes 17,60217,60217.6KPartsParts 585858TimeTime 3h 59m3 hours, 59 minutes3h 59mWhat happens when a girl falls for her secret admirer who became her stalker.': extracted 0 excerpts
+2026-04-26 19:49:55 [INFO] reddoor_scraper — [Scraper] Story 17/19: FORBIDDEN ROMANCEFORBIDDEN ROMANCECompleteCompleteReadsReads 15,69915,69915.6KVotesVotes 985985985PartsParts 252525TimeTime 5h 13m5 hours, 13 minutes5h 13mJust two mages being enemies or one making other his enemy while the other is despertely in love.FORBIDDEN ROMANCEFORBIDDEN ROMANCECompleteCompleteReadsReads 15,69915,69915.6KVotesVotes 985985985PartsParts 252525TimeTime 5h 13m5 hours, 13 minutes5h 13mJust two mages being enemies or one making other his enemy while the other is despertely in love.
+2026-04-26 19:49:55 [INFO] reddoor_scraper — [Scraper] Processing: 'FORBIDDEN ROMANCEFORBIDDEN ROMANCECompleteCompleteReadsReads 15,69915,69915.6KVotesVotes 985985985PartsParts 252525TimeTime 5h 13m5 hours, 13 minutes5h 13mJust two mages being enemies or one making other his enemy while the other is despertely in love.FORBIDDEN ROMANCEFORBIDDEN ROMANCECompleteCompleteReadsReads 15,69915,69915.6KVotesVotes 985985985PartsParts 252525TimeTime 5h 13m5 hours, 13 minutes5h 13mJust two mages being enemies or one making other his enemy while the other is despertely in love.'
+2026-04-26 19:50:00 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'FORBIDDEN ROMANCEFORBIDDEN ROMANCECompleteCompleteReadsReads 15,69915,69915.6KVotesVotes 985985985PartsParts 252525TimeTime 5h 13m5 hours, 13 minutes5h 13mJust two mages being enemies or one making other his enemy while the other is despertely in love.FORBIDDEN ROMANCEFORBIDDEN ROMANCECompleteCompleteReadsReads 15,69915,69915.6KVotesVotes 985985985PartsParts 252525TimeTime 5h 13m5 hours, 13 minutes5h 13mJust two mages being enemies or one making other his enemy while the other is despertely in love.'
+2026-04-26 19:50:00 [INFO] reddoor_scraper — [Scraper] Story 18/19: My Strange BodyguardMy Strange BodyguardCompleteCompleteReadsReads 87,40087,40087.4KVotesVotes 2,1902,1902.1KPartsParts 656565TimeTime 17h 18m17 hours, 18 minutes17h 18mငါ့ရဲ့ထူးဆန်းတဲ့ ကိုယ်ရံတော်?
+
+"သောက်ကျိုးနည်း!!!"My Strange BodyguardMy Strange BodyguardCompleteCompleteReadsReads 87,40087,40087.4KVotesVotes 2,1902,1902.1KPartsParts 656565TimeTime 17h 18m17 hours, 18 minutes17h 18mငါ့ရဲ့ထူးဆန်းတဲ့ ကိုယ်ရံတော်?
+
+"သောက်ကျိုးနည်း!!!"
+2026-04-26 19:50:00 [INFO] reddoor_scraper — [Scraper] Processing: 'My Strange BodyguardMy Strange BodyguardCompleteCompleteReadsReads 87,40087,40087.4KVotesVotes 2,1902,1902.1KPartsParts 656565TimeTime 17h 18m17 hours, 18 minutes17h 18mငါ့ရဲ့ထူးဆန်းတဲ့ ကိုယ်ရံတော်?
+
+"သောက်ကျိုးနည်း!!!"My Strange BodyguardMy Strange BodyguardCompleteCompleteReadsReads 87,40087,40087.4KVotesVotes 2,1902,1902.1KPartsParts 656565TimeTime 17h 18m17 hours, 18 minutes17h 18mငါ့ရဲ့ထူးဆန်းတဲ့ ကိုယ်ရံတော်?
+
+"သောက်ကျိုးနည်း!!!"'
+2026-04-26 19:50:04 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'My Strange BodyguardMy Strange BodyguardCompleteCompleteReadsReads 87,40087,40087.4KVotesVotes 2,1902,1902.1KPartsParts 656565TimeTime 17h 18m17 hours, 18 minutes17h 18mငါ့ရဲ့ထူးဆန်းတဲ့ ကိုယ်ရံတော်?
+
+"သောက်ကျိုးနည်း!!!"My Strange BodyguardMy Strange BodyguardCompleteCompleteReadsReads 87,40087,40087.4KVotesVotes 2,1902,1902.1KPartsParts 656565TimeTime 17h 18m17 hours, 18 minutes17h 18mငါ့ရဲ့ထူးဆန်းတဲ့ ကိုယ်ရံတော်?
+
+"သောက်ကျိုးနည်း!!!"'
+2026-04-26 19:50:04 [INFO] reddoor_scraper — [Scraper] Story 19/19: My Hot Italian CeoMy Hot Italian CeoCompleteCompleteReadsReads 243,345243,345243KVotesVotes 8,4628,4628.4KPartsParts 535353TimeTime 6h 17m6 hours, 17 minutes6h 17m"Stay close, piccola... or I'll burn this whole city just to find you."My Hot Italian CeoMy Hot Italian CeoCompleteCompleteReadsReads 243,345243,345243KVotesVotes 8,4628,4628.4KPartsParts 535353TimeTime 6h 17m6 hours, 17 minutes6h 17m"Stay close, piccola... or I'll burn this whole city just to find you."
+2026-04-26 19:50:04 [INFO] reddoor_scraper — [Scraper] Processing: 'My Hot Italian CeoMy Hot Italian CeoCompleteCompleteReadsReads 243,345243,345243KVotesVotes 8,4628,4628.4KPartsParts 535353TimeTime 6h 17m6 hours, 17 minutes6h 17m"Stay close, piccola... or I'll burn this whole city just to find you."My Hot Italian CeoMy Hot Italian CeoCompleteCompleteReadsReads 243,345243,345243KVotesVotes 8,4628,4628.4KPartsParts 535353TimeTime 6h 17m6 hours, 17 minutes6h 17m"Stay close, piccola... or I'll burn this whole city just to find you."'
+2026-04-26 19:50:13 [INFO] reddoor_scraper — [Scraper] 'My Hot Italian CeoMy Hot Italian CeoCompleteCompleteReadsReads 243,345243,345243KVotesVotes 8,4628,4628.4KPartsParts 535353TimeTime 6h 17m6 hours, 17 minutes6h 17m"Stay close, piccola... or I'll burn this whole city just to find you."My Hot Italian CeoMy Hot Italian CeoCompleteCompleteReadsReads 243,345243,345243KVotesVotes 8,4628,4628.4KPartsParts 535353TimeTime 6h 17m6 hours, 17 minutes6h 17m"Stay close, piccola... or I'll burn this whole city just to find you."': extracted 0 excerpts
+2026-04-26 19:50:13 [INFO] reddoor_scraper — [Scraper] ✅ Complete. 0 total excerpts in story_excerpts.json
+2026-04-26 19:50:13 [INFO] reddoor_scraper — [Scorer] Loading story excerpts…
+2026-04-26 19:50:13 [ERROR] reddoor_scraper — [Scorer] No excerpts found. Run scrape_story.py first.
+2026-04-26 19:50:13 [INFO] reddoor_scraper — [Validation] Pipeline complete. Generating reports...
+2026-04-26 19:50:13 [INFO] reddoor_scraper — =========================================
+2026-04-26 19:50:13 [INFO] reddoor_scraper — ✅ VALIDATION COMPLETE. READY FOR SCALE: True
+2026-04-26 19:50:13 [INFO] reddoor_scraper — Report saved to C:\automation_layer_task\wattpad_scraper\data\validation\validation_report.json
+2026-04-26 19:50:13 [INFO] reddoor_scraper — Manual review file saved to C:\automation_layer_task\wattpad_scraper\data\validation\manual_review.json
+2026-04-26 19:50:13 [INFO] reddoor_scraper — =========================================
+2026-04-26 20:01:16 [INFO] reddoor_scraper — [Validation] Clearing previous validation data...
+2026-04-26 20:01:16 [INFO] reddoor_scraper — =========================================
+2026-04-26 20:01:16 [INFO] reddoor_scraper — 🚀 STARTING VALIDATION RUNNER
+2026-04-26 20:01:16 [INFO] reddoor_scraper — =========================================
+2026-04-26 20:01:16 [INFO] reddoor_scraper — [Discover] Starting. Already have 0 stories, 0 queries done.
+2026-04-26 20:01:18 [INFO] reddoor_scraper — [Discover] Starting query: 'secret admirer romance' (target: 5)
+2026-04-26 20:01:35 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'secret admirer romance' — stopping
+2026-04-26 20:01:35 [INFO] reddoor_scraper — [Discover] Query 'secret admirer romance' complete: 0 unique stories
+2026-04-26 20:01:35 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:01:35 [INFO] reddoor_scraper — [Discover] Starting query: 'slow burn romance' (target: 5)
+2026-04-26 20:01:48 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'slow burn romance' — stopping
+2026-04-26 20:01:48 [INFO] reddoor_scraper — [Discover] Query 'slow burn romance' complete: 0 unique stories
+2026-04-26 20:01:48 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:01:48 [INFO] reddoor_scraper — [Discover] Starting query: 'forbidden romance' (target: 5)
+2026-04-26 20:02:02 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'forbidden romance' — stopping
+2026-04-26 20:02:02 [INFO] reddoor_scraper — [Discover] Query 'forbidden romance' complete: 0 unique stories
+2026-04-26 20:02:02 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:02:02 [INFO] reddoor_scraper — [Discover] Starting query: 'romantic tension' (target: 5)
+2026-04-26 20:02:15 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'romantic tension' — stopping
+2026-04-26 20:02:15 [INFO] reddoor_scraper — [Discover] Query 'romantic tension' complete: 0 unique stories
+2026-04-26 20:02:15 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:02:15 [INFO] reddoor_scraper — [Discover] Starting query: 'emotional seduction' (target: 5)
+2026-04-26 20:02:29 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'emotional seduction' — stopping
+2026-04-26 20:02:29 [INFO] reddoor_scraper — [Discover] Query 'emotional seduction' complete: 0 unique stories
+2026-04-26 20:02:29 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:02:29 [INFO] reddoor_scraper — [Discover] Starting query: 'second chance romance' (target: 5)
+2026-04-26 20:02:42 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'second chance romance' — stopping
+2026-04-26 20:02:42 [INFO] reddoor_scraper — [Discover] Query 'second chance romance' complete: 0 unique stories
+2026-04-26 20:02:42 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:02:42 [INFO] reddoor_scraper — [Discover] Starting query: 'obsession romance' (target: 5)
+2026-04-26 20:02:55 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'obsession romance' — stopping
+2026-04-26 20:02:55 [INFO] reddoor_scraper — [Discover] Query 'obsession romance' complete: 0 unique stories
+2026-04-26 20:02:55 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:02:55 [INFO] reddoor_scraper — [Discover] Starting query: 'masked stranger romance' (target: 5)
+2026-04-26 20:03:09 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'masked stranger romance' — stopping
+2026-04-26 20:03:09 [INFO] reddoor_scraper — [Discover] Query 'masked stranger romance' complete: 0 unique stories
+2026-04-26 20:03:09 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:03:09 [INFO] reddoor_scraper — [Discover] Starting query: 'stranger at the bar romance' (target: 5)
+2026-04-26 20:03:23 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'stranger at the bar romance' — stopping
+2026-04-26 20:03:23 [INFO] reddoor_scraper — [Discover] Query 'stranger at the bar romance' complete: 0 unique stories
+2026-04-26 20:03:23 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:03:23 [INFO] reddoor_scraper — [Discover] Starting query: 'office romance tension' (target: 5)
+2026-04-26 20:03:39 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'office romance tension' — stopping
+2026-04-26 20:03:39 [INFO] reddoor_scraper — [Discover] Query 'office romance tension' complete: 0 unique stories
+2026-04-26 20:03:39 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:03:39 [INFO] reddoor_scraper — [Discover] Starting query: 'reintroduction romance' (target: 5)
+2026-04-26 20:03:54 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'reintroduction romance' — stopping
+2026-04-26 20:03:54 [INFO] reddoor_scraper — [Discover] Query 'reintroduction romance' complete: 0 unique stories
+2026-04-26 20:03:54 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:03:54 [INFO] reddoor_scraper — [Discover] Starting query: 'unrequited love slow burn' (target: 5)
+2026-04-26 20:04:08 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'unrequited love slow burn' — stopping
+2026-04-26 20:04:08 [INFO] reddoor_scraper — [Discover] Query 'unrequited love slow burn' complete: 0 unique stories
+2026-04-26 20:04:08 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:04:08 [INFO] reddoor_scraper — [Discover] Starting query: 'enemies to lovers slow burn' (target: 5)
+2026-04-26 20:04:17 [INFO] reddoor_scraper — [Validation] Clearing previous validation data...
+2026-04-26 20:04:17 [INFO] reddoor_scraper — =========================================
+2026-04-26 20:04:17 [INFO] reddoor_scraper — 🚀 STARTING VALIDATION RUNNER
+2026-04-26 20:04:17 [INFO] reddoor_scraper — =========================================
+2026-04-26 20:04:17 [INFO] reddoor_scraper — [Discover] Starting. Already have 0 stories, 0 queries done.
+2026-04-26 20:04:18 [INFO] reddoor_scraper — [Discover] Starting query: 'secret admirer romance' (target: 5)
+2026-04-26 20:04:21 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'enemies to lovers slow burn' — stopping
+2026-04-26 20:04:21 [INFO] reddoor_scraper — [Discover] Query 'enemies to lovers slow burn' complete: 0 unique stories
+2026-04-26 20:04:21 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:04:21 [INFO] reddoor_scraper — [Discover] Starting query: 'arranged marriage romance tension' (target: 5)
+2026-04-26 20:04:34 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'arranged marriage romance tension' — stopping
+2026-04-26 20:04:34 [INFO] reddoor_scraper — [Discover] Query 'arranged marriage romance tension' complete: 0 unique stories
+2026-04-26 20:04:34 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:04:34 [INFO] reddoor_scraper — [Discover] Starting query: 'one night stand second chance' (target: 5)
+2026-04-26 20:04:48 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'one night stand second chance' — stopping
+2026-04-26 20:04:48 [INFO] reddoor_scraper — [Discover] Query 'one night stand second chance' complete: 0 unique stories
+2026-04-26 20:04:48 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:04:48 [INFO] reddoor_scraper — [Discover] Starting query: 'bodyguard romance tension' (target: 5)
+2026-04-26 20:04:51 [INFO] reddoor_scraper — [Discover] Query 'secret admirer romance' page 1: +19 new (19 total)
+2026-04-26 20:04:51 [INFO] reddoor_scraper — [Discover] Query 'secret admirer romance' complete: 19 unique stories
+2026-04-26 20:04:51 [INFO] reddoor_scraper — [Discover] Total so far: 19 stories
+2026-04-26 20:04:51 [INFO] reddoor_scraper — [Discover] Starting query: 'slow burn romance' (target: 5)
+2026-04-26 20:05:02 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'bodyguard romance tension' — stopping
+2026-04-26 20:05:02 [INFO] reddoor_scraper — [Discover] Query 'bodyguard romance tension' complete: 0 unique stories
+2026-04-26 20:05:02 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:05:02 [INFO] reddoor_scraper — [Discover] Starting query: 'CEO romance slow burn' (target: 5)
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Discover] Query 'slow burn romance' page 1: +18 new (18 total)
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Discover] Query 'slow burn romance' complete: 18 unique stories
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Discover] Total so far: 37 stories
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Discover] Target of 30 reached — stopping.
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'CEO romance slow burn' — stopping
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Discover] Query 'CEO romance slow burn' complete: 0 unique stories
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Discover] Starting query: 'dark romance emotional intensity' (target: 5)
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Discover] ✅ Complete. 37 stories saved to discovered_stories.json
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Filter] Loading discovered stories…
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Filter] Evaluating 37 candidates…
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Filter] Hard rejected: 0 | Passed: 37
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Filter] Soft rejected (below top 20): 17
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Filter] Final selection: 20 stories
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Filter] Score range: 34.0 – 44.0
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Filter] ✅ Complete. 20 stories saved to filtered_stories.json
+2026-04-26 20:05:16 [INFO] reddoor_scraper — [Scraper] Loading filtered stories…
+2026-04-26 20:05:17 [INFO] reddoor_scraper — [Progress] Resumed from existing progress file.
+2026-04-26 20:05:17 [INFO] reddoor_scraper — [Scraper] 20 total stories | 20 pending | 0 existing excerpts
+2026-04-26 20:05:18 [INFO] reddoor_scraper — [Scraper] Story 1/20: NOOR - A LOVE REWRITEEN ( COMPLETED)
+2026-04-26 20:05:18 [INFO] reddoor_scraper — [Scraper] Processing: 'NOOR - A LOVE REWRITEEN ( COMPLETED)'
+2026-04-26 20:05:27 [INFO] reddoor_scraper — [Scraper] 'NOOR - A LOVE REWRITEEN ( COMPLETED)': extracted 0 excerpts
+2026-04-26 20:05:27 [INFO] reddoor_scraper — [Scraper] Story 2/20: Turned (Book #1 in the Vampire Journals)
+2026-04-26 20:05:27 [INFO] reddoor_scraper — [Scraper] Processing: 'Turned (Book #1 in the Vampire Journals)'
+2026-04-26 20:05:30 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'dark romance emotional intensity' — stopping
+2026-04-26 20:05:30 [INFO] reddoor_scraper — [Discover] Query 'dark romance emotional intensity' complete: 0 unique stories
+2026-04-26 20:05:30 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:05:30 [INFO] reddoor_scraper — [Discover] Starting query: 'soulmate romance anticipation' (target: 5)
+2026-04-26 20:05:35 [INFO] reddoor_scraper — [Scraper] 'Turned (Book #1 in the Vampire Journals)': extracted 0 excerpts
+2026-04-26 20:05:35 [INFO] reddoor_scraper — [Scraper] Story 3/20: ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]
+2026-04-26 20:05:35 [INFO] reddoor_scraper — [Scraper] Processing: 'ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]'
+2026-04-26 20:05:43 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'soulmate romance anticipation' — stopping
+2026-04-26 20:05:43 [INFO] reddoor_scraper — [Discover] Query 'soulmate romance anticipation' complete: 0 unique stories
+2026-04-26 20:05:43 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:05:43 [INFO] reddoor_scraper — [Discover] Starting query: 'childhood friends lovers tension' (target: 5)
+2026-04-26 20:05:44 [INFO] reddoor_scraper — [Scraper] 'ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': extracted 0 excerpts
+2026-04-26 20:05:44 [INFO] reddoor_scraper — [Scraper] Story 4/20: The Lady Who Left
+2026-04-26 20:05:44 [INFO] reddoor_scraper — [Scraper] Processing: 'The Lady Who Left'
+2026-04-26 20:05:53 [INFO] reddoor_scraper — [Scraper] 'The Lady Who Left': extracted 0 excerpts
+2026-04-26 20:05:53 [INFO] reddoor_scraper — [Scraper] Story 5/20: Different
+2026-04-26 20:05:53 [INFO] reddoor_scraper — [Scraper] Processing: 'Different'
+2026-04-26 20:05:57 [INFO] reddoor_scraper — [Discover] No results on page 1 for 'childhood friends lovers tension' — stopping
+2026-04-26 20:05:57 [INFO] reddoor_scraper — [Discover] Query 'childhood friends lovers tension' complete: 0 unique stories
+2026-04-26 20:05:57 [INFO] reddoor_scraper — [Discover] Total so far: 0 stories
+2026-04-26 20:05:57 [INFO] reddoor_scraper — [Discover] ✅ Complete. 0 stories saved to discovered_stories.json
+2026-04-26 20:05:57 [INFO] reddoor_scraper — [Filter] Loading discovered stories…
+2026-04-26 20:05:57 [ERROR] reddoor_scraper — [Filter] No discovered stories found. Run discover.py first.
+2026-04-26 20:05:57 [INFO] reddoor_scraper — [Scraper] Loading filtered stories…
+2026-04-26 20:05:57 [INFO] reddoor_scraper — [Dedup] Loaded 0 known hashes from dedup_scraper.json
+2026-04-26 20:05:57 [INFO] reddoor_scraper — [Progress] Resumed from existing progress file.
+2026-04-26 20:05:57 [INFO] reddoor_scraper — [Scraper] 20 total stories | 20 pending | 0 existing excerpts
+2026-04-26 20:05:58 [INFO] reddoor_scraper — [Scraper] Story 1/20: NOOR - A LOVE REWRITEEN ( COMPLETED)
+2026-04-26 20:05:58 [INFO] reddoor_scraper — [Scraper] Processing: 'NOOR - A LOVE REWRITEEN ( COMPLETED)'
+2026-04-26 20:06:02 [INFO] reddoor_scraper — [Scraper] 'Different': extracted 0 excerpts
+2026-04-26 20:06:02 [INFO] reddoor_scraper — [Scraper] Story 6/20: I Was Never Yours
+2026-04-26 20:06:02 [INFO] reddoor_scraper — [Scraper] Processing: 'I Was Never Yours'
+2026-04-26 20:06:08 [INFO] reddoor_scraper — [Scraper] 'NOOR - A LOVE REWRITEEN ( COMPLETED)': extracted 0 excerpts
+2026-04-26 20:06:08 [INFO] reddoor_scraper — [Scraper] Story 2/20: Turned (Book #1 in the Vampire Journals)
+2026-04-26 20:06:08 [INFO] reddoor_scraper — [Scraper] Processing: 'Turned (Book #1 in the Vampire Journals)'
+2026-04-26 20:06:11 [INFO] reddoor_scraper — [Scraper] 'I Was Never Yours': extracted 0 excerpts
+2026-04-26 20:06:11 [INFO] reddoor_scraper — [Scraper] Story 7/20: 𝙃𝙊𝙒 𝙏𝙊 𝘽𝙀 𝘼 𝙎𝙀𝘾𝙍𝙀𝙏 𝘼𝘿𝙈𝙄𝙍𝙀𝙍 // 𝙖𝙠𝙖𝙖𝙨𝙝𝙞 𝙠.
+2026-04-26 20:06:11 [INFO] reddoor_scraper — [Scraper] Processing: '𝙃𝙊𝙒 𝙏𝙊 𝘽𝙀 𝘼 𝙎𝙀𝘾𝙍𝙀𝙏 𝘼𝘿𝙈𝙄𝙍𝙀𝙍 // 𝙖𝙠𝙖𝙖𝙨𝙝𝙞 𝙠.'
+2026-04-26 20:06:19 [INFO] reddoor_scraper — [Scraper] 'Turned (Book #1 in the Vampire Journals)': extracted 0 excerpts
+2026-04-26 20:06:19 [INFO] reddoor_scraper — [Scraper] Story 3/20: ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]
+2026-04-26 20:06:19 [INFO] reddoor_scraper — [Scraper] Processing: 'ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]'
+2026-04-26 20:06:21 [INFO] reddoor_scraper — [Scraper] '𝙃𝙊𝙒 𝙏𝙊 𝘽𝙀 𝘼 𝙎𝙀𝘾𝙍𝙀𝙏 𝘼𝘿𝙈𝙄𝙍𝙀𝙍 // 𝙖𝙠𝙖𝙖𝙨𝙝𝙞 𝙠.': extracted 0 excerpts
+2026-04-26 20:06:21 [INFO] reddoor_scraper — [Scraper] Story 8/20: My Secret Admirer #Wattys2020 (COMPLETED)
+2026-04-26 20:06:21 [INFO] reddoor_scraper — [Scraper] Processing: 'My Secret Admirer #Wattys2020 (COMPLETED)'
+2026-04-26 20:06:28 [INFO] reddoor_scraper — [Scraper] 'ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': extracted 0 excerpts
+2026-04-26 20:06:28 [INFO] reddoor_scraper — [Scraper] Story 4/20: The Lady Who Left
+2026-04-26 20:06:28 [INFO] reddoor_scraper — [Scraper] Processing: 'The Lady Who Left'
+2026-04-26 20:06:33 [INFO] reddoor_scraper — [Scraper] 'My Secret Admirer #Wattys2020 (COMPLETED)': extracted 0 excerpts
+2026-04-26 20:06:33 [INFO] reddoor_scraper — [Scraper] Story 9/20: My Secret Admirer
+2026-04-26 20:06:33 [INFO] reddoor_scraper — [Scraper] Processing: 'My Secret Admirer'
+2026-04-26 20:06:38 [INFO] reddoor_scraper — [Scraper] 'The Lady Who Left': extracted 0 excerpts
+2026-04-26 20:06:38 [INFO] reddoor_scraper — [Scraper] Story 5/20: Different
+2026-04-26 20:06:38 [INFO] reddoor_scraper — [Scraper] Processing: 'Different'
+2026-04-26 20:06:42 [INFO] reddoor_scraper — [Scraper] 'My Secret Admirer': extracted 0 excerpts
+2026-04-26 20:06:42 [INFO] reddoor_scraper — [Scraper] Story 10/20: The Irresistible Mickey Holly
+2026-04-26 20:06:42 [INFO] reddoor_scraper — [Scraper] Processing: 'The Irresistible Mickey Holly'
+2026-04-26 20:06:47 [INFO] reddoor_scraper — [Scraper] 'Different': extracted 0 excerpts
+2026-04-26 20:06:47 [INFO] reddoor_scraper — [Scraper] Story 6/20: I Was Never Yours
+2026-04-26 20:06:47 [INFO] reddoor_scraper — [Scraper] Processing: 'I Was Never Yours'
+2026-04-26 20:06:52 [INFO] reddoor_scraper — [Scraper] 'The Irresistible Mickey Holly': extracted 0 excerpts
+2026-04-26 20:06:52 [INFO] reddoor_scraper — [Scraper] Story 11/20: BLSC #2 : His Secret Admirer
+2026-04-26 20:06:52 [INFO] reddoor_scraper — [Scraper] Processing: 'BLSC #2 : His Secret Admirer'
+2026-04-26 20:06:56 [INFO] reddoor_scraper — [Scraper] 'I Was Never Yours': extracted 0 excerpts
+2026-04-26 20:06:56 [INFO] reddoor_scraper — [Scraper] Story 7/20: 𝙃𝙊𝙒 𝙏𝙊 𝘽𝙀 𝘼 𝙎𝙀𝘾𝙍𝙀𝙏 𝘼𝘿𝙈𝙄𝙍𝙀𝙍 // 𝙖𝙠𝙖𝙖𝙨𝙝𝙞 𝙠.
+2026-04-26 20:06:56 [INFO] reddoor_scraper — [Scraper] Processing: '𝙃𝙊𝙒 𝙏𝙊 𝘽𝙀 𝘼 𝙎𝙀𝘾𝙍𝙀𝙏 𝘼𝘿𝙈𝙄𝙍𝙀𝙍 // 𝙖𝙠𝙖𝙖𝙨𝙝𝙞 𝙠.'
+2026-04-26 20:07:01 [INFO] reddoor_scraper — [Scraper] 'BLSC #2 : His Secret Admirer': extracted 0 excerpts
+2026-04-26 20:07:01 [INFO] reddoor_scraper — [Scraper] Story 12/20: Secret Admirer
+2026-04-26 20:07:01 [INFO] reddoor_scraper — [Scraper] Processing: 'Secret Admirer'
+2026-04-26 20:07:06 [INFO] reddoor_scraper — [Scraper] '𝙃𝙊𝙒 𝙏𝙊 𝘽𝙀 𝘼 𝙎𝙀𝘾𝙍𝙀𝙏 𝘼𝘿𝙈𝙄𝙍𝙀𝙍 // 𝙖𝙠𝙖𝙖𝙨𝙝𝙞 𝙠.': extracted 0 excerpts
+2026-04-26 20:07:06 [INFO] reddoor_scraper — [Scraper] Story 8/20: My Secret Admirer #Wattys2020 (COMPLETED)
+2026-04-26 20:07:06 [INFO] reddoor_scraper — [Scraper] Processing: 'My Secret Admirer #Wattys2020 (COMPLETED)'
+2026-04-26 20:07:10 [INFO] reddoor_scraper — [Scraper] 'Secret Admirer': extracted 0 excerpts
+2026-04-26 20:07:10 [INFO] reddoor_scraper — [Scraper] Story 13/20: 𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫
+2026-04-26 20:07:10 [INFO] reddoor_scraper — [Scraper] Processing: '𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫'
+2026-04-26 20:07:17 [INFO] reddoor_scraper — [Scraper] 'My Secret Admirer #Wattys2020 (COMPLETED)': extracted 0 excerpts
+2026-04-26 20:07:17 [INFO] reddoor_scraper — [Scraper] Story 9/20: My Secret Admirer
+2026-04-26 20:07:17 [INFO] reddoor_scraper — [Scraper] Processing: 'My Secret Admirer'
+2026-04-26 20:07:21 [INFO] reddoor_scraper — [Scraper] '𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫': extracted 0 excerpts
+2026-04-26 20:07:21 [INFO] reddoor_scraper — [Scraper] Story 14/20: Sincerely Yours
+2026-04-26 20:07:21 [INFO] reddoor_scraper — [Scraper] Processing: 'Sincerely Yours'
+2026-04-26 20:07:27 [INFO] reddoor_scraper — [Scraper] 'My Secret Admirer': extracted 0 excerpts
+2026-04-26 20:07:27 [INFO] reddoor_scraper — [Scraper] Story 10/20: The Irresistible Mickey Holly
+2026-04-26 20:07:27 [INFO] reddoor_scraper — [Scraper] Processing: 'The Irresistible Mickey Holly'
+2026-04-26 20:07:30 [INFO] reddoor_scraper — [Scraper] 'Sincerely Yours': extracted 0 excerpts
+2026-04-26 20:07:30 [INFO] reddoor_scraper — [Scraper] Story 15/20: ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)
+2026-04-26 20:07:30 [INFO] reddoor_scraper — [Scraper] Processing: 'ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)'
+2026-04-26 20:07:35 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)'
+2026-04-26 20:07:35 [INFO] reddoor_scraper — [Scraper] Story 16/20: ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]
+2026-04-26 20:07:35 [INFO] reddoor_scraper — [Scraper] Processing: 'ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]'
+2026-04-26 20:07:37 [INFO] reddoor_scraper — [Scraper] 'The Irresistible Mickey Holly': extracted 0 excerpts
+2026-04-26 20:07:37 [INFO] reddoor_scraper — [Scraper] Story 11/20: BLSC #2 : His Secret Admirer
+2026-04-26 20:07:37 [INFO] reddoor_scraper — [Scraper] Processing: 'BLSC #2 : His Secret Admirer'
+2026-04-26 20:07:43 [INFO] reddoor_scraper — [Scraper] 'ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': extracted 0 excerpts
+2026-04-26 20:07:43 [INFO] reddoor_scraper — [Scraper] Story 17/20: 𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡
+2026-04-26 20:07:43 [INFO] reddoor_scraper — [Scraper] Processing: '𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡'
+2026-04-26 20:07:47 [INFO] reddoor_scraper — [Scraper] 'BLSC #2 : His Secret Admirer': extracted 0 excerpts
+2026-04-26 20:07:47 [INFO] reddoor_scraper — [Scraper] Story 12/20: Secret Admirer
+2026-04-26 20:07:47 [INFO] reddoor_scraper — [Scraper] Processing: 'Secret Admirer'
+2026-04-26 20:07:54 [INFO] reddoor_scraper — [Scraper] '𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡': extracted 0 excerpts
+2026-04-26 20:07:54 [INFO] reddoor_scraper — [Scraper] Story 18/20: The Runaway Heiress ✔️
+2026-04-26 20:07:54 [INFO] reddoor_scraper — [Scraper] Processing: 'The Runaway Heiress ✔️'
+2026-04-26 20:07:55 [INFO] reddoor_scraper — [Scraper] 'Secret Admirer': extracted 0 excerpts
+2026-04-26 20:07:55 [INFO] reddoor_scraper — [Scraper] Story 13/20: 𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫
+2026-04-26 20:07:55 [INFO] reddoor_scraper — [Scraper] Processing: '𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫'
+2026-04-26 20:08:03 [INFO] reddoor_scraper — [Scraper] 'The Runaway Heiress ✔️': extracted 0 excerpts
+2026-04-26 20:08:03 [INFO] reddoor_scraper — [Scraper] Story 19/20: Love starved
+2026-04-26 20:08:03 [INFO] reddoor_scraper — [Scraper] Processing: 'Love starved'
+2026-04-26 20:08:04 [INFO] reddoor_scraper — [Scraper] '𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫': extracted 0 excerpts
+2026-04-26 20:08:04 [INFO] reddoor_scraper — [Scraper] Story 14/20: Sincerely Yours
+2026-04-26 20:08:04 [INFO] reddoor_scraper — [Scraper] Processing: 'Sincerely Yours'
+2026-04-26 20:08:12 [INFO] reddoor_scraper — [Scraper] 'Love starved': extracted 0 excerpts
+2026-04-26 20:08:12 [INFO] reddoor_scraper — [Scraper] Story 20/20: Six Months, One Room ✔️
+2026-04-26 20:08:12 [INFO] reddoor_scraper — [Scraper] Processing: 'Six Months, One Room ✔️'
+2026-04-26 20:08:13 [INFO] reddoor_scraper — [Scraper] 'Sincerely Yours': extracted 0 excerpts
+2026-04-26 20:08:13 [INFO] reddoor_scraper — [Scraper] Story 15/20: ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)
+2026-04-26 20:08:13 [INFO] reddoor_scraper — [Scraper] Processing: 'ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)'
+2026-04-26 20:08:17 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)'
+2026-04-26 20:08:17 [INFO] reddoor_scraper — [Scraper] Story 16/20: ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]
+2026-04-26 20:08:17 [INFO] reddoor_scraper — [Scraper] Processing: 'ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]'
+2026-04-26 20:08:21 [INFO] reddoor_scraper — [Scraper] 'Six Months, One Room ✔️': extracted 0 excerpts
+2026-04-26 20:08:21 [INFO] reddoor_scraper — [Scraper] ✅ Complete. 0 total excerpts in story_excerpts.json
+2026-04-26 20:08:21 [INFO] reddoor_scraper — [Scorer] Loading story excerpts…
+2026-04-26 20:08:21 [ERROR] reddoor_scraper — [Scorer] No excerpts found. Run scrape_story.py first.
+2026-04-26 20:08:21 [INFO] reddoor_scraper — [Validation] Pipeline complete. Generating reports...
+2026-04-26 20:08:22 [INFO] reddoor_scraper — =========================================
+2026-04-26 20:08:22 [INFO] reddoor_scraper — ✅ VALIDATION COMPLETE. READY FOR SCALE: True
+2026-04-26 20:08:22 [INFO] reddoor_scraper — Report saved to C:\automation_layer_task\wattpad_scraper\data\validation\validation_report.json
+2026-04-26 20:08:22 [INFO] reddoor_scraper — Manual review file saved to C:\automation_layer_task\wattpad_scraper\data\validation\manual_review.json
+2026-04-26 20:08:22 [INFO] reddoor_scraper — =========================================
+2026-04-26 20:08:26 [INFO] reddoor_scraper — [Scraper] 'ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': extracted 0 excerpts
+2026-04-26 20:08:26 [INFO] reddoor_scraper — [Scraper] Story 17/20: 𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡
+2026-04-26 20:08:26 [INFO] reddoor_scraper — [Scraper] Processing: '𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡'
+2026-04-26 20:08:36 [INFO] reddoor_scraper — [Scraper] '𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡': extracted 0 excerpts
+2026-04-26 20:08:36 [INFO] reddoor_scraper — [Scraper] Story 18/20: The Runaway Heiress ✔️
+2026-04-26 20:08:36 [INFO] reddoor_scraper — [Scraper] Processing: 'The Runaway Heiress ✔️'
+2026-04-26 20:08:44 [INFO] reddoor_scraper — [Scraper] 'The Runaway Heiress ✔️': extracted 0 excerpts
+2026-04-26 20:08:44 [INFO] reddoor_scraper — [Scraper] Story 19/20: Love starved
+2026-04-26 20:08:44 [INFO] reddoor_scraper — [Scraper] Processing: 'Love starved'
+2026-04-26 20:08:53 [INFO] reddoor_scraper — [Scraper] 'Love starved': extracted 0 excerpts
+2026-04-26 20:08:53 [INFO] reddoor_scraper — [Scraper] Story 20/20: Six Months, One Room ✔️
+2026-04-26 20:08:53 [INFO] reddoor_scraper — [Scraper] Processing: 'Six Months, One Room ✔️'
+2026-04-26 20:09:01 [INFO] reddoor_scraper — [Scraper] 'Six Months, One Room ✔️': extracted 0 excerpts
+2026-04-26 20:09:02 [INFO] reddoor_scraper — [Scraper] ✅ Complete. 0 total excerpts in story_excerpts.json
+2026-04-26 20:09:02 [INFO] reddoor_scraper — [Scorer] Loading story excerpts…
+2026-04-26 20:09:02 [ERROR] reddoor_scraper — [Scorer] No excerpts found. Run scrape_story.py first.
+2026-04-26 20:09:02 [INFO] reddoor_scraper — [Validation] Pipeline complete. Generating reports...
+2026-04-26 20:09:02 [INFO] reddoor_scraper — =========================================
+2026-04-26 20:09:02 [INFO] reddoor_scraper — ✅ VALIDATION COMPLETE. READY FOR SCALE: True
+2026-04-26 20:09:02 [INFO] reddoor_scraper — Report saved to C:\automation_layer_task\wattpad_scraper\data\validation\validation_report.json
+2026-04-26 20:09:02 [INFO] reddoor_scraper — Manual review file saved to C:\automation_layer_task\wattpad_scraper\data\validation\manual_review.json
+2026-04-26 20:09:02 [INFO] reddoor_scraper — =========================================
+2026-04-26 20:09:16 [INFO] reddoor_scraper — [Validation] Clearing previous validation data...
+2026-04-26 20:09:16 [INFO] reddoor_scraper — =========================================
+2026-04-26 20:09:16 [INFO] reddoor_scraper — 🚀 STARTING VALIDATION RUNNER
+2026-04-26 20:09:16 [INFO] reddoor_scraper — =========================================
+2026-04-26 20:09:16 [INFO] reddoor_scraper — [Discover] Starting. Already have 0 stories, 0 queries done.
+2026-04-26 20:09:17 [INFO] reddoor_scraper — [Discover] Starting query: 'secret admirer romance' (target: 5)
+2026-04-26 20:09:47 [INFO] reddoor_scraper — [Discover] Query 'secret admirer romance' page 1: +19 new (19 total)
+2026-04-26 20:09:47 [INFO] reddoor_scraper — [Discover] Query 'secret admirer romance' complete: 19 unique stories
+2026-04-26 20:09:47 [INFO] reddoor_scraper — [Discover] Total so far: 19 stories
+2026-04-26 20:09:47 [INFO] reddoor_scraper — [Discover] Starting query: 'slow burn romance' (target: 5)
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Discover] Query 'slow burn romance' page 1: +18 new (18 total)
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Discover] Query 'slow burn romance' complete: 18 unique stories
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Discover] Total so far: 37 stories
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Discover] Target of 30 reached — stopping.
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Discover] ✅ Complete. 37 stories saved to discovered_stories.json
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Filter] Loading discovered stories…
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Filter] Evaluating 37 candidates…
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Filter] Hard rejected: 1 | Passed: 36
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Filter] Soft rejected (below top 20): 16
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Filter] Final selection: 20 stories
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Filter] Score range: 34.0 – 44.0
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Filter] ✅ Complete. 20 stories saved to filtered_stories.json
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Scraper] Loading filtered stories…
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Progress] Resumed from existing progress file.
+2026-04-26 20:10:12 [INFO] reddoor_scraper — [Scraper] 20 total stories | 20 pending | 0 existing excerpts
+2026-04-26 20:10:13 [INFO] reddoor_scraper — [Scraper] Story 1/20: NOOR - A LOVE REWRITEEN ( COMPLETED)
+2026-04-26 20:10:13 [INFO] reddoor_scraper — [Scraper] Processing: 'NOOR - A LOVE REWRITEEN ( COMPLETED)'
+2026-04-26 20:10:56 [INFO] reddoor_scraper — [Scraper] 'NOOR - A LOVE REWRITEEN ( COMPLETED)': extracted 5 excerpts
+2026-04-26 20:10:56 [INFO] reddoor_scraper — [Scraper] Story 2/20: Turned (Book #1 in the Vampire Journals)
+2026-04-26 20:10:56 [INFO] reddoor_scraper — [Scraper] Processing: 'Turned (Book #1 in the Vampire Journals)'
+2026-04-26 20:11:29 [INFO] reddoor_scraper — [Scraper] 'Turned (Book #1 in the Vampire Journals)': extracted 5 excerpts
+2026-04-26 20:11:29 [INFO] reddoor_scraper — [Scraper] Story 3/20: ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]
+2026-04-26 20:11:29 [INFO] reddoor_scraper — [Scraper] Processing: 'ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]'
+2026-04-26 20:12:03 [INFO] reddoor_scraper — [Scraper] 'ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': extracted 5 excerpts
+2026-04-26 20:12:03 [INFO] reddoor_scraper — [Scraper] Story 4/20: The Lady Who Left
+2026-04-26 20:12:03 [INFO] reddoor_scraper — [Scraper] Processing: 'The Lady Who Left'
+2026-04-26 20:12:35 [INFO] reddoor_scraper — [Scraper] 'The Lady Who Left': extracted 5 excerpts
+2026-04-26 20:12:35 [INFO] reddoor_scraper — [Scraper] Story 5/20: Different
+2026-04-26 20:12:35 [INFO] reddoor_scraper — [Scraper] Processing: 'Different'
+2026-04-26 20:13:05 [WARNING] reddoor_scraper — [Scraper] Timeout loading story page: https://www.wattpad.com/story/201323979
+2026-04-26 20:13:05 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'Different'
+2026-04-26 20:13:05 [INFO] reddoor_scraper — [Scraper] Story 6/20: I Was Never Yours
+2026-04-26 20:13:05 [INFO] reddoor_scraper — [Scraper] Processing: 'I Was Never Yours'
+2026-04-26 20:13:38 [INFO] reddoor_scraper — [Scraper] 'I Was Never Yours': extracted 5 excerpts
+2026-04-26 20:13:38 [INFO] reddoor_scraper — [Scraper] Story 7/20: My Secret Admirer #Wattys2020 (COMPLETED)
+2026-04-26 20:13:38 [INFO] reddoor_scraper — [Scraper] Processing: 'My Secret Admirer #Wattys2020 (COMPLETED)'
+2026-04-26 20:14:20 [INFO] reddoor_scraper — [Scraper] 'My Secret Admirer #Wattys2020 (COMPLETED)': extracted 5 excerpts
+2026-04-26 20:14:20 [INFO] reddoor_scraper — [Scraper] Story 8/20: 𝙃𝙊𝙒 𝙏𝙊 𝘽𝙀 𝘼 𝙎𝙀𝘾𝙍𝙀𝙏 𝘼𝘿𝙈𝙄𝙍𝙀𝙍 // 𝙖𝙠𝙖𝙖𝙨𝙝𝙞 𝙠.
+2026-04-26 20:14:20 [INFO] reddoor_scraper — [Scraper] Processing: '𝙃𝙊𝙒 𝙏𝙊 𝘽𝙀 𝘼 𝙎𝙀𝘾𝙍𝙀𝙏 𝘼𝘿𝙈𝙄𝙍𝙀𝙍 // 𝙖𝙠𝙖𝙖𝙨𝙝𝙞 𝙠.'
+2026-04-26 20:14:50 [WARNING] reddoor_scraper — [Scraper] Timeout loading story page: https://www.wattpad.com/story/368164126
+2026-04-26 20:14:50 [WARNING] reddoor_scraper — [Scraper] No chapters found for '𝙃𝙊𝙒 𝙏𝙊 𝘽𝙀 𝘼 𝙎𝙀𝘾𝙍𝙀𝙏 𝘼𝘿𝙈𝙄𝙍𝙀𝙍 // 𝙖𝙠𝙖𝙖𝙨𝙝𝙞 𝙠.'
+2026-04-26 20:14:50 [INFO] reddoor_scraper — [Scraper] Story 9/20: My Secret Admirer
+2026-04-26 20:14:50 [INFO] reddoor_scraper — [Scraper] Processing: 'My Secret Admirer'
+2026-04-26 20:15:04 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'My Secret Admirer'
+2026-04-26 20:15:04 [INFO] reddoor_scraper — [Scraper] Story 10/20: The Irresistible Mickey Holly
+2026-04-26 20:15:04 [INFO] reddoor_scraper — [Scraper] Processing: 'The Irresistible Mickey Holly'
+2026-04-26 20:15:08 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'The Irresistible Mickey Holly'
+2026-04-26 20:15:08 [INFO] reddoor_scraper — [Scraper] Story 11/20: BLSC #2 : His Secret Admirer
+2026-04-26 20:15:08 [INFO] reddoor_scraper — [Scraper] Processing: 'BLSC #2 : His Secret Admirer'
+2026-04-26 20:15:38 [WARNING] reddoor_scraper — [Scraper] Timeout loading story page: https://www.wattpad.com/story/94611698
+2026-04-26 20:15:38 [WARNING] reddoor_scraper — [Scraper] No chapters found for 'BLSC #2 : His Secret Admirer'
+2026-04-26 20:15:38 [INFO] reddoor_scraper — [Scraper] Story 12/20: Secret Admirer
+2026-04-26 20:15:38 [INFO] reddoor_scraper — [Scraper] Processing: 'Secret Admirer'
+2026-04-26 20:16:12 [INFO] reddoor_scraper — [Scraper] 'Secret Admirer': extracted 5 excerpts
+2026-04-26 20:16:12 [INFO] reddoor_scraper — [Scraper] Story 13/20: 𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫
+2026-04-26 20:16:12 [INFO] reddoor_scraper — [Scraper] Processing: '𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫'
+2026-04-26 20:16:45 [INFO] reddoor_scraper — [Scraper] '𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫': extracted 5 excerpts
+2026-04-26 20:16:45 [INFO] reddoor_scraper — [Scraper] Story 14/20: ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)
+2026-04-26 20:16:45 [INFO] reddoor_scraper — [Scraper] Processing: 'ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)'
+2026-04-26 20:17:20 [INFO] reddoor_scraper — [Scraper] 'ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)': extracted 5 excerpts
+2026-04-26 20:17:20 [INFO] reddoor_scraper — [Scraper] Story 15/20: ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]
+2026-04-26 20:17:20 [INFO] reddoor_scraper — [Scraper] Processing: 'ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]'
+2026-04-26 20:17:53 [INFO] reddoor_scraper — [Scraper] 'ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': extracted 5 excerpts
+2026-04-26 20:17:53 [INFO] reddoor_scraper — [Scraper] Story 16/20: 𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡
+2026-04-26 20:17:53 [INFO] reddoor_scraper — [Scraper] Processing: '𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡'
+2026-04-26 20:18:25 [INFO] reddoor_scraper — [Scraper] '𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡': extracted 5 excerpts
+2026-04-26 20:18:25 [INFO] reddoor_scraper — [Scraper] Story 17/20: The Runaway Heiress ✔️
+2026-04-26 20:18:25 [INFO] reddoor_scraper — [Scraper] Processing: 'The Runaway Heiress ✔️'
+2026-04-26 20:18:58 [INFO] reddoor_scraper — [Scraper] 'The Runaway Heiress ✔️': extracted 5 excerpts
+2026-04-26 20:18:58 [INFO] reddoor_scraper — [Scraper] Story 18/20: Love starved
+2026-04-26 20:18:58 [INFO] reddoor_scraper — [Scraper] Processing: 'Love starved'
+2026-04-26 20:19:30 [INFO] reddoor_scraper — [Scraper] 'Love starved': extracted 5 excerpts
+2026-04-26 20:19:30 [INFO] reddoor_scraper — [Scraper] Story 19/20: Six Months, One Room ✔️
+2026-04-26 20:19:30 [INFO] reddoor_scraper — [Scraper] Processing: 'Six Months, One Room ✔️'
+2026-04-26 20:20:01 [INFO] reddoor_scraper — [Scraper] 'Six Months, One Room ✔️': extracted 5 excerpts
+2026-04-26 20:20:01 [INFO] reddoor_scraper — [Scraper] Story 20/20: A and D
+2026-04-26 20:20:01 [INFO] reddoor_scraper — [Scraper] Processing: 'A and D'
+2026-04-26 20:20:34 [INFO] reddoor_scraper — [Scraper] 'A and D': extracted 5 excerpts
+2026-04-26 20:20:34 [INFO] reddoor_scraper — [Scraper] ✅ Complete. 75 total excerpts in story_excerpts.json
+2026-04-26 20:20:34 [INFO] reddoor_scraper — [Scorer] Loading story excerpts…
+2026-04-26 20:20:34 [INFO] reddoor_scraper — [Scorer] 75 total excerpts | 75 pending | 0 already scored
+2026-04-26 20:20:35 [INFO] reddoor_scraper — [Progress] Resumed from existing progress file.
+2026-04-26 20:20:35 [INFO] reddoor_scraper — [Scorer] Batch 1/15 (5 excerpts)…
+2026-04-26 20:20:36 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.1s…
+2026-04-26 20:20:48 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.9s…
+2026-04-26 20:21:10 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.3s…
+2026-04-26 20:21:51 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-26 20:21:51 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'NOOR - A LOVE REWRITEEN ( COMPLETED)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-26 20:21:52 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.1s…
+2026-04-26 20:22:02 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.9s…
+2026-04-26 20:22:24 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.2s…
+2026-04-26 20:23:05 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-26 20:23:05 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'NOOR - A LOVE REWRITEEN ( COMPLETED)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-26 20:23:05 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.9s…
+2026-04-26 20:23:18 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.2s…
+2026-04-26 20:23:39 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.7s…
+2026-04-26 20:24:22 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-26 20:24:22 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'NOOR - A LOVE REWRITEEN ( COMPLETED)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-26 20:24:22 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.3s…
+2026-04-26 20:24:34 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.4s…
+2026-04-26 20:24:57 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.9s…
+2026-04-26 20:25:44 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: [Errno 11001] getaddrinfo failed
+2026-04-26 20:25:44 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'NOOR - A LOVE REWRITEEN ( COMPLETED)': [Errno 11001] getaddrinfo failed
+2026-04-26 20:25:44 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed ([Errno 11001] getaddrinfo failed). Retrying in 11.6s…
+2026-04-27 00:39:37 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed ([Errno 11001] getaddrinfo failed). Retrying in 21.7s…
+2026-04-27 00:40:00 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.3s…
+2026-04-27 00:40:42 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:40:42 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'NOOR - A LOVE REWRITEEN ( COMPLETED)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:40:42 [INFO] reddoor_scraper — [Scorer] Batch 1 done: 0/5 kept | Total: 0
+2026-04-27 00:40:42 [INFO] reddoor_scraper — [Scorer] Batch 2/15 (5 excerpts)…
+2026-04-27 00:40:43 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.0s…
+2026-04-27 00:40:54 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.2s…
+2026-04-27 00:41:16 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.2s…
+2026-04-27 00:41:57 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:41:57 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Turned (Book #1 in the Vampire Journals)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:41:57 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.2s…
+2026-04-27 00:42:09 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.3s…
+2026-04-27 00:42:30 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.8s…
+2026-04-27 00:43:13 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:43:13 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Turned (Book #1 in the Vampire Journals)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:43:13 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.2s…
+2026-04-27 00:43:24 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.9s…
+2026-04-27 00:43:46 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.0s…
+2026-04-27 00:44:28 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:44:28 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Turned (Book #1 in the Vampire Journals)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:44:28 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.6s…
+2026-04-27 00:44:40 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.5s…
+2026-04-27 00:45:02 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.3s…
+2026-04-27 00:45:43 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:45:43 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Turned (Book #1 in the Vampire Journals)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:45:44 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.2s…
+2026-04-27 00:45:55 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.4s…
+2026-04-27 00:46:16 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.9s…
+2026-04-27 00:46:57 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:46:57 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Turned (Book #1 in the Vampire Journals)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:46:57 [INFO] reddoor_scraper — [Scorer] Batch 2 done: 0/5 kept | Total: 0
+2026-04-27 00:46:57 [INFO] reddoor_scraper — [Scorer] Batch 3/15 (5 excerpts)…
+2026-04-27 00:46:58 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.5s…
+2026-04-27 00:47:08 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.3s…
+2026-04-27 00:47:30 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.5s…
+2026-04-27 00:48:12 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:48:12 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:48:13 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.2s…
+2026-04-27 00:48:25 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.7s…
+2026-04-27 00:48:46 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.4s…
+2026-04-27 00:49:28 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:49:28 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:49:28 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.9s…
+2026-04-27 00:49:40 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.8s…
+2026-04-27 00:50:02 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.0s…
+2026-04-27 00:50:43 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:50:43 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:50:44 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.9s…
+2026-04-27 00:50:55 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.9s…
+2026-04-27 00:51:17 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.6s…
+2026-04-27 00:51:59 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:51:59 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:52:00 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.7s…
+2026-04-27 00:52:11 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.5s…
+2026-04-27 00:52:32 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.8s…
+2026-04-27 00:53:15 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:53:15 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ʀᴏᴏᴍᴍᴀᴛᴇꜱ ᴡɪᴛʜ ᴀ ᴄᴀᴛᴄʜ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:53:15 [INFO] reddoor_scraper — [Scorer] Batch 3 done: 0/5 kept | Total: 0
+2026-04-27 00:53:15 [INFO] reddoor_scraper — [Scorer] Batch 4/15 (5 excerpts)…
+2026-04-27 00:53:15 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.6s…
+2026-04-27 00:53:26 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.7s…
+2026-04-27 00:53:49 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.4s…
+2026-04-27 00:54:31 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:54:31 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'The Lady Who Left': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:54:31 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.6s…
+2026-04-27 00:54:43 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.7s…
+2026-04-27 00:55:05 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.9s…
+2026-04-27 00:55:47 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:55:47 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'The Lady Who Left': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:55:47 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.2s…
+2026-04-27 00:55:58 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.2s…
+2026-04-27 00:56:20 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.4s…
+2026-04-27 00:57:01 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:57:01 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'The Lady Who Left': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:57:01 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.1s…
+2026-04-27 00:57:12 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.7s…
+2026-04-27 00:57:34 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.0s…
+2026-04-27 00:58:16 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:58:16 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'The Lady Who Left': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:58:16 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.5s…
+2026-04-27 00:58:28 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.9s…
+2026-04-27 00:58:50 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.8s…
+2026-04-27 00:59:32 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:59:32 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'The Lady Who Left': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 00:59:32 [INFO] reddoor_scraper — [Scorer] Batch 4 done: 0/5 kept | Total: 0
+2026-04-27 00:59:32 [INFO] reddoor_scraper — [Scorer] Batch 5/15 (5 excerpts)…
+2026-04-27 00:59:32 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.1s…
+2026-04-27 00:59:46 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.8s…
+2026-04-27 01:00:07 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.8s…
+2026-04-27 01:00:49 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:00:49 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'I Was Never Yours': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:00:49 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.1s…
+2026-04-27 01:01:00 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.8s…
+2026-04-27 01:01:24 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.3s…
+2026-04-27 01:02:05 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:02:05 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'I Was Never Yours': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:02:06 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.0s…
+2026-04-27 01:02:17 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.5s…
+2026-04-27 01:02:40 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.7s…
+2026-04-27 01:03:22 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:03:22 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'I Was Never Yours': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:03:22 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.7s…
+2026-04-27 01:03:35 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 22.0s…
+2026-04-27 01:03:57 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.1s…
+2026-04-27 01:04:38 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:04:38 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'I Was Never Yours': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:04:38 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.1s…
+2026-04-27 01:04:49 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.4s…
+2026-04-27 01:05:10 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.6s…
+2026-04-27 01:05:52 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:05:52 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'I Was Never Yours': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:05:52 [INFO] reddoor_scraper — [Scorer] Batch 5 done: 0/5 kept | Total: 0
+2026-04-27 01:05:52 [INFO] reddoor_scraper — [Scorer] Batch 6/15 (5 excerpts)…
+2026-04-27 01:05:52 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.0s…
+2026-04-27 01:06:04 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.2s…
+2026-04-27 01:06:26 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.1s…
+2026-04-27 01:07:07 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:07:07 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'My Secret Admirer #Wattys2020 (COMPLETED)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:07:07 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.3s…
+2026-04-27 01:07:18 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.7s…
+2026-04-27 01:07:40 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.1s…
+2026-04-27 01:08:23 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:08:23 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'My Secret Admirer #Wattys2020 (COMPLETED)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:08:23 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.9s…
+2026-04-27 01:08:36 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.7s…
+2026-04-27 01:08:58 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.7s…
+2026-04-27 01:09:40 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:09:40 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'My Secret Admirer #Wattys2020 (COMPLETED)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:09:40 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.9s…
+2026-04-27 01:09:52 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.2s…
+2026-04-27 01:10:15 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.5s…
+2026-04-27 01:10:57 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:10:57 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'My Secret Admirer #Wattys2020 (COMPLETED)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:10:58 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 12.0s…
+2026-04-27 01:11:11 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.8s…
+2026-04-27 01:11:32 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.0s…
+2026-04-27 01:12:14 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:12:14 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'My Secret Admirer #Wattys2020 (COMPLETED)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:12:14 [INFO] reddoor_scraper — [Scorer] Batch 6 done: 0/5 kept | Total: 0
+2026-04-27 01:12:14 [INFO] reddoor_scraper — [Scorer] Batch 7/15 (5 excerpts)…
+2026-04-27 01:12:15 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.3s…
+2026-04-27 01:12:26 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.7s…
+2026-04-27 01:12:48 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.1s…
+2026-04-27 01:13:29 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:13:29 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Secret Admirer': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:13:29 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.7s…
+2026-04-27 01:13:42 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.9s…
+2026-04-27 01:14:05 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.5s…
+2026-04-27 01:14:47 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:14:47 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Secret Admirer': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:14:47 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.7s…
+2026-04-27 01:14:59 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.4s…
+2026-04-27 01:15:21 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.5s…
+2026-04-27 01:16:03 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:16:03 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Secret Admirer': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:16:03 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.0s…
+2026-04-27 01:16:15 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.5s…
+2026-04-27 01:16:37 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.2s…
+2026-04-27 01:17:18 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:17:18 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Secret Admirer': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:17:19 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.8s…
+2026-04-27 01:17:30 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.0s…
+2026-04-27 01:17:52 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.4s…
+2026-04-27 01:18:35 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:18:35 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Secret Admirer': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:18:35 [INFO] reddoor_scraper — [Scorer] Batch 7 done: 0/5 kept | Total: 0
+2026-04-27 01:18:35 [INFO] reddoor_scraper — [Scorer] Batch 8/15 (5 excerpts)…
+2026-04-27 01:18:38 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.6s…
+2026-04-27 01:18:50 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.9s…
+2026-04-27 01:19:11 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.1s…
+2026-04-27 01:19:52 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:19:52 [ERROR] reddoor_scraper — [Scorer] Scoring error for '𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:19:53 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.3s…
+2026-04-27 01:20:04 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.4s…
+2026-04-27 01:20:26 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.3s…
+2026-04-27 01:21:07 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:21:07 [ERROR] reddoor_scraper — [Scorer] Scoring error for '𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:21:08 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.4s…
+2026-04-27 01:21:20 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.9s…
+2026-04-27 01:21:43 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.4s…
+2026-04-27 01:22:25 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:22:25 [ERROR] reddoor_scraper — [Scorer] Scoring error for '𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:22:25 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.8s…
+2026-04-27 01:22:37 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.2s…
+2026-04-27 01:22:59 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.1s…
+2026-04-27 01:23:40 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:23:40 [ERROR] reddoor_scraper — [Scorer] Scoring error for '𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:23:41 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.7s…
+2026-04-27 01:23:53 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.5s…
+2026-04-27 01:24:15 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.3s…
+2026-04-27 01:24:57 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:24:57 [ERROR] reddoor_scraper — [Scorer] Scoring error for '𝐓𝐇𝐄 𝐒𝐄𝐂𝐑𝐄𝐓 𝐀𝐃𝐌𝐈𝐑𝐄𝐑 || 𝐂.𝐌𝐚𝐝𝐫𝐢𝐠𝐚𝐥 𝐱 𝐑𝐞𝐚𝐝𝐞𝐫': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:24:57 [INFO] reddoor_scraper — [Scorer] Batch 8 done: 0/5 kept | Total: 0
+2026-04-27 01:24:57 [INFO] reddoor_scraper — [Scorer] Batch 9/15 (5 excerpts)…
+2026-04-27 01:24:57 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.3s…
+2026-04-27 01:25:08 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.6s…
+2026-04-27 01:25:30 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.9s…
+2026-04-27 01:26:11 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:26:11 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:26:12 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.5s…
+2026-04-27 01:26:24 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.2s…
+2026-04-27 01:26:46 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.4s…
+2026-04-27 01:27:28 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:27:28 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:27:28 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.2s…
+2026-04-27 01:27:39 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.1s…
+2026-04-27 01:28:01 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.6s…
+2026-04-27 01:28:42 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:28:42 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:28:43 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.6s…
+2026-04-27 01:28:55 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.6s…
+2026-04-27 01:29:17 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.3s…
+2026-04-27 01:29:58 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:29:58 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:29:59 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.3s…
+2026-04-27 01:30:10 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.5s…
+2026-04-27 01:30:31 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.1s…
+2026-04-27 01:31:14 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:31:14 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ETERNAL SCENT OF HEAVEN | SLOW BURN ROMANCE (18+)': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:31:14 [INFO] reddoor_scraper — [Scorer] Batch 9 done: 0/5 kept | Total: 0
+2026-04-27 01:31:14 [INFO] reddoor_scraper — [Scorer] Batch 10/15 (5 excerpts)…
+2026-04-27 01:31:15 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.7s…
+2026-04-27 01:31:27 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.8s…
+2026-04-27 01:31:49 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.7s…
+2026-04-27 01:32:31 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:32:31 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:32:32 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.8s…
+2026-04-27 01:32:48 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.2s…
+2026-04-27 01:33:10 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.9s…
+2026-04-27 01:33:55 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:33:55 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:33:56 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.8s…
+2026-04-27 01:34:08 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.4s…
+2026-04-27 01:34:32 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.7s…
+2026-04-27 01:35:15 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:35:15 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:35:16 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.9s…
+2026-04-27 01:35:28 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.8s…
+2026-04-27 01:35:49 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.7s…
+2026-04-27 01:36:32 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:36:32 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:36:33 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.3s…
+2026-04-27 01:36:44 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.8s…
+2026-04-27 01:37:06 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.6s…
+2026-04-27 01:37:49 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:37:49 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'ʙᴇᴛᴡᴇᴇɴ ᴜꜱ [ᴄᴏᴍᴘʟᴇᴛᴇᴅ]': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:37:49 [INFO] reddoor_scraper — [Scorer] Batch 10 done: 0/5 kept | Total: 0
+2026-04-27 01:37:49 [INFO] reddoor_scraper — [Scorer] Batch 11/15 (5 excerpts)…
+2026-04-27 01:37:49 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.6s…
+2026-04-27 01:38:04 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.3s…
+2026-04-27 01:38:25 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.8s…
+2026-04-27 01:39:07 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:39:07 [ERROR] reddoor_scraper — [Scorer] Scoring error for '𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:39:07 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.6s…
+2026-04-27 01:39:22 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.3s…
+2026-04-27 01:39:45 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.4s…
+2026-04-27 01:40:26 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:40:26 [ERROR] reddoor_scraper — [Scorer] Scoring error for '𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:40:27 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.1s…
+2026-04-27 01:40:38 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.7s…
+2026-04-27 01:41:01 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.8s…
+2026-04-27 01:41:44 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:41:44 [ERROR] reddoor_scraper — [Scorer] Scoring error for '𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:41:44 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.7s…
+2026-04-27 01:41:57 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.8s…
+2026-04-27 01:42:19 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 42.0s…
+2026-04-27 01:43:02 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:43:02 [ERROR] reddoor_scraper — [Scorer] Scoring error for '𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:43:03 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.5s…
+2026-04-27 01:43:14 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.7s…
+2026-04-27 01:43:37 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.0s…
+2026-04-27 01:44:19 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:44:19 [ERROR] reddoor_scraper — [Scorer] Scoring error for '𝐄𝐐𝐔𝐀𝐓𝐈𝐎𝐍𝐒 𝐎𝐅 𝐋𝐎𝐕𝐄 ♡': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:44:19 [INFO] reddoor_scraper — [Scorer] Batch 11 done: 0/5 kept | Total: 0
+2026-04-27 01:44:19 [INFO] reddoor_scraper — [Scorer] Batch 12/15 (5 excerpts)…
+2026-04-27 01:44:19 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.9s…
+2026-04-27 01:44:31 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.5s…
+2026-04-27 01:44:52 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.0s…
+2026-04-27 01:45:34 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:45:34 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'The Runaway Heiress ✔️': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:45:35 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.3s…
+2026-04-27 01:45:47 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.5s…
+2026-04-27 01:46:09 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.7s…
+2026-04-27 01:46:52 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:46:52 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'The Runaway Heiress ✔️': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:46:53 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.7s…
+2026-04-27 01:47:04 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.3s…
+2026-04-27 01:47:28 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.8s…
+2026-04-27 01:48:09 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:48:09 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'The Runaway Heiress ✔️': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:48:10 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.6s…
+2026-04-27 01:48:22 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.1s…
+2026-04-27 01:48:43 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.8s…
+2026-04-27 01:49:25 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:49:25 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'The Runaway Heiress ✔️': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:49:25 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.8s…
+2026-04-27 01:49:37 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.5s…
+2026-04-27 01:49:59 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.7s…
+2026-04-27 01:50:41 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:50:41 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'The Runaway Heiress ✔️': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:50:41 [INFO] reddoor_scraper — [Scorer] Batch 12 done: 0/5 kept | Total: 0
+2026-04-27 01:50:41 [INFO] reddoor_scraper — [Scorer] Batch 13/15 (5 excerpts)…
+2026-04-27 01:50:41 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.4s…
+2026-04-27 01:50:53 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.1s…
+2026-04-27 01:51:14 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.5s…
+2026-04-27 01:51:57 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:51:57 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Love starved': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:51:57 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.0s…
+2026-04-27 01:52:07 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.7s…
+2026-04-27 01:52:30 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.4s…
+2026-04-27 01:53:12 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:53:12 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Love starved': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:53:12 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.0s…
+2026-04-27 01:53:24 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.9s…
+2026-04-27 01:53:47 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.8s…
+2026-04-27 01:54:29 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:54:29 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Love starved': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:54:30 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.1s…
+2026-04-27 01:54:40 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.7s…
+2026-04-27 01:55:03 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.7s…
+2026-04-27 01:55:45 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:55:45 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Love starved': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:55:45 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.9s…
+2026-04-27 01:55:57 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.3s…
+2026-04-27 01:56:18 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.1s…
+2026-04-27 01:56:59 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:56:59 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Love starved': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:56:59 [INFO] reddoor_scraper — [Scorer] Batch 13 done: 0/5 kept | Total: 0
+2026-04-27 01:56:59 [INFO] reddoor_scraper — [Scorer] Batch 14/15 (5 excerpts)…
+2026-04-27 01:57:00 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.3s…
+2026-04-27 01:57:12 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.8s…
+2026-04-27 01:57:34 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.2s…
+2026-04-27 01:58:16 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:58:16 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Six Months, One Room ✔️': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:58:17 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.5s…
+2026-04-27 01:58:29 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.0s…
+2026-04-27 01:58:50 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.6s…
+2026-04-27 01:59:33 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:59:33 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Six Months, One Room ✔️': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 01:59:35 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.8s…
+2026-04-27 01:59:46 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.9s…
+2026-04-27 02:00:08 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.8s…
+2026-04-27 02:00:49 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:00:49 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Six Months, One Room ✔️': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:00:49 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.7s…
+2026-04-27 02:01:01 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.7s…
+2026-04-27 02:01:22 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.7s…
+2026-04-27 02:02:04 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:02:04 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Six Months, One Room ✔️': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:02:04 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.9s…
+2026-04-27 02:02:17 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.7s…
+2026-04-27 02:02:38 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.6s…
+2026-04-27 02:03:21 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:03:21 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'Six Months, One Room ✔️': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:03:21 [INFO] reddoor_scraper — [Scorer] Batch 14 done: 0/5 kept | Total: 0
+2026-04-27 02:03:21 [INFO] reddoor_scraper — [Scorer] Batch 15/15 (5 excerpts)…
+2026-04-27 02:03:21 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.6s…
+2026-04-27 02:03:33 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.7s…
+2026-04-27 02:03:56 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.8s…
+2026-04-27 02:04:39 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:04:39 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'A and D': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:04:39 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.5s…
+2026-04-27 02:04:50 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 20.2s…
+2026-04-27 02:05:11 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 42.0s…
+2026-04-27 02:05:54 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:05:54 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'A and D': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:05:54 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.1s…
+2026-04-27 02:06:06 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.4s…
+2026-04-27 02:06:28 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 40.9s…
+2026-04-27 02:07:10 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:07:10 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'A and D': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:07:10 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 11.3s…
+2026-04-27 02:07:22 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 22.0s…
+2026-04-27 02:07:45 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.2s…
+2026-04-27 02:08:27 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:08:27 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'A and D': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:08:28 [WARNING] reddoor_scraper — [Retry] Attempt 1/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 10.7s…
+2026-04-27 02:08:39 [WARNING] reddoor_scraper — [Retry] Attempt 2/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 21.3s…
+2026-04-27 02:09:01 [WARNING] reddoor_scraper — [Retry] Attempt 3/4 failed (HTTP 401: {"error":{"message":"User not found.","code":401}}). Retrying in 41.4s…
+2026-04-27 02:09:43 [ERROR] reddoor_scraper — [Retry] Exhausted 4 attempts for chat: HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:09:43 [ERROR] reddoor_scraper — [Scorer] Scoring error for 'A and D': HTTP 401: {"error":{"message":"User not found.","code":401}}
+2026-04-27 02:09:43 [INFO] reddoor_scraper — [Scorer] Batch 15 done: 0/5 kept | Total: 0
+2026-04-27 02:09:44 [INFO] reddoor_scraper — [Validation] Pipeline complete. Generating reports...
+2026-04-27 02:09:44 [INFO] reddoor_scraper — =========================================
+2026-04-27 02:09:44 [INFO] reddoor_scraper — ✅ VALIDATION COMPLETE. READY FOR SCALE: False
+2026-04-27 02:09:44 [INFO] reddoor_scraper — Report saved to C:\automation_layer_task\wattpad_scraper\data\validation\validation_report.json
+2026-04-27 02:09:44 [INFO] reddoor_scraper — Manual review file saved to C:\automation_layer_task\wattpad_scraper\data\validation\manual_review.json
+2026-04-27 02:09:44 [INFO] reddoor_scraper — =========================================

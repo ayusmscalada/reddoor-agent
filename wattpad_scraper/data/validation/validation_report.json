@@ -1,0 +1,31 @@
+{
+  "READY_FOR_SCALE": false,
+  "no_go_reasons": [
+    "Duplicate stories leaked into the pipeline."
+  ],
+  "metrics": {
+    "stories_discovered": 37,
+    "stories_filtered_kept": 20,
+    "stories_rejected": 17,
+    "chapters_extracted": 75,
+    "chapters_scored": 0,
+    "high_score_scenes": 0,
+    "average_score": 0
+  },
+  "archetype_distribution": {},
+  "duplicate_check": {
+    "discovered_duplicates": 0,
+    "scraped_duplicates": 60,
+    "leakage_detected": true
+  },
+  "cost_projection": {
+    "model_used": "openai/gpt-4o-mini",
+    "estimated_cost_per_scene": 0.0006,
+    "cost_per_100_stories": 0.18,
+    "cost_per_500_stories": 0.9,
+    "cost_per_2000_stories": 3.6
+  },
+  "top_examples_summary": [],
+  "bad_examples_summary": [],
+  "recommended_threshold_changes": []
+}
